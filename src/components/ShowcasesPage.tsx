@@ -580,7 +580,7 @@ const SHOWCASES = [
   {
     id: 'ascii-rest',
     label: 'ASCII.Art',
-    desc: '240 animated pieces · 15 categories · one tag',
+    desc: '245 animated pieces · 15 categories · one tag',
     icon: '🅰',
     group: 'ASCII',
     tags: ['Typography', 'Culture'],

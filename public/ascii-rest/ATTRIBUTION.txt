@@ -18,8 +18,10 @@ https://ascii.rest, so the portal does not depend on ascii.rest's CDN:
   library.js     piece-name -> module map and loader.
   mount.js       renderer (canvas for palette pieces, <pre> for text pieces).
   banner.js      upstream <ascii-banner> renderer (kept for reference).
-  pieces/*.js    240 piece modules, each with `export const meta` and a
-                 default frame function.
+  pieces/*.js    245 piece modules, each with `export const meta` and a
+                 default frame function. Synced from upstream 0.4.0 sources
+                 (245 pieces) on 2026-12-06; basketball, cachyos, gta-vi,
+                 mx-linux and nobara-linux were added in this sync.
   fonts/ascii-rest-mono.woff2
                  JetBrains Mono subset (3 KB) used for the box-drawing
                  glyphs in text pieces. JetBrains Mono is licensed under the

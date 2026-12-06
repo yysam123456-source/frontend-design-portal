@@ -14,6 +14,7 @@ export const load = {
     "aurora-fjord": () => import("./pieces/aurora-fjord.js"),
     "autumn": () => import("./pieces/autumn.js"),
     "bar-chart": () => import("./pieces/bar-chart.js"),
+    "basketball": () => import("./pieces/basketball.js"),
     "big-text": () => import("./pieces/big-text.js"),
     "black-hole": () => import("./pieces/black-hole.js"),
     "black-prism": () => import("./pieces/black-prism.js"),
@@ -23,6 +24,7 @@ export const load = {
     "box-frames": () => import("./pieces/box-frames.js"),
     "butterfly": () => import("./pieces/butterfly.js"),
     "c": () => import("./pieces/c.js"),
+    "cachyos": () => import("./pieces/cachyos.js"),
     "calendar": () => import("./pieces/calendar.js"),
     "campfire": () => import("./pieces/campfire.js"),
     "candle": () => import("./pieces/candle.js"),
@@ -94,6 +96,7 @@ export const load = {
     "go": () => import("./pieces/go.js"),
     "green-storm": () => import("./pieces/green-storm.js"),
     "greptile": () => import("./pieces/greptile.js"),
+    "gta-vi": () => import("./pieces/gta-vi.js"),
     "gyroscope": () => import("./pieces/gyroscope.js"),
     "harmonograph": () => import("./pieces/harmonograph.js"),
     "haskell": () => import("./pieces/haskell.js"),
@@ -143,10 +146,12 @@ export const load = {
     "mobius-strip": () => import("./pieces/mobius-strip.js"),
     "moon-phases": () => import("./pieces/moon-phases.js"),
     "morse": () => import("./pieces/morse.js"),
+    "mx-linux": () => import("./pieces/mx-linux.js"),
     "newtons-cradle": () => import("./pieces/newtons-cradle.js"),
     "night-coast": () => import("./pieces/night-coast.js"),
     "night-highway": () => import("./pieces/night-highway.js"),
     "nixos": () => import("./pieces/nixos.js"),
+    "nobara-linux": () => import("./pieces/nobara-linux.js"),
     "not-found": () => import("./pieces/not-found.js"),
     "ocaml": () => import("./pieces/ocaml.js"),
     "ocean-sunset": () => import("./pieces/ocean-sunset.js"),
@@ -244,6 +249,6 @@ export const load = {
 /** Every piece's file name. */
 export const names = Object.keys(load);
 /** The coloured pieces, which draw on a <canvas> rather than a <pre>. */
-export const canvas = new Set(["a0", "agentmail", "almalinux", "alpine-dawn", "alpine-linux", "amer-fort", "apple", "arch-linux", "aurora-fjord", "autumn", "black-prism", "c", "centos", "clojure", "cloud-sea", "cloudflare", "coderabbit", "collabute", "command-city", "command-code", "cpp", "csharp", "css", "dart", "databuddy", "debian", "deep-reef", "deepin", "desert-night", "earthrise", "edge-orbit", "elementary-os", "elixir", "elm", "endeavouros", "erlang", "fedora", "gangaur-ghat", "gentoo", "go", "green-storm", "greptile", "haskell", "helium", "helixdb", "helmcode", "html", "jal-mahal", "java", "javascript", "julia", "jungle-falls", "kali-linux", "keiki", "kite-festival", "kotlin", "kyoto-dusk", "lake-pichola", "lantern-lake", "lava-wall", "linux-mint", "lua", "manjaro", "marine-drive", "mintlify", "misty-forest", "night-coast", "night-highway", "nixos", "ocaml", "ocean-sunset", "omarchy", "opensuse", "orchid", "perl", "php", "planet-scale", "planetscale", "playstation", "polar", "pop-os", "prism-city", "python", "r", "red-hat", "rocky-linux", "ruby", "rust", "salt-flat", "saturn-rise", "scala", "snow-train", "storm-plains", "supabase", "supermemory", "svelte", "swift", "taj-dawn", "tokyo-rain", "tux", "typescript", "ubuntu", "varanasi-ghats", "vercel", "void-linux", "volcano-night", "zig", "zorin-os"]);
+export const canvas = new Set(["a0", "agentmail", "almalinux", "alpine-dawn", "alpine-linux", "amer-fort", "apple", "arch-linux", "aurora-fjord", "autumn", "black-prism", "c", "cachyos", "centos", "clojure", "cloud-sea", "cloudflare", "coderabbit", "collabute", "command-city", "command-code", "cpp", "csharp", "css", "dart", "databuddy", "debian", "deep-reef", "deepin", "desert-night", "earthrise", "edge-orbit", "elementary-os", "elixir", "elm", "endeavouros", "erlang", "fedora", "gangaur-ghat", "gentoo", "go", "green-storm", "greptile", "gta-vi", "haskell", "helium", "helixdb", "helmcode", "html", "jal-mahal", "java", "javascript", "julia", "jungle-falls", "kali-linux", "keiki", "kite-festival", "kotlin", "kyoto-dusk", "lake-pichola", "lantern-lake", "lava-wall", "linux-mint", "lua", "manjaro", "marine-drive", "mintlify", "misty-forest", "mx-linux", "night-coast", "night-highway", "nixos", "nobara-linux", "ocaml", "ocean-sunset", "omarchy", "opensuse", "orchid", "perl", "php", "planet-scale", "planetscale", "playstation", "polar", "pop-os", "prism-city", "python", "r", "red-hat", "rocky-linux", "ruby", "rust", "salt-flat", "saturn-rise", "scala", "snow-train", "storm-plains", "supabase", "supermemory", "svelte", "swift", "taj-dawn", "tokyo-rain", "tux", "typescript", "ubuntu", "varanasi-ghats", "vercel", "void-linux", "volcano-night", "zig", "zorin-os"]);
 /** Whether a name is a piece in the library. */
 export const isPiece = (name) => Object.hasOwn(load, name);

@@ -36001,6 +36001,12 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "kind": "html-live",
     "status": "ready"
   },
+  "ascii-rest-gta-vi": {
+    "id": "ascii-rest-gta-vi",
+    "project": "ascii-rest",
+    "kind": "html-live",
+    "status": "ready"
+  },
   "ascii-rest-helium": {
     "id": "ascii-rest-helium",
     "project": "ascii-rest",
@@ -36091,6 +36097,12 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "kind": "html-live",
     "status": "ready"
   },
+  "ascii-rest-cachyos": {
+    "id": "ascii-rest-cachyos",
+    "project": "ascii-rest",
+    "kind": "html-live",
+    "status": "ready"
+  },
   "ascii-rest-centos": {
     "id": "ascii-rest-centos",
     "project": "ascii-rest",
@@ -36151,8 +36163,20 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "kind": "html-live",
     "status": "ready"
   },
+  "ascii-rest-mx-linux": {
+    "id": "ascii-rest-mx-linux",
+    "project": "ascii-rest",
+    "kind": "html-live",
+    "status": "ready"
+  },
   "ascii-rest-nixos": {
     "id": "ascii-rest-nixos",
+    "project": "ascii-rest",
+    "kind": "html-live",
+    "status": "ready"
+  },
+  "ascii-rest-nobara-linux": {
+    "id": "ascii-rest-nobara-linux",
     "project": "ascii-rest",
     "kind": "html-live",
     "status": "ready"
@@ -36591,6 +36615,12 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
   },
   "ascii-rest-analog-clock": {
     "id": "ascii-rest-analog-clock",
+    "project": "ascii-rest",
+    "kind": "html-live",
+    "status": "ready"
+  },
+  "ascii-rest-basketball": {
+    "id": "ascii-rest-basketball",
     "project": "ascii-rest",
     "kind": "html-live",
     "status": "ready"
@@ -43795,7 +43825,7 @@ export const previewStats = {
   "ready:media-video": 268,
   "ready:media-image": 148,
   "ready:react-generated": 612,
-  "ready:html-live": 5495,
+  "ready:html-live": 5500,
   "unsupported:unsupported": 29,
   "ready:embed": 123
 } as const

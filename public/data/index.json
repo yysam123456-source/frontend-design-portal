@@ -28,12 +28,12 @@
     "pixelfx": 244,
     "ascii-sharks": 9,
     "looseleaf": 123,
-    "ascii-rest": 240,
+    "ascii-rest": 245,
     "ascii-magic": 734,
     "shaders": 209,
     "pinui": 41
   },
-  "total": 6675,
+  "total": 6680,
   "components": [
     {
       "id": "rb-animatedcontentcode",
@@ -98256,6 +98256,25 @@
       "language": "html"
     },
     {
+      "id": "ascii-rest-gta-vi",
+      "project": "ascii-rest",
+      "name": "Gta Vi",
+      "category": "ascii",
+      "style": [
+        "ascii-art",
+        "animated",
+        "companies",
+        "canvas"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Web Components",
+        "Canvas API"
+      ],
+      "description": "The vi of grand theft auto vi, in a sunset, glinting now and then. An animated ASCII brand mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+      "language": "html"
+    },
+    {
       "id": "ascii-rest-helium",
       "project": "ascii-rest",
       "name": "Helium",
@@ -98541,6 +98560,25 @@
       "language": "html"
     },
     {
+      "id": "ascii-rest-cachyos",
+      "project": "ascii-rest",
+      "name": "Cachyos",
+      "category": "ascii",
+      "style": [
+        "ascii-art",
+        "animated",
+        "distros",
+        "canvas"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Web Components",
+        "Canvas API"
+      ],
+      "description": "The teal broken ring and its bubbles, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+      "language": "html"
+    },
+    {
       "id": "ascii-rest-centos",
       "project": "ascii-rest",
       "name": "CentOS",
@@ -98731,6 +98769,25 @@
       "language": "html"
     },
     {
+      "id": "ascii-rest-mx-linux",
+      "project": "ascii-rest",
+      "name": "Mx Linux",
+      "category": "ascii",
+      "style": [
+        "ascii-art",
+        "animated",
+        "distros",
+        "canvas"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Web Components",
+        "Canvas API"
+      ],
+      "description": "The x over a mountain in a square, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+      "language": "html"
+    },
+    {
       "id": "ascii-rest-nixos",
       "project": "ascii-rest",
       "name": "NixOS",
@@ -98747,6 +98804,25 @@
         "Canvas API"
       ],
       "description": "The snowflake of lambdas, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+      "language": "html"
+    },
+    {
+      "id": "ascii-rest-nobara-linux",
+      "project": "ascii-rest",
+      "name": "Nobara Linux",
+      "category": "ascii",
+      "style": [
+        "ascii-art",
+        "animated",
+        "distros",
+        "canvas"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Web Components",
+        "Canvas API"
+      ],
+      "description": "The periwinkle n round its dot, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
       "language": "html"
     },
     {
@@ -100070,6 +100146,24 @@
         "Web Components"
       ],
       "description": "A round clock face showing the local time, seconds ticking. An animated ASCII object study from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+      "language": "html"
+    },
+    {
+      "id": "ascii-rest-basketball",
+      "project": "ascii-rest",
+      "name": "Basketball",
+      "category": "ascii",
+      "style": [
+        "ascii-art",
+        "animated",
+        "objects",
+        "text"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Web Components"
+      ],
+      "description": "A basketball spinning and bouncing lower with each landing. An animated ASCII object study from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
       "language": "html"
     },
     {

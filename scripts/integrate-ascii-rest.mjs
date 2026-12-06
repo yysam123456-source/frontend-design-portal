@@ -320,7 +320,11 @@ const components = (index.components || [])
     }
   })
 
-const merged = [...components, ...summaries]
+// Keep the project's original slot instead of moving its entries to the end,
+// so a re-run does not rewrite thousands of unrelated lines.
+const insertAt = (index.components || []).findIndex((component) => component.project === PROJECT_ID)
+const merged = [...components]
+merged.splice(insertAt < 0 ? merged.length : insertAt, 0, ...summaries)
 const stats = {}
 for (const component of merged) {
   stats[component.project] = (stats[component.project] || 0) + 1
@@ -328,7 +332,7 @@ for (const component of merged) {
 
 writeJson(path.join(dataDir, 'index.json'), {
   ...index,
-  projects: [...new Set([...(index.projects || []).filter((id) => id !== PROJECT_ID), PROJECT_ID])],
+  projects: [...new Set(index.projects || [])],
   stats,
   total: merged.length,
   components: merged,

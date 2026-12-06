@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 /* ═══════════════════════════════════════════════════════════════
    ASCII.ART — bas3line/ascii 全屏剧场
-   240 个逐帧动画 ASCII 作品，本地自托管运行时（无 CDN 依赖），
+   245 个逐帧动画 ASCII 作品，本地自托管运行时（无 CDN 依赖），
    一个 <ascii-art> 标签即可播放；与 ASCII Ocean（鲨鱼）同属
    SHOWCASE 的 ASCII 分类。
    ═══════════════════════════════════════════════════════════════ */
@@ -227,7 +227,7 @@ export default function AsciiRestShowcase() {
           THE ASCII THEATER
         </h1>
         <p className="mt-2 max-w-[420px] text-[11px] leading-relaxed tracking-[0.18em] text-white/40">
-          240 ANIMATED PIECES · 15 CATEGORIES · ONE TAG EACH
+          {pieces.length || 245} ANIMATED PIECES · 15 CATEGORIES · ONE TAG EACH
         </p>
       </div>
 
@@ -264,7 +264,7 @@ export default function AsciiRestShowcase() {
           </div>
         )}
         {!failed && !piece && (
-          <div className="text-center text-[11px] tracking-[0.4em] text-white/30">LOADING 240 PIECES…</div>
+          <div className="text-center text-[11px] tracking-[0.4em] text-white/30">LOADING {pieces.length || 245} PIECES…</div>
         )}
         {piece && (
           <ascii-art
@@ -325,7 +325,7 @@ export default function AsciiRestShowcase() {
             onClick={() => setPickerOpen((value) => !value)}
             className="rounded-md border border-cyan-300/20 bg-cyan-300/5 px-3 py-1.5 text-[11px] tracking-[0.18em] text-cyan-100/85 transition-colors hover:bg-cyan-300/15"
           >
-            BROWSE 240
+            BROWSE {pieces.length || 245}
           </button>
         </div>
       </div>

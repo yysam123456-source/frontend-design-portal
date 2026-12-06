@@ -3176,6 +3176,36 @@
     }
   },
   {
+    "id": "ascii-rest-gta-vi",
+    "project": "ascii-rest",
+    "name": "Gta Vi",
+    "category": "ascii",
+    "style": [
+      "ascii-art",
+      "animated",
+      "companies",
+      "canvas"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Web Components",
+      "Canvas API"
+    ],
+    "description": "The vi of grand theft auto vi, in a sunset, glinting now and then. An animated ASCII brand mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+    "language": "html",
+    "demoUrl": "https://ascii.rest/gta-vi/",
+    "cols": 76,
+    "rows": 32,
+    "fps": 30,
+    "cell": 2,
+    "pieceCategory": "companies",
+    "palette": true,
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 76 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"gta-vi\"></ascii-art>"
+    }
+  },
+  {
     "id": "ascii-rest-helium",
     "project": "ascii-rest",
     "name": "Helium",
@@ -3626,6 +3656,36 @@
     }
   },
   {
+    "id": "ascii-rest-cachyos",
+    "project": "ascii-rest",
+    "name": "Cachyos",
+    "category": "ascii",
+    "style": [
+      "ascii-art",
+      "animated",
+      "distros",
+      "canvas"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Web Components",
+      "Canvas API"
+    ],
+    "description": "The teal broken ring and its bubbles, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+    "language": "html",
+    "demoUrl": "https://ascii.rest/cachyos/",
+    "cols": 71,
+    "rows": 28,
+    "fps": 30,
+    "cell": 2,
+    "pieceCategory": "distros",
+    "palette": true,
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 71 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"cachyos\"></ascii-art>"
+    }
+  },
+  {
     "id": "ascii-rest-centos",
     "project": "ascii-rest",
     "name": "CentOS",
@@ -3926,6 +3986,36 @@
     }
   },
   {
+    "id": "ascii-rest-mx-linux",
+    "project": "ascii-rest",
+    "name": "Mx Linux",
+    "category": "ascii",
+    "style": [
+      "ascii-art",
+      "animated",
+      "distros",
+      "canvas"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Web Components",
+      "Canvas API"
+    ],
+    "description": "The x over a mountain in a square, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+    "language": "html",
+    "demoUrl": "https://ascii.rest/mx-linux/",
+    "cols": 62,
+    "rows": 28,
+    "fps": 30,
+    "cell": 2,
+    "pieceCategory": "distros",
+    "palette": true,
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 62 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"mx-linux\"></ascii-art>"
+    }
+  },
+  {
     "id": "ascii-rest-nixos",
     "project": "ascii-rest",
     "name": "NixOS",
@@ -3953,6 +4043,36 @@
     "codeSnippet": {
       "language": "html",
       "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 64 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"nixos\"></ascii-art>"
+    }
+  },
+  {
+    "id": "ascii-rest-nobara-linux",
+    "project": "ascii-rest",
+    "name": "Nobara Linux",
+    "category": "ascii",
+    "style": [
+      "ascii-art",
+      "animated",
+      "distros",
+      "canvas"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Web Components",
+      "Canvas API"
+    ],
+    "description": "The periwinkle n round its dot, scanned now and then. An animated ASCII operating-system mark from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+    "language": "html",
+    "demoUrl": "https://ascii.rest/nobara-linux/",
+    "cols": 55,
+    "rows": 28,
+    "fps": 30,
+    "cell": 2,
+    "pieceCategory": "distros",
+    "palette": true,
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 55 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"nobara-linux\"></ascii-art>"
     }
   },
   {
@@ -6079,6 +6199,35 @@
     "codeSnippet": {
       "language": "html",
       "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 47 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"analog-clock\"></ascii-art>"
+    }
+  },
+  {
+    "id": "ascii-rest-basketball",
+    "project": "ascii-rest",
+    "name": "Basketball",
+    "category": "ascii",
+    "style": [
+      "ascii-art",
+      "animated",
+      "objects",
+      "text"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Web Components"
+    ],
+    "description": "A basketball spinning and bouncing lower with each landing. An animated ASCII object study from ascii.rest — one <ascii-art> tag, no build step, MIT licensed.",
+    "language": "html",
+    "demoUrl": "https://ascii.rest/basketball/",
+    "cols": 64,
+    "rows": 32,
+    "fps": 30,
+    "cell": 2,
+    "pieceCategory": "objects",
+    "palette": false,
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-rest/ascii-art.js\"></script>\n<style>ascii-art{display:block;font-size:calc((100vw - 48px) / 64 / 0.6);line-height:1.05}</style>\n<ascii-art piece=\"basketball\"></ascii-art>"
     }
   },
   {

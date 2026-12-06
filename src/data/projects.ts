@@ -131,7 +131,7 @@ export const projects: ProjectMeta[] = [
     github: 'https://github.com/bas3line/ascii',
     demoBaseUrl: 'https://ascii.rest',
     description:
-      'A MIT-licensed library of 240 frame-by-frame ASCII animations across 15 categories — landscapes, logos, Linux distros, physics simulations, creatures and type effects. Each piece is a single <ascii-art> tag, loaded on demand with no build step and no CDN required.',
+      'A MIT-licensed library of 245 frame-by-frame ASCII animations across 15 categories — landscapes, logos, Linux distros, physics simulations, creatures and type effects. Each piece is a single <ascii-art> tag, loaded on demand with no build step and no CDN required.',
     accentColor: '#7DD3FC',
     tags: ['ascii-art', 'web-components', 'generative-art', 'animation', 'canvas', 'zero-dependency'],
     techStack: ['JavaScript', 'Web Components', 'Canvas API'],
