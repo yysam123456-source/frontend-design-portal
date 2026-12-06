@@ -9,8 +9,9 @@
     "augment:demos": "node scripts/augment-heavy-demos.mjs",
     "english:data": "node scripts/english-data-text.mjs",
     "generate:previews": "node scripts/generate-previews.mjs",
+    "ascii3d:build": "node scripts/build-ascii-3d.mjs",
     "looseleaf:sync": "node scripts/generate-looseleaf-preview.mjs",
-    "build": "npm run clean && npm run looseleaf:sync && npm run augment:demos && npm run english:data && npm run generate:previews && tsc && vite build",
+    "build": "npm run clean && npm run looseleaf:sync && npm run augment:demos && npm run english:data && npm run generate:previews && npm run ascii3d:build && tsc && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {

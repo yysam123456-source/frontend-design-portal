@@ -1,0 +1,164 @@
+[
+  {
+    "id": "a3d-torus-knot",
+    "project": "ascii-3d",
+    "name": "Torus Knot",
+    "category": "3d",
+    "style": [
+      "ascii-art",
+      "3d",
+      "webgl",
+      "instanced",
+      "sculpture",
+      "generative"
+    ],
+    "techStack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL",
+      "TypeScript"
+    ],
+    "description": "A trefoil knot sampled along its own surface: thousands of glyph billboards wrap the tube and brighten where the ribbon faces the light. Drag to orbit, scroll to dolly, click to scatter the characters.",
+    "language": "html",
+    "previewUrl": "/ascii-3d/live.html?scene=torus-knot&charset=classic&palette=phosphor&density=0.22&autorotate=1",
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-3d/runtime.js\"></script>\n<ascii-3d-scene scene=\"torus-knot\" charset=\"classic\" palette=\"phosphor\"></ascii-3d-scene>"
+    }
+  },
+  {
+    "id": "a3d-terrain",
+    "project": "ascii-3d",
+    "name": "Contour Terrain",
+    "category": "3d",
+    "style": [
+      "ascii-art",
+      "3d",
+      "webgl",
+      "instanced",
+      "sculpture",
+      "generative"
+    ],
+    "techStack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL",
+      "TypeScript"
+    ],
+    "description": "Procedural ridgelines rendered as a living contour map. Every glyph sits on the displaced mesh, so the terrain reads as both chart and landscape while the camera circles it.",
+    "language": "html",
+    "previewUrl": "/ascii-3d/live.html?scene=terrain&charset=classic&palette=phosphor&density=0.22&autorotate=1",
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-3d/runtime.js\"></script>\n<ascii-3d-scene scene=\"terrain\" charset=\"classic\" palette=\"phosphor\"></ascii-3d-scene>"
+    }
+  },
+  {
+    "id": "a3d-dna-helix",
+    "project": "ascii-3d",
+    "name": "DNA Helix",
+    "category": "3d",
+    "style": [
+      "ascii-art",
+      "3d",
+      "webgl",
+      "instanced",
+      "sculpture",
+      "generative"
+    ],
+    "techStack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL",
+      "TypeScript"
+    ],
+    "description": "Two phosphate backbones and base-pair rungs built entirely from characters. The double helix turns on its axis; switching the charset re-types the whole molecule in place.",
+    "language": "html",
+    "previewUrl": "/ascii-3d/live.html?scene=dna-helix&charset=classic&palette=phosphor&density=0.22&autorotate=1",
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-3d/runtime.js\"></script>\n<ascii-3d-scene scene=\"dna-helix\" charset=\"classic\" palette=\"phosphor\"></ascii-3d-scene>"
+    }
+  },
+  {
+    "id": "a3d-glyph-logo",
+    "project": "ascii-3d",
+    "name": "Glyph Monument",
+    "category": "3d",
+    "style": [
+      "ascii-art",
+      "3d",
+      "webgl",
+      "instanced",
+      "sculpture",
+      "generative"
+    ],
+    "techStack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL",
+      "TypeScript"
+    ],
+    "description": "The word ASCII extruded out of its own letters. Three depth layers separate the lit face from the shadow, and classic mode collapses the monument into a typewriter plate.",
+    "language": "html",
+    "previewUrl": "/ascii-3d/live.html?scene=glyph-logo&charset=classic&palette=phosphor&density=0.22&autorotate=1",
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-3d/runtime.js\"></script>\n<ascii-3d-scene scene=\"glyph-logo\" charset=\"classic\" palette=\"phosphor\"></ascii-3d-scene>"
+    }
+  },
+  {
+    "id": "a3d-sphere-field",
+    "project": "ascii-3d",
+    "name": "Fibonacci Shell",
+    "category": "3d",
+    "style": [
+      "ascii-art",
+      "3d",
+      "webgl",
+      "instanced",
+      "sculpture",
+      "generative"
+    ],
+    "techStack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL",
+      "TypeScript"
+    ],
+    "description": "A Fibonacci-distributed sphere with latitude banding, thousands of glyphs deep. Orbit toward the poles to watch the characters compress into concentric rings.",
+    "language": "html",
+    "previewUrl": "/ascii-3d/live.html?scene=sphere-field&charset=classic&palette=phosphor&density=0.22&autorotate=1",
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-3d/runtime.js\"></script>\n<ascii-3d-scene scene=\"sphere-field\" charset=\"classic\" palette=\"phosphor\"></ascii-3d-scene>"
+    }
+  },
+  {
+    "id": "a3d-nebula-volume",
+    "project": "ascii-3d",
+    "name": "Nebula Volume",
+    "category": "3d",
+    "style": [
+      "ascii-art",
+      "3d",
+      "webgl",
+      "instanced",
+      "sculpture",
+      "generative"
+    ],
+    "techStack": [
+      "Three.js",
+      "WebGL2",
+      "GLSL",
+      "TypeScript"
+    ],
+    "description": "A noise-carved dust cloud where glyphs fill the volume instead of a surface. Parallax between near and far characters reveals the depth as the camera moves.",
+    "language": "html",
+    "previewUrl": "/ascii-3d/live.html?scene=nebula-volume&charset=classic&palette=phosphor&density=0.22&autorotate=1",
+    "codeSnippet": {
+      "language": "html",
+      "source": "<script type=\"module\" src=\"/ascii-3d/runtime.js\"></script>\n<ascii-3d-scene scene=\"nebula-volume\" charset=\"classic\" palette=\"phosphor\"></ascii-3d-scene>"
+    }
+  }
+]

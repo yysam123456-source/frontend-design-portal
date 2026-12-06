@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#030509" />
+    <title>ASCII 3D — live</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #030509;
+      }
+      ascii-3d-scene {
+        width: 100vw;
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <ascii-3d-scene scene="torus-knot" charset="classic" palette="phosphor" mode="sculpture"></ascii-3d-scene>
+    <script type="module" src="/ascii-3d/runtime.js"></script>
+  </body>
+</html>

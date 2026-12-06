@@ -17,6 +17,7 @@ import AbyssalDescent from './showcases/AbyssalDescent'
 import AsciiSharksShowcase from './showcases/AsciiSharksShowcase'
 import AsciiRestShowcase from './showcases/AsciiRestShowcase'
 import AsciiMagicShowcase from './showcases/AsciiMagicShowcase'
+import Ascii3DShowcase from './showcases/Ascii3DShowcase'
 import TextFireworksShowcase from './showcases/TextFireworksShowcase'
 import NebulaGalaxyShowcase from './showcases/NebulaGalaxyShowcase'
 
@@ -603,6 +604,15 @@ const SHOWCASES = [
     group: 'ASCII',
     tags: ['Typography', 'Nature'],
     keywords: ['ASCII', '鲨鱼', '鱼群', '海洋', 'shark'],
+  },
+  {
+    id: 'ascii-3d',
+    label: 'ASCII 3D',
+    desc: 'Six glyph sculptures · thousands of instanced characters · one draw call',
+    icon: '▦',
+    group: 'ASCII',
+    tags: ['Typography', 'Particles', 'Interaction'],
+    keywords: ['ASCII', '3D', '字符', '雕塑', '粒子', 'glyph', 'sculpture', 'webgl', 'instanced'],
   },
   /* Fable 76：远程 iframe，作者 MiaAI-Lab；上游无 LICENSE，不复制源文件 */
   ...FABLE_SHOWCASES,
@@ -1290,6 +1300,7 @@ export default function ShowcasesPage({ onNavigate }: { onNavigate?: OnNavigate 
         {activeId === 'ascii-rest' && <AsciiRestShowcase />}
         {activeId === 'ascii-magic' && <AsciiMagicShowcase />}
         {activeId === 'ascii' && <AsciiSharksShowcase />}
+        {activeId === 'ascii-3d' && <Ascii3DShowcase />}
         {activeId === 'looseleaf' && (
           <IframeShowcase
             src="/looseleaf-showcase.html"

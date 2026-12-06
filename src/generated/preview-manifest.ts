@@ -36829,6 +36829,48 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "kind": "html-live",
     "status": "ready"
   },
+  "a3d-torus-knot": {
+    "id": "a3d-torus-knot",
+    "project": "ascii-3d",
+    "kind": "html-live",
+    "status": "ready",
+    "entry": "/ascii-3d/live.html?scene=torus-knot&charset=classic&palette=phosphor&density=0.22&autorotate=1"
+  },
+  "a3d-terrain": {
+    "id": "a3d-terrain",
+    "project": "ascii-3d",
+    "kind": "html-live",
+    "status": "ready",
+    "entry": "/ascii-3d/live.html?scene=terrain&charset=classic&palette=phosphor&density=0.22&autorotate=1"
+  },
+  "a3d-dna-helix": {
+    "id": "a3d-dna-helix",
+    "project": "ascii-3d",
+    "kind": "html-live",
+    "status": "ready",
+    "entry": "/ascii-3d/live.html?scene=dna-helix&charset=classic&palette=phosphor&density=0.22&autorotate=1"
+  },
+  "a3d-glyph-logo": {
+    "id": "a3d-glyph-logo",
+    "project": "ascii-3d",
+    "kind": "html-live",
+    "status": "ready",
+    "entry": "/ascii-3d/live.html?scene=glyph-logo&charset=classic&palette=phosphor&density=0.22&autorotate=1"
+  },
+  "a3d-sphere-field": {
+    "id": "a3d-sphere-field",
+    "project": "ascii-3d",
+    "kind": "html-live",
+    "status": "ready",
+    "entry": "/ascii-3d/live.html?scene=sphere-field&charset=classic&palette=phosphor&density=0.22&autorotate=1"
+  },
+  "a3d-nebula-volume": {
+    "id": "a3d-nebula-volume",
+    "project": "ascii-3d",
+    "kind": "html-live",
+    "status": "ready",
+    "entry": "/ascii-3d/live.html?scene=nebula-volume&charset=classic&palette=phosphor&density=0.22&autorotate=1"
+  },
   "ascii-magic-arctic-icebergs": {
     "id": "ascii-magic-arctic-icebergs",
     "project": "ascii-magic",
@@ -41238,7 +41280,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=AngularBlur&poster=%2Fshaders%2Fcovers%2FAngularBlur.jpg&child=1&label=AngularBlur",
+    "entry": "/shaders/covers/AngularBlur.jpg",
     "media": {
       "poster": "/shaders/covers/AngularBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41249,7 +41291,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Arc&poster=%2Fshaders%2Fcovers%2FArc.jpg&label=Arc",
+    "entry": "/shaders/covers/Arc.jpg",
     "media": {
       "poster": "/shaders/covers/Arc.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41260,7 +41302,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Ascii&poster=%2Fshaders%2Fcovers%2FAscii.jpg&child=1&label=Ascii",
+    "entry": "/shaders/covers/Ascii.jpg",
     "media": {
       "poster": "/shaders/covers/Ascii.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41271,7 +41313,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Aurora&poster=%2Fshaders%2Fcovers%2FAurora.jpg&label=Aurora",
+    "entry": "/shaders/covers/Aurora.jpg",
     "media": {
       "poster": "/shaders/covers/Aurora.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41282,7 +41324,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BarShift&poster=%2Fshaders%2Fcovers%2FBarShift.jpg&child=1&label=BarShift",
+    "entry": "/shaders/covers/BarShift.jpg",
     "media": {
       "poster": "/shaders/covers/BarShift.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41293,7 +41335,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BarnDoors&poster=%2Fshaders%2Fcovers%2FBarnDoors.jpg&child=1&label=BarnDoors",
+    "entry": "/shaders/covers/BarnDoors.jpg",
     "media": {
       "poster": "/shaders/covers/BarnDoors.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41304,7 +41346,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Beam&poster=%2Fshaders%2Fcovers%2FBeam.jpg&label=Beam",
+    "entry": "/shaders/covers/Beam.jpg",
     "media": {
       "poster": "/shaders/covers/Beam.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41315,7 +41357,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Bend&poster=%2Fshaders%2Fcovers%2FBend.jpg&child=1&label=Bend",
+    "entry": "/shaders/covers/Bend.jpg",
     "media": {
       "poster": "/shaders/covers/Bend.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41326,7 +41368,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Blob&poster=%2Fshaders%2Fcovers%2FBlob.jpg&label=Blob",
+    "entry": "/shaders/covers/Blob.jpg",
     "media": {
       "poster": "/shaders/covers/Blob.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41337,7 +41379,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BlockDissolve&poster=%2Fshaders%2Fcovers%2FBlockDissolve.jpg&child=1&label=BlockDissolve",
+    "entry": "/shaders/covers/BlockDissolve.jpg",
     "media": {
       "poster": "/shaders/covers/BlockDissolve.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41348,7 +41390,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BlockNoise&poster=%2Fshaders%2Fcovers%2FBlockNoise.jpg&label=BlockNoise",
+    "entry": "/shaders/covers/BlockNoise.jpg",
     "media": {
       "poster": "/shaders/covers/BlockNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41359,7 +41401,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BlueNoise&poster=%2Fshaders%2Fcovers%2FBlueNoise.jpg&label=BlueNoise",
+    "entry": "/shaders/covers/BlueNoise.jpg",
     "media": {
       "poster": "/shaders/covers/BlueNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41370,7 +41412,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Blur&poster=%2Fshaders%2Fcovers%2FBlur.jpg&child=1&label=Blur",
+    "entry": "/shaders/covers/Blur.jpg",
     "media": {
       "poster": "/shaders/covers/Blur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41381,7 +41423,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Boids&poster=%2Fshaders%2Fcovers%2FBoids.jpg&label=Boids",
+    "entry": "/shaders/covers/Boids.jpg",
     "media": {
       "poster": "/shaders/covers/Boids.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41392,7 +41434,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BokehBlur&poster=%2Fshaders%2Fcovers%2FBokehBlur.jpg&child=1&label=BokehBlur",
+    "entry": "/shaders/covers/BokehBlur.jpg",
     "media": {
       "poster": "/shaders/covers/BokehBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41403,7 +41445,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BrickPattern&poster=%2Fshaders%2Fcovers%2FBrickPattern.jpg&label=BrickPattern",
+    "entry": "/shaders/covers/BrickPattern.jpg",
     "media": {
       "poster": "/shaders/covers/BrickPattern.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41414,7 +41456,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BrightnessContrast&poster=%2Fshaders%2Fcovers%2FBrightnessContrast.jpg&child=1&label=BrightnessContrast",
+    "entry": "/shaders/covers/BrightnessContrast.jpg",
     "media": {
       "poster": "/shaders/covers/BrightnessContrast.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41425,7 +41467,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=BrushedMetal&poster=%2Fshaders%2Fcovers%2FBrushedMetal.jpg&label=BrushedMetal",
+    "entry": "/shaders/covers/BrushedMetal.jpg",
     "media": {
       "poster": "/shaders/covers/BrushedMetal.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41436,7 +41478,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Bulge&poster=%2Fshaders%2Fcovers%2FBulge.jpg&child=1&label=Bulge",
+    "entry": "/shaders/covers/Bulge.jpg",
     "media": {
       "poster": "/shaders/covers/Bulge.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41447,7 +41489,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CRTScreen&poster=%2Fshaders%2Fcovers%2FCRTScreen.jpg&child=1&label=CRTScreen",
+    "entry": "/shaders/covers/CRTScreen.jpg",
     "media": {
       "poster": "/shaders/covers/CRTScreen.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41458,7 +41500,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CarbonFiber&poster=%2Fshaders%2Fcovers%2FCarbonFiber.jpg&label=CarbonFiber",
+    "entry": "/shaders/covers/CarbonFiber.jpg",
     "media": {
       "poster": "/shaders/covers/CarbonFiber.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41469,7 +41511,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Chalkboard&poster=%2Fshaders%2Fcovers%2FChalkboard.jpg&child=1&label=Chalkboard",
+    "entry": "/shaders/covers/Chalkboard.jpg",
     "media": {
       "poster": "/shaders/covers/Chalkboard.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41480,7 +41522,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ChannelBlur&poster=%2Fshaders%2Fcovers%2FChannelBlur.jpg&child=1&label=ChannelBlur",
+    "entry": "/shaders/covers/ChannelBlur.jpg",
     "media": {
       "poster": "/shaders/covers/ChannelBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41491,7 +41533,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CheckerWipe&poster=%2Fshaders%2Fcovers%2FCheckerWipe.jpg&child=1&label=CheckerWipe",
+    "entry": "/shaders/covers/CheckerWipe.jpg",
     "media": {
       "poster": "/shaders/covers/CheckerWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41502,7 +41544,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Checkerboard&poster=%2Fshaders%2Fcovers%2FCheckerboard.jpg&label=Checkerboard",
+    "entry": "/shaders/covers/Checkerboard.jpg",
     "media": {
       "poster": "/shaders/covers/Checkerboard.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41513,7 +41555,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Chevron&poster=%2Fshaders%2Fcovers%2FChevron.jpg&label=Chevron",
+    "entry": "/shaders/covers/Chevron.jpg",
     "media": {
       "poster": "/shaders/covers/Chevron.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41524,7 +41566,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ChromaFlow&poster=%2Fshaders%2Fcovers%2FChromaFlow.jpg&label=ChromaFlow",
+    "entry": "/shaders/covers/ChromaFlow.jpg",
     "media": {
       "poster": "/shaders/covers/ChromaFlow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41535,7 +41577,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ChromaticAberration&poster=%2Fshaders%2Fcovers%2FChromaticAberration.jpg&child=1&label=ChromaticAberration",
+    "entry": "/shaders/covers/ChromaticAberration.jpg",
     "media": {
       "poster": "/shaders/covers/ChromaticAberration.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41546,7 +41588,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Chrome&poster=%2Fshaders%2Fcovers%2FChrome.jpg&label=Chrome",
+    "entry": "/shaders/covers/Chrome.jpg",
     "media": {
       "poster": "/shaders/covers/Chrome.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41557,7 +41599,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Circle&poster=%2Fshaders%2Fcovers%2FCircle.jpg&label=Circle",
+    "entry": "/shaders/covers/Circle.jpg",
     "media": {
       "poster": "/shaders/covers/Circle.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41568,7 +41610,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ColorWheel&poster=%2Fshaders%2Fcovers%2FColorWheel.jpg&label=ColorWheel",
+    "entry": "/shaders/covers/ColorWheel.jpg",
     "media": {
       "poster": "/shaders/covers/ColorWheel.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41579,7 +41621,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CompressionArtifacts&poster=%2Fshaders%2Fcovers%2FCompressionArtifacts.jpg&child=1&label=CompressionArtifacts",
+    "entry": "/shaders/covers/CompressionArtifacts.jpg",
     "media": {
       "poster": "/shaders/covers/CompressionArtifacts.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41590,7 +41632,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ConcentricSpin&poster=%2Fshaders%2Fcovers%2FConcentricSpin.jpg&child=1&label=ConcentricSpin",
+    "entry": "/shaders/covers/ConcentricSpin.jpg",
     "media": {
       "poster": "/shaders/covers/ConcentricSpin.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41601,7 +41643,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ConicGradient&poster=%2Fshaders%2Fcovers%2FConicGradient.jpg&label=ConicGradient",
+    "entry": "/shaders/covers/ConicGradient.jpg",
     "media": {
       "poster": "/shaders/covers/ConicGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41612,7 +41654,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ContourLines&poster=%2Fshaders%2Fcovers%2FContourLines.jpg&child=1&label=ContourLines",
+    "entry": "/shaders/covers/ContourLines.jpg",
     "media": {
       "poster": "/shaders/covers/ContourLines.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41623,7 +41665,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CornerPin&poster=%2Fshaders%2Fcovers%2FCornerPin.jpg&child=1&label=CornerPin",
+    "entry": "/shaders/covers/CornerPin.jpg",
     "media": {
       "poster": "/shaders/covers/CornerPin.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41634,7 +41676,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Crescent&poster=%2Fshaders%2Fcovers%2FCrescent.jpg&label=Crescent",
+    "entry": "/shaders/covers/Crescent.jpg",
     "media": {
       "poster": "/shaders/covers/Crescent.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41645,7 +41687,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Cross&poster=%2Fshaders%2Fcovers%2FCross.jpg&label=Cross",
+    "entry": "/shaders/covers/Cross.jpg",
     "media": {
       "poster": "/shaders/covers/Cross.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41656,7 +41698,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Crystal&poster=%2Fshaders%2Fcovers%2FCrystal.jpg&child=1&label=Crystal",
+    "entry": "/shaders/covers/Crystal.jpg",
     "media": {
       "poster": "/shaders/covers/Crystal.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41667,7 +41709,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CurlNoise&poster=%2Fshaders%2Fcovers%2FCurlNoise.jpg&label=CurlNoise",
+    "entry": "/shaders/covers/CurlNoise.jpg",
     "media": {
       "poster": "/shaders/covers/CurlNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41678,7 +41720,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CursorRipples&poster=%2Fshaders%2Fcovers%2FCursorRipples.jpg&child=1&label=CursorRipples",
+    "entry": "/shaders/covers/CursorRipples.jpg",
     "media": {
       "poster": "/shaders/covers/CursorRipples.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41689,7 +41731,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=CursorTrail&poster=%2Fshaders%2Fcovers%2FCursorTrail.jpg&label=CursorTrail",
+    "entry": "/shaders/covers/CursorTrail.jpg",
     "media": {
       "poster": "/shaders/covers/CursorTrail.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41700,7 +41742,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DataMosh&poster=%2Fshaders%2Fcovers%2FDataMosh.jpg&child=1&label=DataMosh",
+    "entry": "/shaders/covers/DataMosh.jpg",
     "media": {
       "poster": "/shaders/covers/DataMosh.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41711,7 +41753,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DiamondGradient&poster=%2Fshaders%2Fcovers%2FDiamondGradient.jpg&label=DiamondGradient",
+    "entry": "/shaders/covers/DiamondGradient.jpg",
     "media": {
       "poster": "/shaders/covers/DiamondGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41722,7 +41764,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DiamondWipe&poster=%2Fshaders%2Fcovers%2FDiamondWipe.jpg&child=1&label=DiamondWipe",
+    "entry": "/shaders/covers/DiamondWipe.jpg",
     "media": {
       "poster": "/shaders/covers/DiamondWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41733,7 +41775,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DiffuseBlur&poster=%2Fshaders%2Fcovers%2FDiffuseBlur.jpg&child=1&label=DiffuseBlur",
+    "entry": "/shaders/covers/DiffuseBlur.jpg",
     "media": {
       "poster": "/shaders/covers/DiffuseBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41744,7 +41786,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DisplacementMap&poster=%2Fshaders%2Fcovers%2FDisplacementMap.jpg&child=1&label=DisplacementMap",
+    "entry": "/shaders/covers/DisplacementMap.jpg",
     "media": {
       "poster": "/shaders/covers/DisplacementMap.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41755,7 +41797,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Dither&poster=%2Fshaders%2Fcovers%2FDither.jpg&child=1&label=Dither",
+    "entry": "/shaders/covers/Dither.jpg",
     "media": {
       "poster": "/shaders/covers/Dither.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41766,7 +41808,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DotGrid&poster=%2Fshaders%2Fcovers%2FDotGrid.jpg&label=DotGrid",
+    "entry": "/shaders/covers/DotGrid.jpg",
     "media": {
       "poster": "/shaders/covers/DotGrid.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41777,7 +41819,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=DropShadow&poster=%2Fshaders%2Fcovers%2FDropShadow.jpg&child=1&label=DropShadow",
+    "entry": "/shaders/covers/DropShadow.jpg",
     "media": {
       "poster": "/shaders/covers/DropShadow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41788,7 +41830,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Duotone&poster=%2Fshaders%2Fcovers%2FDuotone.jpg&child=1&label=Duotone",
+    "entry": "/shaders/covers/Duotone.jpg",
     "media": {
       "poster": "/shaders/covers/Duotone.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41799,7 +41841,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Ellipse&poster=%2Fshaders%2Fcovers%2FEllipse.jpg&label=Ellipse",
+    "entry": "/shaders/covers/Ellipse.jpg",
     "media": {
       "poster": "/shaders/covers/Ellipse.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41810,7 +41852,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Emboss&poster=%2Fshaders%2Fcovers%2FEmboss.jpg&child=1&label=Emboss",
+    "entry": "/shaders/covers/Emboss.jpg",
     "media": {
       "poster": "/shaders/covers/Emboss.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41821,7 +41863,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Engraving&poster=%2Fshaders%2Fcovers%2FEngraving.jpg&child=1&label=Engraving",
+    "entry": "/shaders/covers/Engraving.jpg",
     "media": {
       "poster": "/shaders/covers/Engraving.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41832,7 +41874,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ErosionNoise&poster=%2Fshaders%2Fcovers%2FErosionNoise.jpg&label=ErosionNoise",
+    "entry": "/shaders/covers/ErosionNoise.jpg",
     "media": {
       "poster": "/shaders/covers/ErosionNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41843,7 +41885,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Exposure&poster=%2Fshaders%2Fcovers%2FExposure.jpg&child=1&label=Exposure",
+    "entry": "/shaders/covers/Exposure.jpg",
     "media": {
       "poster": "/shaders/covers/Exposure.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41854,7 +41896,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FallingLines&poster=%2Fshaders%2Fcovers%2FFallingLines.jpg&label=FallingLines",
+    "entry": "/shaders/covers/FallingLines.jpg",
     "media": {
       "poster": "/shaders/covers/FallingLines.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41865,7 +41907,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FilmGrain&poster=%2Fshaders%2Fcovers%2FFilmGrain.jpg&child=1&label=FilmGrain",
+    "entry": "/shaders/covers/FilmGrain.jpg",
     "media": {
       "poster": "/shaders/covers/FilmGrain.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41876,7 +41918,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FilmStock&poster=%2Fshaders%2Fcovers%2FFilmStock.jpg&child=1&label=FilmStock",
+    "entry": "/shaders/covers/FilmStock.jpg",
     "media": {
       "poster": "/shaders/covers/FilmStock.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41887,7 +41929,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Flip&poster=%2Fshaders%2Fcovers%2FFlip.jpg&child=1&label=Flip",
+    "entry": "/shaders/covers/Flip.jpg",
     "media": {
       "poster": "/shaders/covers/Flip.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41898,7 +41940,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FloatingParticles&poster=%2Fshaders%2Fcovers%2FFloatingParticles.jpg&label=FloatingParticles",
+    "entry": "/shaders/covers/FloatingParticles.jpg",
     "media": {
       "poster": "/shaders/covers/FloatingParticles.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41909,7 +41951,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FlowField&poster=%2Fshaders%2Fcovers%2FFlowField.jpg&child=1&label=FlowField",
+    "entry": "/shaders/covers/FlowField.jpg",
     "media": {
       "poster": "/shaders/covers/FlowField.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41920,7 +41962,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Flower&poster=%2Fshaders%2Fcovers%2FFlower.jpg&label=Flower",
+    "entry": "/shaders/covers/Flower.jpg",
     "media": {
       "poster": "/shaders/covers/Flower.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41931,7 +41973,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FlowingGradient&poster=%2Fshaders%2Fcovers%2FFlowingGradient.jpg&label=FlowingGradient",
+    "entry": "/shaders/covers/FlowingGradient.jpg",
     "media": {
       "poster": "/shaders/covers/FlowingGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41942,7 +41984,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FlutedGlass&poster=%2Fshaders%2Fcovers%2FFlutedGlass.jpg&child=1&label=FlutedGlass",
+    "entry": "/shaders/covers/FlutedGlass.jpg",
     "media": {
       "poster": "/shaders/covers/FlutedGlass.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41953,7 +41995,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Fog&poster=%2Fshaders%2Fcovers%2FFog.jpg&label=Fog",
+    "entry": "/shaders/covers/Fog.jpg",
     "media": {
       "poster": "/shaders/covers/Fog.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41964,7 +42006,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Form3D&poster=%2Fshaders%2Fcovers%2FForm3D.jpg&child=1&label=Form3D",
+    "entry": "/shaders/covers/Form3D.jpg",
     "media": {
       "poster": "/shaders/covers/Form3D.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41975,7 +42017,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=FractalNoise&poster=%2Fshaders%2Fcovers%2FFractalNoise.jpg&label=FractalNoise",
+    "entry": "/shaders/covers/FractalNoise.jpg",
     "media": {
       "poster": "/shaders/covers/FractalNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41986,7 +42028,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Frost&poster=%2Fshaders%2Fcovers%2FFrost.jpg&label=Frost",
+    "entry": "/shaders/covers/Frost.jpg",
     "media": {
       "poster": "/shaders/covers/Frost.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -41997,7 +42039,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=GaborNoise&poster=%2Fshaders%2Fcovers%2FGaborNoise.jpg&label=GaborNoise",
+    "entry": "/shaders/covers/GaborNoise.jpg",
     "media": {
       "poster": "/shaders/covers/GaborNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42008,7 +42050,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Glass&poster=%2Fshaders%2Fcovers%2FGlass.jpg&child=1&label=Glass",
+    "entry": "/shaders/covers/Glass.jpg",
     "media": {
       "poster": "/shaders/covers/Glass.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42019,7 +42061,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=GlassTiles&poster=%2Fshaders%2Fcovers%2FGlassTiles.jpg&child=1&label=GlassTiles",
+    "entry": "/shaders/covers/GlassTiles.jpg",
     "media": {
       "poster": "/shaders/covers/GlassTiles.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42030,7 +42072,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Glitch&poster=%2Fshaders%2Fcovers%2FGlitch.jpg&child=1&label=Glitch",
+    "entry": "/shaders/covers/Glitch.jpg",
     "media": {
       "poster": "/shaders/covers/Glitch.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42041,7 +42083,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Glow&poster=%2Fshaders%2Fcovers%2FGlow.jpg&child=1&label=Glow",
+    "entry": "/shaders/covers/Glow.jpg",
     "media": {
       "poster": "/shaders/covers/Glow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42052,7 +42094,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Godrays&poster=%2Fshaders%2Fcovers%2FGodrays.jpg&label=Godrays",
+    "entry": "/shaders/covers/Godrays.jpg",
     "media": {
       "poster": "/shaders/covers/Godrays.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42063,7 +42105,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Goo&poster=%2Fshaders%2Fcovers%2FGoo.jpg&label=Goo",
+    "entry": "/shaders/covers/Goo.jpg",
     "media": {
       "poster": "/shaders/covers/Goo.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42074,7 +42116,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=GradientMap&poster=%2Fshaders%2Fcovers%2FGradientMap.jpg&child=1&label=GradientMap",
+    "entry": "/shaders/covers/GradientMap.jpg",
     "media": {
       "poster": "/shaders/covers/GradientMap.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42085,7 +42127,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Grayscale&poster=%2Fshaders%2Fcovers%2FGrayscale.jpg&child=1&label=Grayscale",
+    "entry": "/shaders/covers/Grayscale.jpg",
     "media": {
       "poster": "/shaders/covers/Grayscale.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42096,7 +42138,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Grid&poster=%2Fshaders%2Fcovers%2FGrid.jpg&label=Grid",
+    "entry": "/shaders/covers/Grid.jpg",
     "media": {
       "poster": "/shaders/covers/Grid.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42107,7 +42149,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=GridDistortion&poster=%2Fshaders%2Fcovers%2FGridDistortion.jpg&child=1&label=GridDistortion",
+    "entry": "/shaders/covers/GridDistortion.jpg",
     "media": {
       "poster": "/shaders/covers/GridDistortion.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42118,7 +42160,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Group&poster=%2Fshaders%2Fcovers%2FGroup.jpg&child=1&label=Group",
+    "entry": "/shaders/covers/Group.jpg",
     "media": {
       "poster": "/shaders/covers/Group.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42129,7 +42171,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=HTMLInCanvas&poster=%2Fshaders%2Fcovers%2FHTMLInCanvas.jpg&label=HTMLInCanvas",
+    "entry": "/shaders/covers/HTMLInCanvas.jpg",
     "media": {
       "poster": "/shaders/covers/HTMLInCanvas.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42140,7 +42182,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Halftone&poster=%2Fshaders%2Fcovers%2FHalftone.jpg&child=1&label=Halftone",
+    "entry": "/shaders/covers/Halftone.jpg",
     "media": {
       "poster": "/shaders/covers/Halftone.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42151,7 +42193,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Heart&poster=%2Fshaders%2Fcovers%2FHeart.jpg&label=Heart",
+    "entry": "/shaders/covers/Heart.jpg",
     "media": {
       "poster": "/shaders/covers/Heart.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42162,7 +42204,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Heatmap&poster=%2Fshaders%2Fcovers%2FHeatmap.jpg&label=Heatmap",
+    "entry": "/shaders/covers/Heatmap.jpg",
     "media": {
       "poster": "/shaders/covers/Heatmap.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42173,7 +42215,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=HexGrid&poster=%2Fshaders%2Fcovers%2FHexGrid.jpg&label=HexGrid",
+    "entry": "/shaders/covers/HexGrid.jpg",
     "media": {
       "poster": "/shaders/covers/HexGrid.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42184,7 +42226,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Hologram&poster=%2Fshaders%2Fcovers%2FHologram.jpg&label=Hologram",
+    "entry": "/shaders/covers/Hologram.jpg",
     "media": {
       "poster": "/shaders/covers/Hologram.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42195,7 +42237,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Holographic&poster=%2Fshaders%2Fcovers%2FHolographic.jpg&label=Holographic",
+    "entry": "/shaders/covers/Holographic.jpg",
     "media": {
       "poster": "/shaders/covers/Holographic.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42206,7 +42248,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=HueShift&poster=%2Fshaders%2Fcovers%2FHueShift.jpg&child=1&label=HueShift",
+    "entry": "/shaders/covers/HueShift.jpg",
     "media": {
       "poster": "/shaders/covers/HueShift.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42217,7 +42259,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ImageTexture&poster=%2Fshaders%2Fcovers%2FImageTexture.jpg&label=ImageTexture",
+    "entry": "/shaders/covers/ImageTexture.jpg",
     "media": {
       "poster": "/shaders/covers/ImageTexture.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42228,7 +42270,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=InkFlow&poster=%2Fshaders%2Fcovers%2FInkFlow.jpg&label=InkFlow",
+    "entry": "/shaders/covers/InkFlow.jpg",
     "media": {
       "poster": "/shaders/covers/InkFlow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42239,7 +42281,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Invert&poster=%2Fshaders%2Fcovers%2FInvert.jpg&child=1&label=Invert",
+    "entry": "/shaders/covers/Invert.jpg",
     "media": {
       "poster": "/shaders/covers/Invert.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42250,7 +42292,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=IrisWipe&poster=%2Fshaders%2Fcovers%2FIrisWipe.jpg&child=1&label=IrisWipe",
+    "entry": "/shaders/covers/IrisWipe.jpg",
     "media": {
       "poster": "/shaders/covers/IrisWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42261,7 +42303,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Irradiance&poster=%2Fshaders%2Fcovers%2FIrradiance.jpg&label=Irradiance",
+    "entry": "/shaders/covers/Irradiance.jpg",
     "media": {
       "poster": "/shaders/covers/Irradiance.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42272,7 +42314,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=IsometricCubes&poster=%2Fshaders%2Fcovers%2FIsometricCubes.jpg&label=IsometricCubes",
+    "entry": "/shaders/covers/IsometricCubes.jpg",
     "media": {
       "poster": "/shaders/covers/IsometricCubes.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42283,7 +42325,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Kaleidoscope&poster=%2Fshaders%2Fcovers%2FKaleidoscope.jpg&child=1&label=Kaleidoscope",
+    "entry": "/shaders/covers/Kaleidoscope.jpg",
     "media": {
       "poster": "/shaders/covers/Kaleidoscope.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42294,7 +42336,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=KeyFrames&poster=%2Fshaders%2Fcovers%2FKeyFrames.jpg&child=1&label=KeyFrames",
+    "entry": "/shaders/covers/KeyFrames.jpg",
     "media": {
       "poster": "/shaders/covers/KeyFrames.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42305,7 +42347,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LensDistortion&poster=%2Fshaders%2Fcovers%2FLensDistortion.jpg&child=1&label=LensDistortion",
+    "entry": "/shaders/covers/LensDistortion.jpg",
     "media": {
       "poster": "/shaders/covers/LensDistortion.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42316,7 +42358,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LensFlare&poster=%2Fshaders%2Fcovers%2FLensFlare.jpg&label=LensFlare",
+    "entry": "/shaders/covers/LensFlare.jpg",
     "media": {
       "poster": "/shaders/covers/LensFlare.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42327,7 +42369,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LightEdge&poster=%2Fshaders%2Fcovers%2FLightEdge.jpg&label=LightEdge",
+    "entry": "/shaders/covers/LightEdge.jpg",
     "media": {
       "poster": "/shaders/covers/LightEdge.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42338,7 +42380,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LightLeak&poster=%2Fshaders%2Fcovers%2FLightLeak.jpg&child=1&label=LightLeak",
+    "entry": "/shaders/covers/LightLeak.jpg",
     "media": {
       "poster": "/shaders/covers/LightLeak.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42349,7 +42391,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Line&poster=%2Fshaders%2Fcovers%2FLine.jpg&label=Line",
+    "entry": "/shaders/covers/Line.jpg",
     "media": {
       "poster": "/shaders/covers/Line.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42360,7 +42402,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LinearBlur&poster=%2Fshaders%2Fcovers%2FLinearBlur.jpg&child=1&label=LinearBlur",
+    "entry": "/shaders/covers/LinearBlur.jpg",
     "media": {
       "poster": "/shaders/covers/LinearBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42371,7 +42413,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LinearGradient&poster=%2Fshaders%2Fcovers%2FLinearGradient.jpg&label=LinearGradient",
+    "entry": "/shaders/covers/LinearGradient.jpg",
     "media": {
       "poster": "/shaders/covers/LinearGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42382,7 +42424,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LinearWipe&poster=%2Fshaders%2Fcovers%2FLinearWipe.jpg&child=1&label=LinearWipe",
+    "entry": "/shaders/covers/LinearWipe.jpg",
     "media": {
       "poster": "/shaders/covers/LinearWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42393,7 +42435,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LiquidMetal&poster=%2Fshaders%2Fcovers%2FLiquidMetal.jpg&label=LiquidMetal",
+    "entry": "/shaders/covers/LiquidMetal.jpg",
     "media": {
       "poster": "/shaders/covers/LiquidMetal.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42404,7 +42446,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Liquify&poster=%2Fshaders%2Fcovers%2FLiquify.jpg&child=1&label=Liquify",
+    "entry": "/shaders/covers/Liquify.jpg",
     "media": {
       "poster": "/shaders/covers/Liquify.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42415,7 +42457,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=MagneticFilings&poster=%2Fshaders%2Fcovers%2FMagneticFilings.jpg&label=MagneticFilings",
+    "entry": "/shaders/covers/MagneticFilings.jpg",
     "media": {
       "poster": "/shaders/covers/MagneticFilings.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42426,7 +42468,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Marble&poster=%2Fshaders%2Fcovers%2FMarble.jpg&label=Marble",
+    "entry": "/shaders/covers/Marble.jpg",
     "media": {
       "poster": "/shaders/covers/Marble.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42437,7 +42479,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=MeshGradient&poster=%2Fshaders%2Fcovers%2FMeshGradient.jpg&label=MeshGradient",
+    "entry": "/shaders/covers/MeshGradient.jpg",
     "media": {
       "poster": "/shaders/covers/MeshGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42448,7 +42490,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Mirror&poster=%2Fshaders%2Fcovers%2FMirror.jpg&child=1&label=Mirror",
+    "entry": "/shaders/covers/Mirror.jpg",
     "media": {
       "poster": "/shaders/covers/Mirror.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42459,7 +42501,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=MultiPointGradient&poster=%2Fshaders%2Fcovers%2FMultiPointGradient.jpg&label=MultiPointGradient",
+    "entry": "/shaders/covers/MultiPointGradient.jpg",
     "media": {
       "poster": "/shaders/covers/MultiPointGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42470,7 +42512,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Nebula&poster=%2Fshaders%2Fcovers%2FNebula.jpg&label=Nebula",
+    "entry": "/shaders/covers/Nebula.jpg",
     "media": {
       "poster": "/shaders/covers/Nebula.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42481,7 +42523,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Neon&poster=%2Fshaders%2Fcovers%2FNeon.jpg&label=Neon",
+    "entry": "/shaders/covers/Neon.jpg",
     "media": {
       "poster": "/shaders/covers/Neon.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42492,7 +42534,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=NoiseDissolve&poster=%2Fshaders%2Fcovers%2FNoiseDissolve.jpg&child=1&label=NoiseDissolve",
+    "entry": "/shaders/covers/NoiseDissolve.jpg",
     "media": {
       "poster": "/shaders/covers/NoiseDissolve.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42503,7 +42545,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ObjectTracker&poster=%2Fshaders%2Fcovers%2FObjectTracker.jpg&child=1&label=ObjectTracker",
+    "entry": "/shaders/covers/ObjectTracker.jpg",
     "media": {
       "poster": "/shaders/covers/ObjectTracker.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42514,7 +42556,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Obsidian&poster=%2Fshaders%2Fcovers%2FObsidian.jpg&label=Obsidian",
+    "entry": "/shaders/covers/Obsidian.jpg",
     "media": {
       "poster": "/shaders/covers/Obsidian.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42525,7 +42567,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=PagePeel&poster=%2Fshaders%2Fcovers%2FPagePeel.jpg&child=1&label=PagePeel",
+    "entry": "/shaders/covers/PagePeel.jpg",
     "media": {
       "poster": "/shaders/covers/PagePeel.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42536,7 +42578,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Paper&poster=%2Fshaders%2Fcovers%2FPaper.jpg&child=1&label=Paper",
+    "entry": "/shaders/covers/Paper.jpg",
     "media": {
       "poster": "/shaders/covers/Paper.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42547,7 +42589,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Parallelogram&poster=%2Fshaders%2Fcovers%2FParallelogram.jpg&label=Parallelogram",
+    "entry": "/shaders/covers/Parallelogram.jpg",
     "media": {
       "poster": "/shaders/covers/Parallelogram.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42558,7 +42600,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ParticleField&poster=%2Fshaders%2Fcovers%2FParticleField.jpg&child=1&label=ParticleField",
+    "entry": "/shaders/covers/ParticleField.jpg",
     "media": {
       "poster": "/shaders/covers/ParticleField.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42569,7 +42611,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ParticleFlow&poster=%2Fshaders%2Fcovers%2FParticleFlow.jpg&label=ParticleFlow",
+    "entry": "/shaders/covers/ParticleFlow.jpg",
     "media": {
       "poster": "/shaders/covers/ParticleFlow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42580,7 +42622,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Particles&poster=%2Fshaders%2Fcovers%2FParticles.jpg&label=Particles",
+    "entry": "/shaders/covers/Particles.jpg",
     "media": {
       "poster": "/shaders/covers/Particles.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42591,7 +42633,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=PerlinNoise&poster=%2Fshaders%2Fcovers%2FPerlinNoise.jpg&label=PerlinNoise",
+    "entry": "/shaders/covers/PerlinNoise.jpg",
     "media": {
       "poster": "/shaders/covers/PerlinNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42602,7 +42644,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Perspective&poster=%2Fshaders%2Fcovers%2FPerspective.jpg&child=1&label=Perspective",
+    "entry": "/shaders/covers/Perspective.jpg",
     "media": {
       "poster": "/shaders/covers/Perspective.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42613,7 +42655,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=PixelSort&poster=%2Fshaders%2Fcovers%2FPixelSort.jpg&child=1&label=PixelSort",
+    "entry": "/shaders/covers/PixelSort.jpg",
     "media": {
       "poster": "/shaders/covers/PixelSort.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42624,7 +42666,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=PixelThrow&poster=%2Fshaders%2Fcovers%2FPixelThrow.jpg&child=1&label=PixelThrow",
+    "entry": "/shaders/covers/PixelThrow.jpg",
     "media": {
       "poster": "/shaders/covers/PixelThrow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42635,7 +42677,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Pixelate&poster=%2Fshaders%2Fcovers%2FPixelate.jpg&child=1&label=Pixelate",
+    "entry": "/shaders/covers/Pixelate.jpg",
     "media": {
       "poster": "/shaders/covers/Pixelate.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42646,7 +42688,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Plasma&poster=%2Fshaders%2Fcovers%2FPlasma.jpg&label=Plasma",
+    "entry": "/shaders/covers/Plasma.jpg",
     "media": {
       "poster": "/shaders/covers/Plasma.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42657,7 +42699,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Plastic&poster=%2Fshaders%2Fcovers%2FPlastic.jpg&label=Plastic",
+    "entry": "/shaders/covers/Plastic.jpg",
     "media": {
       "poster": "/shaders/covers/Plastic.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42668,7 +42710,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=PolarCoordinates&poster=%2Fshaders%2Fcovers%2FPolarCoordinates.jpg&child=1&label=PolarCoordinates",
+    "entry": "/shaders/covers/PolarCoordinates.jpg",
     "media": {
       "poster": "/shaders/covers/PolarCoordinates.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42679,7 +42721,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Polygon&poster=%2Fshaders%2Fcovers%2FPolygon.jpg&label=Polygon",
+    "entry": "/shaders/covers/Polygon.jpg",
     "media": {
       "poster": "/shaders/covers/Polygon.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42690,7 +42732,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Posterize&poster=%2Fshaders%2Fcovers%2FPosterize.jpg&child=1&label=Posterize",
+    "entry": "/shaders/covers/Posterize.jpg",
     "media": {
       "poster": "/shaders/covers/Posterize.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42701,7 +42743,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Prism&poster=%2Fshaders%2Fcovers%2FPrism.jpg&label=Prism",
+    "entry": "/shaders/covers/Prism.jpg",
     "media": {
       "poster": "/shaders/covers/Prism.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42712,7 +42754,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ProgressiveBlur&poster=%2Fshaders%2Fcovers%2FProgressiveBlur.jpg&child=1&label=ProgressiveBlur",
+    "entry": "/shaders/covers/ProgressiveBlur.jpg",
     "media": {
       "poster": "/shaders/covers/ProgressiveBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42723,7 +42765,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=RadialGradient&poster=%2Fshaders%2Fcovers%2FRadialGradient.jpg&label=RadialGradient",
+    "entry": "/shaders/covers/RadialGradient.jpg",
     "media": {
       "poster": "/shaders/covers/RadialGradient.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42734,7 +42776,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=RadialWipe&poster=%2Fshaders%2Fcovers%2FRadialWipe.jpg&child=1&label=RadialWipe",
+    "entry": "/shaders/covers/RadialWipe.jpg",
     "media": {
       "poster": "/shaders/covers/RadialWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42745,7 +42787,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=RandomBars&poster=%2Fshaders%2Fcovers%2FRandomBars.jpg&child=1&label=RandomBars",
+    "entry": "/shaders/covers/RandomBars.jpg",
     "media": {
       "poster": "/shaders/covers/RandomBars.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42756,7 +42798,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ReactionDiffusion&poster=%2Fshaders%2Fcovers%2FReactionDiffusion.jpg&label=ReactionDiffusion",
+    "entry": "/shaders/covers/ReactionDiffusion.jpg",
     "media": {
       "poster": "/shaders/covers/ReactionDiffusion.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42767,7 +42809,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=RectangularCoordinates&poster=%2Fshaders%2Fcovers%2FRectangularCoordinates.jpg&child=1&label=RectangularCoordinates",
+    "entry": "/shaders/covers/RectangularCoordinates.jpg",
     "media": {
       "poster": "/shaders/covers/RectangularCoordinates.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42778,7 +42820,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ReflectivePlane&poster=%2Fshaders%2Fcovers%2FReflectivePlane.jpg&child=1&label=ReflectivePlane",
+    "entry": "/shaders/covers/ReflectivePlane.jpg",
     "media": {
       "poster": "/shaders/covers/ReflectivePlane.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42789,7 +42831,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Repeater&poster=%2Fshaders%2Fcovers%2FRepeater.jpg&child=1&label=Repeater",
+    "entry": "/shaders/covers/Repeater.jpg",
     "media": {
       "poster": "/shaders/covers/Repeater.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42800,7 +42842,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Ring&poster=%2Fshaders%2Fcovers%2FRing.jpg&label=Ring",
+    "entry": "/shaders/covers/Ring.jpg",
     "media": {
       "poster": "/shaders/covers/Ring.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42811,7 +42853,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=RippleWipe&poster=%2Fshaders%2Fcovers%2FRippleWipe.jpg&child=1&label=RippleWipe",
+    "entry": "/shaders/covers/RippleWipe.jpg",
     "media": {
       "poster": "/shaders/covers/RippleWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42822,7 +42864,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Ripples&poster=%2Fshaders%2Fcovers%2FRipples.jpg&label=Ripples",
+    "entry": "/shaders/covers/Ripples.jpg",
     "media": {
       "poster": "/shaders/covers/Ripples.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42833,7 +42875,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=RoundedRect&poster=%2Fshaders%2Fcovers%2FRoundedRect.jpg&label=RoundedRect",
+    "entry": "/shaders/covers/RoundedRect.jpg",
     "media": {
       "poster": "/shaders/covers/RoundedRect.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42844,7 +42886,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Satin&poster=%2Fshaders%2Fcovers%2FSatin.jpg&label=Satin",
+    "entry": "/shaders/covers/Satin.jpg",
     "media": {
       "poster": "/shaders/covers/Satin.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42855,7 +42897,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Saturation&poster=%2Fshaders%2Fcovers%2FSaturation.jpg&child=1&label=Saturation",
+    "entry": "/shaders/covers/Saturation.jpg",
     "media": {
       "poster": "/shaders/covers/Saturation.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42866,7 +42908,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Scratches&poster=%2Fshaders%2Fcovers%2FScratches.jpg&label=Scratches",
+    "entry": "/shaders/covers/Scratches.jpg",
     "media": {
       "poster": "/shaders/covers/Scratches.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42877,7 +42919,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Sharpness&poster=%2Fshaders%2Fcovers%2FSharpness.jpg&child=1&label=Sharpness",
+    "entry": "/shaders/covers/Sharpness.jpg",
     "media": {
       "poster": "/shaders/covers/Sharpness.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42888,7 +42930,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Shatter&poster=%2Fshaders%2Fcovers%2FShatter.jpg&child=1&label=Shatter",
+    "entry": "/shaders/covers/Shatter.jpg",
     "media": {
       "poster": "/shaders/covers/Shatter.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42899,7 +42941,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SimplexNoise&poster=%2Fshaders%2Fcovers%2FSimplexNoise.jpg&label=SimplexNoise",
+    "entry": "/shaders/covers/SimplexNoise.jpg",
     "media": {
       "poster": "/shaders/covers/SimplexNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42910,7 +42952,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SineWave&poster=%2Fshaders%2Fcovers%2FSineWave.jpg&label=SineWave",
+    "entry": "/shaders/covers/SineWave.jpg",
     "media": {
       "poster": "/shaders/covers/SineWave.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42921,7 +42963,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SliceWipe&poster=%2Fshaders%2Fcovers%2FSliceWipe.jpg&child=1&label=SliceWipe",
+    "entry": "/shaders/covers/SliceWipe.jpg",
     "media": {
       "poster": "/shaders/covers/SliceWipe.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42932,7 +42974,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Smoke&poster=%2Fshaders%2Fcovers%2FSmoke.jpg&label=Smoke",
+    "entry": "/shaders/covers/Smoke.jpg",
     "media": {
       "poster": "/shaders/covers/Smoke.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42943,7 +42985,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SmokeFill&poster=%2Fshaders%2Fcovers%2FSmokeFill.jpg&label=SmokeFill",
+    "entry": "/shaders/covers/SmokeFill.jpg",
     "media": {
       "poster": "/shaders/covers/SmokeFill.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42954,7 +42996,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SmokeFlow&poster=%2Fshaders%2Fcovers%2FSmokeFlow.jpg&label=SmokeFlow",
+    "entry": "/shaders/covers/SmokeFlow.jpg",
     "media": {
       "poster": "/shaders/covers/SmokeFlow.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42965,7 +43007,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Solarize&poster=%2Fshaders%2Fcovers%2FSolarize.jpg&child=1&label=Solarize",
+    "entry": "/shaders/covers/Solarize.jpg",
     "media": {
       "poster": "/shaders/covers/Solarize.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42976,7 +43018,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SolidColor&poster=%2Fshaders%2Fcovers%2FSolidColor.jpg&label=SolidColor",
+    "entry": "/shaders/covers/SolidColor.jpg",
     "media": {
       "poster": "/shaders/covers/SolidColor.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42987,7 +43029,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Sparkle&poster=%2Fshaders%2Fcovers%2FSparkle.jpg&child=1&label=Sparkle",
+    "entry": "/shaders/covers/Sparkle.jpg",
     "media": {
       "poster": "/shaders/covers/Sparkle.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -42998,7 +43040,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Spherize&poster=%2Fshaders%2Fcovers%2FSpherize.jpg&child=1&label=Spherize",
+    "entry": "/shaders/covers/Spherize.jpg",
     "media": {
       "poster": "/shaders/covers/Spherize.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43009,7 +43051,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Spiral&poster=%2Fshaders%2Fcovers%2FSpiral.jpg&label=Spiral",
+    "entry": "/shaders/covers/Spiral.jpg",
     "media": {
       "poster": "/shaders/covers/Spiral.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43020,7 +43062,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Star&poster=%2Fshaders%2Fcovers%2FStar.jpg&label=Star",
+    "entry": "/shaders/covers/Star.jpg",
     "media": {
       "poster": "/shaders/covers/Star.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43031,7 +43073,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Stone&poster=%2Fshaders%2Fcovers%2FStone.jpg&child=1&label=Stone",
+    "entry": "/shaders/covers/Stone.jpg",
     "media": {
       "poster": "/shaders/covers/Stone.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43042,7 +43084,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Strands&poster=%2Fshaders%2Fcovers%2FStrands.jpg&label=Strands",
+    "entry": "/shaders/covers/Strands.jpg",
     "media": {
       "poster": "/shaders/covers/Strands.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43053,7 +43095,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Stretch&poster=%2Fshaders%2Fcovers%2FStretch.jpg&child=1&label=Stretch",
+    "entry": "/shaders/covers/Stretch.jpg",
     "media": {
       "poster": "/shaders/covers/Stretch.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43064,7 +43106,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Stripes&poster=%2Fshaders%2Fcovers%2FStripes.jpg&label=Stripes",
+    "entry": "/shaders/covers/Stripes.jpg",
     "media": {
       "poster": "/shaders/covers/Stripes.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43075,7 +43117,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=StudioBackground&poster=%2Fshaders%2Fcovers%2FStudioBackground.jpg&label=StudioBackground",
+    "entry": "/shaders/covers/StudioBackground.jpg",
     "media": {
       "poster": "/shaders/covers/StudioBackground.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43086,7 +43128,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=SunBurst&poster=%2Fshaders%2Fcovers%2FSunBurst.jpg&label=SunBurst",
+    "entry": "/shaders/covers/SunBurst.jpg",
     "media": {
       "poster": "/shaders/covers/SunBurst.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43097,7 +43139,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Surface3D&poster=%2Fshaders%2Fcovers%2FSurface3D.jpg&child=1&label=Surface3D",
+    "entry": "/shaders/covers/Surface3D.jpg",
     "media": {
       "poster": "/shaders/covers/Surface3D.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43108,7 +43150,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Swirl&poster=%2Fshaders%2Fcovers%2FSwirl.jpg&label=Swirl",
+    "entry": "/shaders/covers/Swirl.jpg",
     "media": {
       "poster": "/shaders/covers/Swirl.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43119,7 +43161,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Teardrop&poster=%2Fshaders%2Fcovers%2FTeardrop.jpg&label=Teardrop",
+    "entry": "/shaders/covers/Teardrop.jpg",
     "media": {
       "poster": "/shaders/covers/Teardrop.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43130,7 +43172,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Text&poster=%2Fshaders%2Fcovers%2FText.jpg&label=Text",
+    "entry": "/shaders/covers/Text.jpg",
     "media": {
       "poster": "/shaders/covers/Text.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43141,7 +43183,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ThinFilm&poster=%2Fshaders%2Fcovers%2FThinFilm.jpg&label=ThinFilm",
+    "entry": "/shaders/covers/ThinFilm.jpg",
     "media": {
       "poster": "/shaders/covers/ThinFilm.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43152,7 +43194,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=TiltShift&poster=%2Fshaders%2Fcovers%2FTiltShift.jpg&child=1&label=TiltShift",
+    "entry": "/shaders/covers/TiltShift.jpg",
     "media": {
       "poster": "/shaders/covers/TiltShift.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43163,7 +43205,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=TimeTrail&poster=%2Fshaders%2Fcovers%2FTimeTrail.jpg&child=1&label=TimeTrail",
+    "entry": "/shaders/covers/TimeTrail.jpg",
     "media": {
       "poster": "/shaders/covers/TimeTrail.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43174,7 +43216,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Tint&poster=%2Fshaders%2Fcovers%2FTint.jpg&child=1&label=Tint",
+    "entry": "/shaders/covers/Tint.jpg",
     "media": {
       "poster": "/shaders/covers/Tint.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43185,7 +43227,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Trapezoid&poster=%2Fshaders%2Fcovers%2FTrapezoid.jpg&label=Trapezoid",
+    "entry": "/shaders/covers/Trapezoid.jpg",
     "media": {
       "poster": "/shaders/covers/Trapezoid.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43196,7 +43238,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=TriangularGrid&poster=%2Fshaders%2Fcovers%2FTriangularGrid.jpg&label=TriangularGrid",
+    "entry": "/shaders/covers/TriangularGrid.jpg",
     "media": {
       "poster": "/shaders/covers/TriangularGrid.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43207,7 +43249,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Tritone&poster=%2Fshaders%2Fcovers%2FTritone.jpg&child=1&label=Tritone",
+    "entry": "/shaders/covers/Tritone.jpg",
     "media": {
       "poster": "/shaders/covers/Tritone.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43218,7 +43260,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Truchet&poster=%2Fshaders%2Fcovers%2FTruchet.jpg&label=Truchet",
+    "entry": "/shaders/covers/Truchet.jpg",
     "media": {
       "poster": "/shaders/covers/Truchet.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43229,7 +43271,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Twirl&poster=%2Fshaders%2Fcovers%2FTwirl.jpg&child=1&label=Twirl",
+    "entry": "/shaders/covers/Twirl.jpg",
     "media": {
       "poster": "/shaders/covers/Twirl.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43240,7 +43282,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=VHS&poster=%2Fshaders%2Fcovers%2FVHS.jpg&child=1&label=VHS",
+    "entry": "/shaders/covers/VHS.jpg",
     "media": {
       "poster": "/shaders/covers/VHS.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43251,7 +43293,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=VenetianBlinds&poster=%2Fshaders%2Fcovers%2FVenetianBlinds.jpg&child=1&label=VenetianBlinds",
+    "entry": "/shaders/covers/VenetianBlinds.jpg",
     "media": {
       "poster": "/shaders/covers/VenetianBlinds.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43262,7 +43304,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Vesica&poster=%2Fshaders%2Fcovers%2FVesica.jpg&label=Vesica",
+    "entry": "/shaders/covers/Vesica.jpg",
     "media": {
       "poster": "/shaders/covers/Vesica.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43273,7 +43315,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Vibrance&poster=%2Fshaders%2Fcovers%2FVibrance.jpg&child=1&label=Vibrance",
+    "entry": "/shaders/covers/Vibrance.jpg",
     "media": {
       "poster": "/shaders/covers/Vibrance.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43284,7 +43326,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=VideoTexture&poster=%2Fshaders%2Fcovers%2FVideoTexture.jpg&label=VideoTexture",
+    "entry": "/shaders/covers/VideoTexture.jpg",
     "media": {
       "poster": "/shaders/covers/VideoTexture.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43295,7 +43337,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Vignette&poster=%2Fshaders%2Fcovers%2FVignette.jpg&child=1&label=Vignette",
+    "entry": "/shaders/covers/Vignette.jpg",
     "media": {
       "poster": "/shaders/covers/Vignette.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43306,7 +43348,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Voronoi&poster=%2Fshaders%2Fcovers%2FVoronoi.jpg&label=Voronoi",
+    "entry": "/shaders/covers/Voronoi.jpg",
     "media": {
       "poster": "/shaders/covers/Voronoi.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43317,7 +43359,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Voxels&poster=%2Fshaders%2Fcovers%2FVoxels.jpg&label=Voxels",
+    "entry": "/shaders/covers/Voxels.jpg",
     "media": {
       "poster": "/shaders/covers/Voxels.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43328,7 +43370,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Water&poster=%2Fshaders%2Fcovers%2FWater.jpg&label=Water",
+    "entry": "/shaders/covers/Water.jpg",
     "media": {
       "poster": "/shaders/covers/Water.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43339,7 +43381,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Watercolor&poster=%2Fshaders%2Fcovers%2FWatercolor.jpg&child=1&label=Watercolor",
+    "entry": "/shaders/covers/Watercolor.jpg",
     "media": {
       "poster": "/shaders/covers/Watercolor.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43350,7 +43392,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=WaveDistortion&poster=%2Fshaders%2Fcovers%2FWaveDistortion.jpg&child=1&label=WaveDistortion",
+    "entry": "/shaders/covers/WaveDistortion.jpg",
     "media": {
       "poster": "/shaders/covers/WaveDistortion.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43361,7 +43403,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Waveform&poster=%2Fshaders%2Fcovers%2FWaveform.jpg&label=Waveform",
+    "entry": "/shaders/covers/Waveform.jpg",
     "media": {
       "poster": "/shaders/covers/Waveform.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43372,7 +43414,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=WaveletNoise&poster=%2Fshaders%2Fcovers%2FWaveletNoise.jpg&label=WaveletNoise",
+    "entry": "/shaders/covers/WaveletNoise.jpg",
     "media": {
       "poster": "/shaders/covers/WaveletNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43383,7 +43425,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Weave&poster=%2Fshaders%2Fcovers%2FWeave.jpg&label=Weave",
+    "entry": "/shaders/covers/Weave.jpg",
     "media": {
       "poster": "/shaders/covers/Weave.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43394,7 +43436,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=WebcamTexture&poster=%2Fshaders%2Fcovers%2FWebcamTexture.jpg&label=WebcamTexture",
+    "entry": "/shaders/covers/WebcamTexture.jpg",
     "media": {
       "poster": "/shaders/covers/WebcamTexture.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43405,7 +43447,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Wool&poster=%2Fshaders%2Fcovers%2FWool.jpg&child=1&label=Wool",
+    "entry": "/shaders/covers/Wool.jpg",
     "media": {
       "poster": "/shaders/covers/Wool.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43416,7 +43458,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=WorleyNoise&poster=%2Fshaders%2Fcovers%2FWorleyNoise.jpg&label=WorleyNoise",
+    "entry": "/shaders/covers/WorleyNoise.jpg",
     "media": {
       "poster": "/shaders/covers/WorleyNoise.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43427,7 +43469,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ZoomBlur&poster=%2Fshaders%2Fcovers%2FZoomBlur.jpg&child=1&label=ZoomBlur",
+    "entry": "/shaders/covers/ZoomBlur.jpg",
     "media": {
       "poster": "/shaders/covers/ZoomBlur.jpg",
       "label": "Shaders Live WebGPU Component"
@@ -43438,7 +43480,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Nebula&poster=%2Fshaders%2Fshowcase-cover.jpg&label=Nebula+%E2%80%94+Cosmic+Bloom",
+    "entry": "/shaders/showcase-cover.jpg",
     "media": {
       "poster": "/shaders/showcase-cover.jpg",
       "label": "Shaders Live WebGPU Showcase"
@@ -43449,7 +43491,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=LiquidMetal&poster=%2Fshaders%2Fcovers%2FLiquidMetal.jpg&label=LiquidMetal+%E2%80%94+Chrome+Bloom",
+    "entry": "/shaders/covers/LiquidMetal.jpg",
     "media": {
       "poster": "/shaders/covers/LiquidMetal.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43460,7 +43502,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Holographic&poster=%2Fshaders%2Fcovers%2FHolographic.jpg&label=Holographic+%E2%80%94+Iridescent+Foil",
+    "entry": "/shaders/covers/Holographic.jpg",
     "media": {
       "poster": "/shaders/covers/Holographic.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43471,7 +43513,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Plasma&poster=%2Fshaders%2Fcovers%2FPlasma.jpg&label=Plasma+%E2%80%94+Violet+Storm",
+    "entry": "/shaders/covers/Plasma.jpg",
     "media": {
       "poster": "/shaders/covers/Plasma.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43482,7 +43524,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ParticleField&poster=%2Fshaders%2Fcovers%2FParticleField.jpg&child=1&label=ParticleField+%E2%80%94+Neon+Dust",
+    "entry": "/shaders/covers/ParticleField.jpg",
     "media": {
       "poster": "/shaders/covers/ParticleField.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43493,7 +43535,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=IsometricCubes&poster=%2Fshaders%2Fcovers%2FIsometricCubes.jpg&label=IsometricCubes+%E2%80%94+Chromatic+Grid",
+    "entry": "/shaders/covers/IsometricCubes.jpg",
     "media": {
       "poster": "/shaders/covers/IsometricCubes.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43504,7 +43546,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=ReactionDiffusion&poster=%2Fshaders%2Fcovers%2FReactionDiffusion.jpg&label=ReactionDiffusion+%E2%80%94+Living+Cells",
+    "entry": "/shaders/covers/ReactionDiffusion.jpg",
     "media": {
       "poster": "/shaders/covers/ReactionDiffusion.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43515,7 +43557,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Aurora&poster=%2Fshaders%2Fcovers%2FAurora.jpg&label=Aurora+%E2%80%94+Polar+Veil",
+    "entry": "/shaders/covers/Aurora.jpg",
     "media": {
       "poster": "/shaders/covers/Aurora.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43526,7 +43568,7 @@ export const previewManifest: Record<string, PreviewManifestRecord> = {
     "project": "shaders",
     "kind": "html-live",
     "status": "ready",
-    "entry": "/shaders/live.html?component=Nebula&poster=%2Fshaders%2Fcovers%2FNebula.jpg&label=Nebula+%E2%80%94+Cosmic+Bloom",
+    "entry": "/shaders/covers/Nebula.jpg",
     "media": {
       "poster": "/shaders/covers/Nebula.jpg",
       "label": "Shaders Live WebGPU Demo"
@@ -43825,7 +43867,7 @@ export const previewStats = {
   "ready:media-video": 268,
   "ready:media-image": 148,
   "ready:react-generated": 612,
-  "ready:html-live": 5500,
+  "ready:html-live": 5506,
   "unsupported:unsupported": 29,
   "ready:embed": 123
 } as const

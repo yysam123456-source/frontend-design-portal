@@ -1329,6 +1329,9 @@ function getPreviewRecord(component, context = {}) {
       project: component.project,
       kind: 'html-live',
       status: 'ready',
+      // Self-hosted live entries (iframe) keep pointer interaction; components
+      // without an entry fall back to the code-snippet srcdoc in the detail view.
+      ...(component.previewUrl ? { entry: component.previewUrl } : {}),
     }
   }
 
@@ -1410,7 +1413,12 @@ function main() {
     const records = index.components
       .map((component) => {
         const existing = previousById.get(component.id)
-        if (existing) return existing
+        if (existing) {
+          if (existing.kind === 'html-live' && component.previewUrl && existing.entry !== component.previewUrl) {
+            return { ...existing, entry: component.previewUrl }
+          }
+          return existing
+        }
         if (component.project === 'looseleaf' && component.previewUrl) {
           added += 1
           return {
@@ -1428,6 +1436,7 @@ function main() {
             project: component.project,
             kind: 'html-live',
             status: 'ready',
+            ...(component.previewUrl ? { entry: component.previewUrl } : {}),
           }
         }
         return null

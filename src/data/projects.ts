@@ -138,6 +138,18 @@ export const projects: ProjectMeta[] = [
     category: 'animation',
   },
   {
+    id: 'ascii-3d',
+    name: 'ASCII 3D',
+    github: 'https://github.com/yysam123456-source/frontend-design-portal',
+    demoBaseUrl: 'https://frontend-design-portal.pages.dev/ascii-3d/live.html',
+    description:
+      'Six real-time 3D glyph sculptures built in-house for the portal. Every visible character is an instanced billboard in model space, distributed across a torus knot, terrain, DNA helix, extruded wordmark, Fibonacci shell and a volumetric nebula, with one draw call per scene, four charsets, four palettes, plus a classic screen-space ASCII mode.',
+    accentColor: '#7CF7B0',
+    tags: ['ascii-art', '3d', 'webgl', 'instanced', 'threejs', 'generative-art', 'sculpture'],
+    techStack: ['Three.js', 'WebGL2', 'GLSL', 'TypeScript'],
+    category: 'animation',
+  },
+  {
     id: 'ascii-magic',
     name: 'ASCII Magic',
     github: 'https://github.com/kailashsr38/ascii-magic-art',
