@@ -13,8 +13,8 @@ jobs:
       - name: Download staged gallery files
         run: |
           set -euo pipefail
-          curl -fsSL --retry 4 --retry-delay 3 --max-time 60 -o /tmp/manifest.json "https://filebin.net/fxlab-gallery-1797770696-9821/manifest.json"
-          curl -fsSL --retry 4 --retry-delay 3 --max-time 300 -o /tmp/files.tar.gz "https://filebin.net/fxlab-gallery-1797770696-9821/files.tar.gz"
+          curl -fsSL --retry 4 --retry-delay 3 --max-time 60 -o /tmp/manifest.json "https://filebin.net/fxlab-gallery-1797770707-10117/manifest.json"
+          curl -fsSL --retry 4 --retry-delay 3 --max-time 300 -o /tmp/files.tar.gz "https://filebin.net/fxlab-gallery-1797770707-10117/files.tar.gz"
           file /tmp/files.tar.gz
           tar -xzf /tmp/files.tar.gz -C .
           python3 - <<'PY'
