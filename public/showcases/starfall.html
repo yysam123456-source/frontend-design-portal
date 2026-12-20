@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>星落镇 Starfall — 旅人手记</title>
+<title>Starfall — Wayfarer's Journal</title>
 <style>
   :root{
     --paper: rgba(247,242,232,.88);
@@ -153,41 +153,41 @@
 <body>
 
 <div id="app"><div id="skycloud"></div><div id="halo"></div><div id="sunglow"></div><div id="grade"></div></div>
-<div id="boot"><span>星落镇 · 正在搭镇</span></div>
+<div id="boot"><span>Starfall · Building the town</span></div>
 <div id="label" class="blabel"></div>
 
 <header class="journal">
   <div class="kicker">✦ Wayfarer's Journal / 02</div>
   <h1>Starfall</h1>
-  <div class="sub">星落镇 · 旅人手记</div>
+  <div class="sub">Starfall · Wayfarer's Journal</div>
 </header>
 
 <section class="timepanel">
   <div class="trow">
     <span class="lefthalf">
-      <button class="playbtn" id="playBtn" aria-label="播放 / 暂停昼夜循环">❚❚</button>
-      <span class="phase"><span class="ico" id="phaseIco">☀</span><span id="phaseName">白昼</span></span>
+      <button class="playbtn" id="playBtn" aria-label="Play / pause day-night cycle">❚❚</button>
+      <span class="phase"><span class="ico" id="phaseIco">☀</span><span id="phaseName">Daylight</span></span>
     </span>
     <span id="clock">10:00</span>
   </div>
   <input id="slider" type="range" min="0" max="1439" value="600">
   <div class="seasons">
-    <button data-season="spring">春</button>
-    <button data-season="summer" class="on">夏</button>
-    <button data-season="autumn">秋</button>
-    <button data-season="winter">冬</button>
+    <button data-season="spring">Spring</button>
+    <button data-season="summer" class="on">Summer</button>
+    <button data-season="autumn">Autumn</button>
+    <button data-season="winter">Winter</button>
   </div>
 </section>
 
 <nav class="modes">
-  <button class="on" data-view="all"><span class="n">01</span>全景</button>
-  <button data-view="village"><span class="n">02</span>村落</button>
-  <button data-view="bridge"><span class="n">03</span>河桥</button>
-  <button data-view="mill"><span class="n">04</span>风车</button>
-  <button data-view="market"><span class="n">05</span>灯市</button>
+  <button class="on" data-view="all"><span class="n">01</span>Overview</button>
+  <button data-view="village"><span class="n">02</span>Village</button>
+  <button data-view="bridge"><span class="n">03</span>River Bridge</button>
+  <button data-view="mill"><span class="n">04</span>Windmill</button>
+  <button data-view="market"><span class="n">05</span>Lantern Market</button>
 </nav>
 
-<div class="hint">拖拽旋转 · 滚轮缩放 · <b>点击建筑</b>看名字</div>
+<div class="hint">Drag to orbit · scroll to zoom · <b>click a building</b> to see its name</div>
 
 <script type="importmap">
 {
@@ -219,10 +219,10 @@ const state = {
 const SEASON_KEYS = ['spring', 'summer', 'autumn', 'winter']
 
 const SEASONS = {
-  spring: { zh: '春', grass: '#accd80', leaf: '#96c96a', leaf2: '#b8dd8c', blossom: '#f8c3d1', soil: '#bb8f63' },
-  summer: { zh: '夏', grass: '#9dc06d', leaf: '#7cb648', leaf2: '#9ccf6c', blossom: '#f7bccb', soil: '#b0824f' },
-  autumn: { zh: '秋', grass: '#cbb273', leaf: '#d6994f', leaf2: '#c8884a', blossom: '#e9bcbb', soil: '#a1743f' },
-  winter: { zh: '冬', grass: '#f2f6f8', leaf: '#b6c7cd', leaf2: '#d4dfe3', blossom: '#eef3f5', soil: '#8f7a63' },
+  spring: { zh: 'Spring', grass: '#accd80', leaf: '#96c96a', leaf2: '#b8dd8c', blossom: '#f8c3d1', soil: '#bb8f63' },
+  summer: { zh: 'Summer', grass: '#9dc06d', leaf: '#7cb648', leaf2: '#9ccf6c', blossom: '#f7bccb', soil: '#b0824f' },
+  autumn: { zh: 'Autumn', grass: '#cbb273', leaf: '#d6994f', leaf2: '#c8884a', blossom: '#e9bcbb', soil: '#a1743f' },
+  winter: { zh: 'Winter', grass: '#f2f6f8', leaf: '#b6c7cd', leaf2: '#d4dfe3', blossom: '#eef3f5', soil: '#8f7a63' },
 }
 
 /* ── 天空关键帧 [分钟, 屏幕顶部色, 底部雾色] ── */
@@ -1256,7 +1256,7 @@ function makeChurch(x, z, rot) {
   body.position.y = 0.24 + H / 2
   body.castShadow = true
   body.receiveShadow = true
-  body.userData.label = '石教堂'
+  body.userData.label = 'Stone Church'
   g.add(body)
   clickables.push(body)
 
@@ -1269,7 +1269,7 @@ function makeChurch(x, z, rot) {
   tower.scale.set(tw, th, tw)
   tower.position.set(W / 2 + 0.45, 0.24 + th / 2, -D / 2 + 0.75)
   tower.castShadow = true
-  tower.userData.label = '石教堂'
+  tower.userData.label = 'Stone Church'
   g.add(tower)
   clickables.push(tower)
   const spireMat = new THREE.MeshLambertMaterial({ color: new THREE.Color('#4d5d75'), flatShading: true })
@@ -1325,23 +1325,23 @@ function makeChurch(x, z, rot) {
 
 /* ── 建筑布局：西岸密集聚落 + 东岸两三户 ── */
 const HOUSES = [
-  { name: '落星客栈', x: -12.5, z: -12.0, rot: 0.08, w: 3.2, d: 2.6, h: 1.35, floors: 2, wall: '#f6eee0', roof: '#b96a53' },
-  { name: '织星坊',   x: -17.4, z: -7.6, rot: -0.30, w: 2.5, d: 2.1, h: 1.45, wall: '#f5e8da', roof: '#c67a61' },
-  { name: '北岭农舍', x: -6.6,  z: -13.4, rot: 0.14, w: 2.7, d: 2.2, h: 1.4, wall: '#ece1cf', roof: '#9f8060' },
-  { name: '星尘杂货', x: -0.6,  z: -12.4, rot: -0.16, w: 2.6, d: 2.1, h: 1.5, wall: '#f7eee0', roof: '#63819c' },
-  { name: '望河茶馆', x: 3.8,   z: -9.4, rot: 0.26, w: 2.8, d: 2.2, h: 1.4, wall: '#f2e9d8', roof: '#8d9c6d' },
-  { name: '钟楼小屋', x: -8.4,  z: -5.8, rot: -0.22, w: 2.3, d: 2.0, h: 1.6, wall: '#f8efe0', roof: '#63819c' },
-  { name: '磨坊小屋', x: -19.2, z: -1.8, rot: 0.20, w: 2.4, d: 2.0, h: 1.4, wall: '#ede2cc', roof: '#ab7054' },
-  { name: '铁匠铺',   x: -15.0, z: -11.8, rot: 0.12, w: 2.4, d: 2.0, h: 1.4, wall: '#ded2bc', roof: '#845f4b' },
-  { name: '渔夫之家', x: -15.4, z: 5.4, rot: -0.16, w: 2.5, d: 2.1, h: 1.4, wall: '#ece1ce', roof: '#73909e' },
-  { name: '花匠小屋', x: -8.4,  z: 4.4, rot: 0.10, w: 2.4, d: 2.0, h: 1.4, wall: '#f7e9dc', roof: '#cb8d67' },
-  { name: '牧人农舍', x: -10.6, z: 10.2, rot: 0.22, w: 2.7, d: 2.2, h: 1.5, wall: '#ede2cc', roof: '#ab7054' },
-  { name: '面包房',   x: -17.4, z: 10.0, rot: 0.08, w: 2.4, d: 2.0, h: 1.4, wall: '#f5e9d3', roof: '#d07f58' },
-  { name: '南岸民居', x: 13.6,  z: 7.2, rot: -0.26, w: 2.5, d: 2.0, h: 1.4, wall: '#f2e9d8', roof: '#c67a61' },
-  { name: '河畔小屋', x: 15.6,  z: -7.0, rot: 0.18, w: 2.4, d: 2.0, h: 1.4, wall: '#f4ecda', roof: '#9f8060' },
-  { name: '药草铺',   x: -3.2,  z: 2.6,  rot: 0.16, w: 2.3, d: 1.9, h: 1.4, wall: '#f2e8d6', roof: '#81996d' },
-  { name: '渡口小屋', x: 7.4,   z: 7.6,  rot: -0.20, w: 2.4, d: 2.0, h: 1.4, wall: '#f4ecda', roof: '#73909e' },
-  { name: '旧书铺',   x: -7.8,  z: -2.6, rot: -0.12, w: 2.3, d: 1.9, h: 1.45, wall: '#f0e6d2', roof: '#9f7357' },
+  { name: 'Fallen Star Inn', x: -12.5, z: -12.0, rot: 0.08, w: 3.2, d: 2.6, h: 1.35, floors: 2, wall: '#f6eee0', roof: '#b96a53' },
+  { name: 'Starweaver Atelier',   x: -17.4, z: -7.6, rot: -0.30, w: 2.5, d: 2.1, h: 1.45, wall: '#f5e8da', roof: '#c67a61' },
+  { name: 'North Ridge Farmstead', x: -6.6,  z: -13.4, rot: 0.14, w: 2.7, d: 2.2, h: 1.4, wall: '#ece1cf', roof: '#9f8060' },
+  { name: 'Stardust Grocer', x: -0.6,  z: -12.4, rot: -0.16, w: 2.6, d: 2.1, h: 1.5, wall: '#f7eee0', roof: '#63819c' },
+  { name: 'Riverview Teahouse', x: 3.8,   z: -9.4, rot: 0.26, w: 2.8, d: 2.2, h: 1.4, wall: '#f2e9d8', roof: '#8d9c6d' },
+  { name: 'Bell Tower Cottage', x: -8.4,  z: -5.8, rot: -0.22, w: 2.3, d: 2.0, h: 1.6, wall: '#f8efe0', roof: '#63819c' },
+  { name: 'Millers Cottage', x: -19.2, z: -1.8, rot: 0.20, w: 2.4, d: 2.0, h: 1.4, wall: '#ede2cc', roof: '#ab7054' },
+  { name: 'Blacksmith',   x: -15.0, z: -11.8, rot: 0.12, w: 2.4, d: 2.0, h: 1.4, wall: '#ded2bc', roof: '#845f4b' },
+  { name: 'Fishermans House', x: -15.4, z: 5.4, rot: -0.16, w: 2.5, d: 2.1, h: 1.4, wall: '#ece1ce', roof: '#73909e' },
+  { name: 'Gardeners Cottage', x: -8.4,  z: 4.4, rot: 0.10, w: 2.4, d: 2.0, h: 1.4, wall: '#f7e9dc', roof: '#cb8d67' },
+  { name: 'Shepherds Farmstead', x: -10.6, z: 10.2, rot: 0.22, w: 2.7, d: 2.2, h: 1.5, wall: '#ede2cc', roof: '#ab7054' },
+  { name: 'Bakery',   x: -17.4, z: 10.0, rot: 0.08, w: 2.4, d: 2.0, h: 1.4, wall: '#f5e9d3', roof: '#d07f58' },
+  { name: 'South Bank House', x: 13.6,  z: 7.2, rot: -0.26, w: 2.5, d: 2.0, h: 1.4, wall: '#f2e9d8', roof: '#c67a61' },
+  { name: 'Riverside Cottage', x: 15.6,  z: -7.0, rot: 0.18, w: 2.4, d: 2.0, h: 1.4, wall: '#f4ecda', roof: '#9f8060' },
+  { name: 'Herbalist',   x: -3.2,  z: 2.6,  rot: 0.16, w: 2.3, d: 1.9, h: 1.4, wall: '#f2e8d6', roof: '#81996d' },
+  { name: 'Ferrymans Cottage', x: 7.4,   z: 7.6,  rot: -0.20, w: 2.4, d: 2.0, h: 1.4, wall: '#f4ecda', roof: '#73909e' },
+  { name: 'Old Bookshop',   x: -7.8,  z: -2.6, rot: -0.12, w: 2.3, d: 1.9, h: 1.45, wall: '#f0e6d2', roof: '#9f7357' },
 ]
 HOUSES.forEach(makeHouse)
 makeChurch(-1.6, -8.4, 0.1)
@@ -1622,7 +1622,7 @@ function makeWindmill(x, z, rot) {
   tower.position.y = 1.3
   tower.castShadow = true
   tower.receiveShadow = true
-  tower.userData.label = '风车磨坊'
+  tower.userData.label = 'Windmill'
   g.add(tower)
   clickables.push(tower)
 
@@ -1837,11 +1837,11 @@ function updateDayNight() {
 /* ── 时钟相位 ── */
 let lastPhase = ''
 function phaseOf(m) {
-  if (m < 290 || m >= 1235) return ['深夜', '☾']
-  if (m < 400) return ['黎明', '🌅']
-  if (m < 1075) return ['白昼', '☀']
-  if (m < 1165) return ['黄昏', '🌇']
-  return ['夜晚', '☾']
+  if (m < 290 || m >= 1235) return ['Midnight', '☾']
+  if (m < 400) return ['Dawn', '🌅']
+  if (m < 1075) return ['Daylight', '☀']
+  if (m < 1165) return ['Dusk', '🌇']
+  return ['Night', '☾']
 }
 
 /* ── 点击建筑标注 ── */
@@ -1870,7 +1870,7 @@ renderer.domElement.addEventListener('pointerup', e => {
   const hits = raycaster.intersectObjects(clickables, false)
   if (hits.length) {
     const obj = hits[0].object
-    showLabel(obj.userData.label || '星落镇', e.clientX, e.clientY)
+    showLabel(obj.userData.label || 'Starfall', e.clientX, e.clientY)
   }
 })
 

@@ -1,1 +1,786 @@
-[{"id":"arm-assembly-64k-demo","rank":44,"category":"engineering","title":{"en":"A 64 KiB demo in ARM assembly","zh":"ARM 汇编写的 64KiB demo"},"what":{"en":"A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.","zh":"一段塞进 64KiB 的 demoscene 风格视听作品，全部用 ARM 汇编写成，跑在 M5 上。作者说模型一次就写成了。"},"stack":["native"],"shares":["recipe","notes"],"author":{"name":"Allen Goodman","handle":"@0x00B1","url":"https://x.com/0x00B1"},"post":"https://x.com/0x00B1/status/2131492760255369600","posted":"2026-12-11T20:54:09Z","earlyAccess":false,"views":617061,"likes":8853,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg","mp4":"https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4","links":[],"tools":["ARM assembly"],"authorSays":[{"zh":"「第一个汇编写得比我好的模型」","en":"“The first model that writes better assembly than me”"},{"zh":"一次写成（one-shot）","en":"Written in one go (“one-shot”)"}],"prompt":null,"recipe":"https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/arm-assembly-64k-demo.md","note":{"zh":"作者的 X 简介写着在 OpenAI 做研究。","en":"The author's X bio: “research @openai”."},"vs":[]},{"id":"petergostev-322476","rank":47,"category":"engineering","title":{"en":"Craig Federighi rendered in C++","zh":"纯 C++ 写出的 Craig Federighi"},"what":{"en":"An 18-second clip of Craig Federighi made 100% in C++ code; the author's second attempt at the same subject.","zh":"一段 18 秒的片段，Craig Federighi 的形象完全用 C++ 代码做成，是作者第二次尝试这个题材。"},"stack":["native"],"shares":["notes"],"author":{"name":"Peter Gostev","handle":"@petergostev","url":"https://x.com/petergostev"},"post":"https://x.com/petergostev/status/2131487507871322476","posted":"2026-12-11T20:33:17Z","earlyAccess":false,"views":549982,"likes":4924,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg","mp4":"https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4","links":[],"tools":["C++"],"authorSays":[{"zh":"用 C++ 做的，全部是代码","en":"Made in C++, 100% in code"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"kellyv-ai-483303","rank":55,"category":"engineering","title":{"en":"A dense multilayer PCB with BGA, designed in about a day","zh":"一天左右完成的高密度多层 PCB"},"what":{"en":"A PCB with BGA parts and multiple layers: 564 footprints, 9,627 trace segments, 1,450 vias. The author says it took almost a day versus a month with GPT-5.6.","zh":"含 BGA 的多层 PCB，564 个封装、9,627 段走线、1,450 个过孔；作者说用时近一天，之前 GPT-5.6 花了一个月。"},"stack":[],"shares":["notes"],"author":{"name":"KellyV","handle":"@Kellyv_ai","url":"https://x.com/Kellyv_ai"},"post":"https://x.com/Kellyv_ai/status/2131740127005483303","posted":"2026-12-12T13:17:06Z","earlyAccess":false,"views":194929,"likes":2544,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg","mp4":"https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4","links":[],"tools":[],"authorSays":[{"zh":"用 GPT-6.3 几乎一天做完","en":"Took almost one day with GPT-6.3"},{"zh":"封装564、走线9627、过孔1450","en":"564 footprints, 9,627 trace segments, 1,450 vias"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"morbianai-316118","rank":78,"category":"engineering","title":{"en":"A renderer rewritten for DirectX 9.0c from cmd.exe","zh":"改写成 DirectX 9.0c 的渲染器"},"what":{"en":"A 20-second demo of a renderer rewritten for DirectX 9.0c, which the author says the model did straight from cmd.exe.","zh":"一段 20 秒演示，渲染器被改写为 DirectX 9.0c；作者说是模型直接在 cmd.exe 里完成的。"},"stack":[],"shares":[],"author":{"name":"morbian","handle":"@morbianai","url":"https://x.com/morbianai"},"post":"https://x.com/morbianai/status/2131815692152316118","posted":"2026-12-12T18:17:22Z","earlyAccess":false,"views":116236,"likes":1823,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131815458059792384/img/RPehQ19vyRbo35Nb.jpg","mp4":"https://video.twimg.com/amplify_video/2131815458059792384/vid/avc1/1440x1080/i7qIEYh8_gTlVqqr.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"goodside-549836","rank":86,"category":"engineering","title":{"en":"A 16 KiB executable written byte by byte","zh":"逐字节手写的 16 KiB 可执行文件"},"what":{"en":"A 60-second demo of the model writing machine code directly; the author says the 16 KiB executable was written byte by byte with no compiler.","zh":"一段 60 秒演示，模型直接写机器码；作者说 16 KiB 的可执行文件是逐字节写成的，没有编译器。"},"stack":[],"shares":["notes"],"author":{"name":"Riley Goodside (banned@NeurIPS)","handle":"@goodside","url":"https://x.com/goodside"},"post":"https://x.com/goodside/status/2132004419512549836","posted":"2026-12-13T06:47:18Z","earlyAccess":false,"views":298536,"likes":2480,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg","mp4":"https://video.twimg.com/amplify_video/2132003113934499840/vid/avc1/1280x720/cFuocDs2i0LmZjVv.mp4","links":[],"tools":[],"authorSays":[{"zh":"逐字节写成 16 KiB，无编译器","en":"16 KiB executable written byte by byte, no compiler"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"stefan-3d-ai-712415","rank":502,"category":"engineering","title":{"en":"A Unity plugin turning one photo into foliage","zh":"把一张照片变成植物模型的 Unity 插件"},"what":{"en":"A Unity plugin built by Astra in Hermes Agent that makes game-ready foliage from one photo, using Nano Banana 3 images and Meshy; about $0.15 per flower.","zh":"Astra 在 Hermes Agent 里做的 Unity 插件，一张照片生成可用于游戏的植物，用到 Nano Banana 3 和 Meshy，作者说每朵花约 0.15 美元。"},"stack":["engines","media-ai"],"shares":["notes"],"author":{"name":"Stefan 3D AI","handle":"@Stefan_3D_AI","url":"https://x.com/Stefan_3D_AI"},"post":"https://x.com/Stefan_3D_AI/status/2132073866931712415","posted":"2026-12-13T11:23:16Z","earlyAccess":false,"views":42215,"likes":590,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132073420552851457/img/TGnqq7Ue6JL5B71b.jpg","mp4":"https://video.twimg.com/amplify_video/2132073420552851457/vid/avc1/1920x1080/FuAO3t44kyMQtZYU.mp4","links":[],"tools":["Hermes Agent","Unity","Comfy Router","Nano Banana 3","Meshy"],"authorSays":[{"zh":"Astra 经 Hermes 写插件","en":"Astra in Hermes Agent built the plugin"},{"zh":"图片贴图用 Nano Banana 3","en":"Plant images and textures from Nano Banana 3"},{"zh":"每朵花约 $0.15","en":"About $0.15 per flower"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"0interestrates-099179","rank":641,"category":"engineering","title":{"en":"Hand-written weights for a desktop pet cat","zh":"手写权重的桌面宠物猫"},"what":{"en":"A 48-second demo of Miso, a desktop pet cat whose 10,426-parameter neural net has weights Astra wrote by hand.","zh":"一段 48 秒的演示：桌面宠物猫 Miso，它的 10,426 个参数的神经网络，权重由 Astra 手写。"},"stack":[],"shares":["notes"],"author":{"name":"rahul","handle":"@0interestrates","url":"https://x.com/0interestrates"},"post":"https://x.com/0interestrates/status/2131960796792099179","posted":"2026-12-13T03:53:58Z","earlyAccess":false,"views":6798,"likes":162,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131954761750757376/img/TlE1isZEw6fNhaP7.jpg","mp4":"https://video.twimg.com/amplify_video/2131954761750757376/vid/avc1/1112x720/Eig6_J9F3TLUMKWn.mp4","links":[],"tools":[],"authorSays":[{"zh":"权重由 Astra 手写","en":"Astra hand-wrote the weights"},{"zh":"10426 个参数的神经网络","en":"Neural net with 10,426 parameters"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"swaglord-420-495809","rank":890,"category":"engineering","title":{"en":"A decision model for guitar tab transcription","zh":"吉他谱转写中的决策模型"},"what":{"en":"The author switched the decision model to Astra in an open-source tool using GAPS and Basic Pitch, which matched 74 of 76 string and fret positions; code and demo linked.","zh":"作者把一个开源工具的决策模型换成 Astra，工具用 GAPS 和 Basic Pitch，匹配了 76 个弦位品位中的 74 个；附代码和演示。"},"stack":[],"shares":["code","demo","notes"],"author":{"name":"robin","handle":"@swaglord__420","url":"https://x.com/swaglord__420"},"post":"https://x.com/swaglord__420/status/2131934513991495809","posted":"2026-12-13T02:09:32Z","earlyAccess":false,"views":7333,"likes":105,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131934114488229888/img/VjtUrc7xJGYN9oXU.jpg","mp4":"https://video.twimg.com/amplify_video/2131934114488229888/vid/avc1/1080x1350/W48yNB5oOWk-D1xU.mp4","links":[{"label":"Code","url":"https://github.com/robinnnnn/yt-guitar-tabs"},{"label":"Demo","url":"https://youtubetoguitartabs.com/"}],"tools":["GAPS","Basic Pitch"],"authorSays":[{"zh":"Astra 作决策模型","en":"Astra is the decision model"},{"zh":"对上 74/76 个弦品位","en":"Matched 74 of 76 string/fret positions"},{"zh":"完全开源","en":"Fully open source"}],"prompt":null,"recipe":null,"note":null,"vs":["Gemini"]},{"id":"nickbaumann-894131","rank":977,"category":"engineering","title":{"en":"Training a 3v3 soccer player model from scratch","zh":"从零训练 3 对 3 足球模型"},"what":{"en":"The model built a soccer game, then trained a next-goal predictor on 18,000 games; each round 24 model versions played the same 12 games, per the author.","zh":"模型先做了个足球游戏，再用 18000 场比赛训练下一球预测器；作者说每轮有 24 个模型版本打同样的 12 场比赛。"},"stack":[],"shares":["notes"],"author":{"name":"Nick","handle":"@nickbaumann_","url":"https://x.com/nickbaumann_"},"post":"https://x.com/nickbaumann_/status/2131796222448894131","posted":"2026-12-12T17:00:00Z","earlyAccess":false,"views":24267,"likes":159,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131482463734030336/img/TQ9K33Ak_Jmnky9W.jpg","mp4":"https://video.twimg.com/amplify_video/2131482463734030336/vid/avc1/1600x900/_jXmFDf8cJy6BWAv.mp4","links":[],"tools":[],"authorSays":[{"zh":"每轮 24 个模型版本打同样 12 场","en":"Each round, 24 model versions played the same 12 games"},{"zh":"用 18,000 场比赛训练进球预测模型","en":"Trained a next-goal predictor on 18,000 games"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"leapofcode-589552","rank":1169,"category":"engineering","title":{"en":"A small operating system built in 10 minutes","zh":"10 分钟做出的小型操作系统"},"what":{"en":"A 53-second demo of an operating system that the author says was built in 10 minutes, answering the question of why nobody builds OSes with AI.","zh":"一段 53 秒的操作系统演示；作者说用 10 分钟做成，以此回应“为什么没人用 AI 做操作系统”的质疑。"},"stack":[],"shares":["notes"],"author":{"name":"Gaurav","handle":"@Leapofcode","url":"https://x.com/Leapofcode"},"post":"https://x.com/Leapofcode/status/2132090979251589552","posted":"2026-12-13T12:31:16Z","earlyAccess":false,"views":1230,"likes":41,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg","mp4":"https://video.twimg.com/amplify_video/2132090849916014592/vid/avc1/1080x1080/uoJwT0lW-IcvPl-J.mp4","links":[],"tools":[],"authorSays":[{"zh":"10 分钟做完","en":"Built in 10 minutes"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"alexgetmancom-561501","rank":1923,"category":"engineering","title":{"en":"An animation written in ARM64 assembly","zh":"用 ARM64 汇编写的动画"},"what":{"en":"A 32-second animation the author says was written entirely in ARM64 assembly, 34,976 bytes including the music.","zh":"一段 32 秒的动画，作者说完全用 ARM64 汇编写成，含音乐共 34,976 字节。"},"stack":[],"shares":["notes"],"author":{"name":"alex getman","handle":"@alexgetmancom","url":"https://x.com/alexgetmancom"},"post":"https://x.com/alexgetmancom/status/2132091584946561501","posted":"2026-12-13T12:33:40Z","earlyAccess":false,"views":976,"likes":30,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg","mp4":"https://video.twimg.com/amplify_video/2132090574379335680/vid/avc1/1280x720/tb2rArwZSwYYpcQZ.mp4","links":[],"tools":[],"authorSays":[{"zh":"全部用 ARM64 汇编写成","en":"Written entirely in ARM64 assembly"},{"zh":"含音乐共 34976 字节","en":"34,976 bytes including music"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"morbianai-157429","rank":2218,"category":"engineering","title":{"en":"A renderer rewritten for DirectX 9.0c","zh":"改写到 DirectX 9.0c 的渲染器"},"what":{"en":"A 20-second clip of a renderer that GPT-6.3 Astra rewrote for DirectX 9.0c, working from cmd.exe.","zh":"GPT-6.3 Astra 在 cmd.exe 里把一个渲染器改写到 DirectX 9.0c，20 秒演示。"},"stack":[],"shares":["notes"],"author":{"name":"morbian","handle":"@morbianai","url":"https://x.com/morbianai"},"post":"https://x.com/morbianai/status/2132104118483157429","posted":"2026-12-13T13:23:29Z","earlyAccess":false,"views":1657,"likes":28,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132103902417895424/img/-ecy8Te7uHbyi3B8.jpg","mp4":"https://video.twimg.com/amplify_video/2132103902417895424/vid/avc1/1440x1080/Phz6SJmU9qo4RqXU.mp4","links":[],"tools":[],"authorSays":[{"zh":"渲染器改写为 DirectX 9.0c","en":"Renderer rewritten for DirectX 9.0c"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"alexmichael-502278","rank":2222,"category":"engineering","title":{"en":"Circuit board layout and routing","zh":"电路板布局与布线"},"what":{"en":"A 12-second clip of GPT-6.3 Astra placing parts and routing traces on a circuit board, one of the slowest jobs in hardware design.","zh":"一段 12 秒视频，GPT-6.3 Astra 在电路板上摆放元件并布线，这是硬件设计里很耗时的环节。"},"stack":[],"shares":[],"author":{"name":"Alex","handle":"@alexmichael","url":"https://x.com/alexmichael"},"post":"https://x.com/alexmichael/status/2131469768821502278","posted":"2026-12-11T19:22:48Z","earlyAccess":false,"views":2035,"likes":32,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg","mp4":"https://video.twimg.com/amplify_video/2131469736131141632/vid/avc1/1920x1080/aX1EoKIRhzxhRxWg.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"rufuszone-643107","rank":2514,"category":"engineering","title":{"en":"A finite element analysis test","zh":"有限元分析测试"},"what":{"en":"A 34-second test of the model on finite element analysis; the author says it followed the usual steps of pre-processing, meshing, solving and post-processing.","zh":"一段 34 秒的有限元分析测试；作者说模型按前处理、网格划分、求解、后处理的流程进行。"},"stack":[],"shares":["notes"],"author":{"name":"Rufus","handle":"@Rufuszone","url":"https://x.com/Rufuszone"},"post":"https://x.com/Rufuszone/status/2131537833487643107","posted":"2026-12-11T23:53:16Z","earlyAccess":false,"views":18548,"likes":5,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg","mp4":"https://video.twimg.com/amplify_video/2131537729569628160/vid/avc1/1920x1080/_qPEvKg3PTq70dLj.mp4","links":[],"tools":[],"authorSays":[{"zh":"按 FEA 前处理、网格求解、后处理","en":"Followed FEA steps: pre-processing, meshing and solving, post-processing"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"rameadows-660619","rank":2705,"category":"engineering","title":{"en":"A part found, designed and 3D printed","zh":"查找、设计并 3D 打印的零件"},"what":{"en":"The author says about 1.5 hours of model work and 15 minutes of guidance produced a printed part; it looked up the parts from the author's email and printed in about 2 hours on a Bambu Lab P2S.","zh":"作者说约 1.5 小时的模型工作加 15 分钟指导做出了打印件；模型从作者邮件里查零件，在 Bambu Lab P2S 上约 2 小时打完。"},"stack":[],"shares":["notes"],"author":{"name":"Rusty Meadows","handle":"@rameadows","url":"https://x.com/rameadows"},"post":"https://x.com/rameadows/status/2131555190398660619","posted":"2026-12-12T01:02:14Z","earlyAccess":false,"views":1915,"likes":41,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg","mp4":"https://video.twimg.com/amplify_video/2131554121492914176/vid/avc1/1600x1600/hEVOwoyjNtS_-JRK.mp4","links":[],"tools":[],"authorSays":[{"zh":"模型干约1.5小时，人指导15分钟","en":"About 1.5 hours of model work, 15 minutes guidance"},{"zh":"从邮件里查到具体元件","en":"Looked up the parts from the author's email"},{"zh":"拓竹 P2S 打印约2小时","en":"Printed in about 2 hours on a Bambu Lab P2S"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"ayushkumar82274-487116","rank":2724,"category":"engineering","title":{"en":"Mechanical-to-electrical CAD handoff","zh":"机械到电气的 CAD 交接"},"what":{"en":"A 25-second clip of the model automating the handoff from mechanical to electrical CAD and keeping a flexible board layout tied to the 3D design, per the post.","zh":"一段 25 秒的视频，据帖子所述，模型自动完成机械到电气的 CAD 交接，并让柔性电路板布局与 3D 设计保持一致。"},"stack":[],"shares":[],"author":{"name":"Ayush","handle":"@AYUSHKUMAR82274","url":"https://x.com/AYUSHKUMAR82274"},"post":"https://x.com/AYUSHKUMAR82274/status/2131506682895487116","posted":"2026-12-11T21:49:29Z","earlyAccess":false,"views":806,"likes":6,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg","mp4":"https://video.twimg.com/amplify_video/2131506357757157376/vid/avc1/1920x1080/oVmtWqYhQmRSm2Mu.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"ayushkumar82274-791407","rank":2781,"category":"engineering","title":{"en":"Eight-layer PCB layout for a processor and LPDDR4","zh":"处理器与 LPDDR4 的八层 PCB 布局"},"what":{"en":"A 12-second clip of the model laying out an eight-layer PCB for a processor and LPDDR4 memory; the post gives no more detail.","zh":"一段 12 秒的视频，模型为处理器和 LPDDR4 内存做八层 PCB 布局；帖子没有更多说明。"},"stack":[],"shares":[],"author":{"name":"Ayush","handle":"@AYUSHKUMAR82274","url":"https://x.com/AYUSHKUMAR82274"},"post":"https://x.com/AYUSHKUMAR82274/status/2131505523178791407","posted":"2026-12-11T21:44:52Z","earlyAccess":false,"views":1024,"likes":10,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131505330962268160/img/4jvK_QEIqmi0u9SS.jpg","mp4":"https://video.twimg.com/amplify_video/2131505330962268160/vid/avc1/3840x2160/SAum4r7qF5B35Qrg.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"arianitg99-289298","rank":2854,"category":"engineering","title":{"en":"Structural engineering with Astra","zh":"结构工程应用"},"what":{"en":"A 63-second clip applying the model to structural engineering; the post gives no more detail.","zh":"一段 63 秒的视频，把模型用于结构工程；帖子没有更多说明。"},"stack":[],"shares":[],"author":{"name":"Arianit","handle":"@arianitg99","url":"https://x.com/arianitg99"},"post":"https://x.com/arianitg99/status/2131526702979289298","posted":"2026-12-11T23:09:02Z","earlyAccess":false,"views":353,"likes":3,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg","mp4":"https://video.twimg.com/amplify_video/2131524476298743809/vid/avc1/1280x720/RZBF_MsPgAAdIPIM.mp4?tag=14","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]}]
+[
+ {
+  "id": "arm-assembly-64k-demo",
+  "rank": 44,
+  "category": "engineering",
+  "title": {
+   "en": "A 64 KiB demo in ARM assembly",
+   "zh": "A 64 KiB demo in ARM assembly"
+  },
+  "what": {
+   "en": "A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.",
+   "zh": "A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go."
+  },
+  "stack": [
+   "native"
+  ],
+  "shares": [
+   "recipe",
+   "notes"
+  ],
+  "author": {
+   "name": "Allen Goodman",
+   "handle": "@0x00B1",
+   "url": "https://x.com/0x00B1"
+  },
+  "post": "https://x.com/0x00B1/status/2131492760255369600",
+  "posted": "2026-12-11T20:54:09Z",
+  "earlyAccess": false,
+  "views": 617061,
+  "likes": 8853,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4",
+  "links": [],
+  "tools": [
+   "ARM assembly"
+  ],
+  "authorSays": [
+   {
+    "zh": "“The first model that writes better assembly than me”",
+    "en": "“The first model that writes better assembly than me”"
+   },
+   {
+    "zh": "Written in one go (“one-shot”)",
+    "en": "Written in one go (“one-shot”)"
+   }
+  ],
+  "prompt": null,
+  "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/arm-assembly-64k-demo.md",
+  "note": {
+   "zh": "The author's X bio: “research @openai”.",
+   "en": "The author's X bio: “research @openai”."
+  },
+  "vs": []
+ },
+ {
+  "id": "petergostev-322476",
+  "rank": 47,
+  "category": "engineering",
+  "title": {
+   "en": "Craig Federighi rendered in C++",
+   "zh": "Craig Federighi rendered in C++"
+  },
+  "what": {
+   "en": "An 18-second clip of Craig Federighi made 100% in C++ code; the author's second attempt at the same subject.",
+   "zh": "An 18-second clip of Craig Federighi made 100% in C++ code; the author's second attempt at the same subject."
+  },
+  "stack": [
+   "native"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Peter Gostev",
+   "handle": "@petergostev",
+   "url": "https://x.com/petergostev"
+  },
+  "post": "https://x.com/petergostev/status/2131487507871322476",
+  "posted": "2026-12-11T20:33:17Z",
+  "earlyAccess": false,
+  "views": 549982,
+  "likes": 4924,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4",
+  "links": [],
+  "tools": [
+   "C++"
+  ],
+  "authorSays": [
+   {
+    "zh": "Made in C++, 100% in code",
+    "en": "Made in C++, 100% in code"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "kellyv-ai-483303",
+  "rank": 55,
+  "category": "engineering",
+  "title": {
+   "en": "A dense multilayer PCB with BGA, designed in about a day",
+   "zh": "A dense multilayer PCB with BGA, designed in about a day"
+  },
+  "what": {
+   "en": "A PCB with BGA parts and multiple layers: 564 footprints, 9,627 trace segments, 1,450 vias. The author says it took almost a day versus a month with GPT-5.6.",
+   "zh": "A PCB with BGA parts and multiple layers: 564 footprints, 9,627 trace segments, 1,450 vias. The author says it took almost a day versus a month with GPT-5.6."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "KellyV",
+   "handle": "@Kellyv_ai",
+   "url": "https://x.com/Kellyv_ai"
+  },
+  "post": "https://x.com/Kellyv_ai/status/2131740127005483303",
+  "posted": "2026-12-12T13:17:06Z",
+  "earlyAccess": false,
+  "views": 194929,
+  "likes": 2544,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Took almost one day with GPT-6.3",
+    "en": "Took almost one day with GPT-6.3"
+   },
+   {
+    "zh": "564 footprints, 9,627 trace segments, 1,450 vias",
+    "en": "564 footprints, 9,627 trace segments, 1,450 vias"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "morbianai-316118",
+  "rank": 78,
+  "category": "engineering",
+  "title": {
+   "en": "A renderer rewritten for DirectX 9.0c from cmd.exe",
+   "zh": "A renderer rewritten for DirectX 9.0c from cmd.exe"
+  },
+  "what": {
+   "en": "A 20-second demo of a renderer rewritten for DirectX 9.0c, which the author says the model did straight from cmd.exe.",
+   "zh": "A 20-second demo of a renderer rewritten for DirectX 9.0c, which the author says the model did straight from cmd.exe."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "morbian",
+   "handle": "@morbianai",
+   "url": "https://x.com/morbianai"
+  },
+  "post": "https://x.com/morbianai/status/2131815692152316118",
+  "posted": "2026-12-12T18:17:22Z",
+  "earlyAccess": false,
+  "views": 116236,
+  "likes": 1823,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131815458059792384/img/RPehQ19vyRbo35Nb.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131815458059792384/vid/avc1/1440x1080/i7qIEYh8_gTlVqqr.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "goodside-549836",
+  "rank": 86,
+  "category": "engineering",
+  "title": {
+   "en": "A 16 KiB executable written byte by byte",
+   "zh": "A 16 KiB executable written byte by byte"
+  },
+  "what": {
+   "en": "A 60-second demo of the model writing machine code directly; the author says the 16 KiB executable was written byte by byte with no compiler.",
+   "zh": "A 60-second demo of the model writing machine code directly; the author says the 16 KiB executable was written byte by byte with no compiler."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Riley Goodside (banned@NeurIPS)",
+   "handle": "@goodside",
+   "url": "https://x.com/goodside"
+  },
+  "post": "https://x.com/goodside/status/2132004419512549836",
+  "posted": "2026-12-13T06:47:18Z",
+  "earlyAccess": false,
+  "views": 298536,
+  "likes": 2480,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132003113934499840/vid/avc1/1280x720/cFuocDs2i0LmZjVv.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "16 KiB executable written byte by byte, no compiler",
+    "en": "16 KiB executable written byte by byte, no compiler"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "stefan-3d-ai-712415",
+  "rank": 502,
+  "category": "engineering",
+  "title": {
+   "en": "A Unity plugin turning one photo into foliage",
+   "zh": "A Unity plugin turning one photo into foliage"
+  },
+  "what": {
+   "en": "A Unity plugin built by Astra in Hermes Agent that makes game-ready foliage from one photo, using Nano Banana 3 images and Meshy; about $0.15 per flower.",
+   "zh": "A Unity plugin built by Astra in Hermes Agent that makes game-ready foliage from one photo, using Nano Banana 3 images and Meshy; about $0.15 per flower."
+  },
+  "stack": [
+   "engines",
+   "media-ai"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Stefan 3D AI",
+   "handle": "@Stefan_3D_AI",
+   "url": "https://x.com/Stefan_3D_AI"
+  },
+  "post": "https://x.com/Stefan_3D_AI/status/2132073866931712415",
+  "posted": "2026-12-13T11:23:16Z",
+  "earlyAccess": false,
+  "views": 42215,
+  "likes": 590,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132073420552851457/img/TGnqq7Ue6JL5B71b.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132073420552851457/vid/avc1/1920x1080/FuAO3t44kyMQtZYU.mp4",
+  "links": [],
+  "tools": [
+   "Hermes Agent",
+   "Unity",
+   "Comfy Router",
+   "Nano Banana 3",
+   "Meshy"
+  ],
+  "authorSays": [
+   {
+    "zh": "Astra in Hermes Agent built the plugin",
+    "en": "Astra in Hermes Agent built the plugin"
+   },
+   {
+    "zh": "Plant images and textures from Nano Banana 3",
+    "en": "Plant images and textures from Nano Banana 3"
+   },
+   {
+    "zh": "About $0.15 per flower",
+    "en": "About $0.15 per flower"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "0interestrates-099179",
+  "rank": 641,
+  "category": "engineering",
+  "title": {
+   "en": "Hand-written weights for a desktop pet cat",
+   "zh": "Hand-written weights for a desktop pet cat"
+  },
+  "what": {
+   "en": "A 48-second demo of Miso, a desktop pet cat whose 10,426-parameter neural net has weights Astra wrote by hand.",
+   "zh": "A 48-second demo of Miso, a desktop pet cat whose 10,426-parameter neural net has weights Astra wrote by hand."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "rahul",
+   "handle": "@0interestrates",
+   "url": "https://x.com/0interestrates"
+  },
+  "post": "https://x.com/0interestrates/status/2131960796792099179",
+  "posted": "2026-12-13T03:53:58Z",
+  "earlyAccess": false,
+  "views": 6798,
+  "likes": 162,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131954761750757376/img/TlE1isZEw6fNhaP7.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131954761750757376/vid/avc1/1112x720/Eig6_J9F3TLUMKWn.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Astra hand-wrote the weights",
+    "en": "Astra hand-wrote the weights"
+   },
+   {
+    "zh": "Neural net with 10,426 parameters",
+    "en": "Neural net with 10,426 parameters"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "swaglord-420-495809",
+  "rank": 890,
+  "category": "engineering",
+  "title": {
+   "en": "A decision model for guitar tab transcription",
+   "zh": "A decision model for guitar tab transcription"
+  },
+  "what": {
+   "en": "The author switched the decision model to Astra in an open-source tool using GAPS and Basic Pitch, which matched 74 of 76 string and fret positions; code and demo linked.",
+   "zh": "The author switched the decision model to Astra in an open-source tool using GAPS and Basic Pitch, which matched 74 of 76 string and fret positions; code and demo linked."
+  },
+  "stack": [],
+  "shares": [
+   "code",
+   "demo",
+   "notes"
+  ],
+  "author": {
+   "name": "robin",
+   "handle": "@swaglord__420",
+   "url": "https://x.com/swaglord__420"
+  },
+  "post": "https://x.com/swaglord__420/status/2131934513991495809",
+  "posted": "2026-12-13T02:09:32Z",
+  "earlyAccess": false,
+  "views": 7333,
+  "likes": 105,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131934114488229888/img/VjtUrc7xJGYN9oXU.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131934114488229888/vid/avc1/1080x1350/W48yNB5oOWk-D1xU.mp4",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/robinnnnn/yt-guitar-tabs"
+   },
+   {
+    "label": "Demo",
+    "url": "https://youtubetoguitartabs.com/"
+   }
+  ],
+  "tools": [
+   "GAPS",
+   "Basic Pitch"
+  ],
+  "authorSays": [
+   {
+    "zh": "Astra is the decision model",
+    "en": "Astra is the decision model"
+   },
+   {
+    "zh": "Matched 74 of 76 string/fret positions",
+    "en": "Matched 74 of 76 string/fret positions"
+   },
+   {
+    "zh": "Fully open source",
+    "en": "Fully open source"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": [
+   "Gemini"
+  ]
+ },
+ {
+  "id": "nickbaumann-894131",
+  "rank": 977,
+  "category": "engineering",
+  "title": {
+   "en": "Training a 3v3 soccer player model from scratch",
+   "zh": "Training a 3v3 soccer player model from scratch"
+  },
+  "what": {
+   "en": "The model built a soccer game, then trained a next-goal predictor on 18,000 games; each round 24 model versions played the same 12 games, per the author.",
+   "zh": "The model built a soccer game, then trained a next-goal predictor on 18,000 games; each round 24 model versions played the same 12 games, per the author."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Nick",
+   "handle": "@nickbaumann_",
+   "url": "https://x.com/nickbaumann_"
+  },
+  "post": "https://x.com/nickbaumann_/status/2131796222448894131",
+  "posted": "2026-12-12T17:00:00Z",
+  "earlyAccess": false,
+  "views": 24267,
+  "likes": 159,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131482463734030336/img/TQ9K33Ak_Jmnky9W.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131482463734030336/vid/avc1/1600x900/_jXmFDf8cJy6BWAv.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Each round, 24 model versions played the same 12 games",
+    "en": "Each round, 24 model versions played the same 12 games"
+   },
+   {
+    "zh": "Trained a next-goal predictor on 18,000 games",
+    "en": "Trained a next-goal predictor on 18,000 games"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "leapofcode-589552",
+  "rank": 1169,
+  "category": "engineering",
+  "title": {
+   "en": "A small operating system built in 10 minutes",
+   "zh": "A small operating system built in 10 minutes"
+  },
+  "what": {
+   "en": "A 53-second demo of an operating system that the author says was built in 10 minutes, answering the question of why nobody builds OSes with AI.",
+   "zh": "A 53-second demo of an operating system that the author says was built in 10 minutes, answering the question of why nobody builds OSes with AI."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Gaurav",
+   "handle": "@Leapofcode",
+   "url": "https://x.com/Leapofcode"
+  },
+  "post": "https://x.com/Leapofcode/status/2132090979251589552",
+  "posted": "2026-12-13T12:31:16Z",
+  "earlyAccess": false,
+  "views": 1230,
+  "likes": 41,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132090849916014592/vid/avc1/1080x1080/uoJwT0lW-IcvPl-J.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Built in 10 minutes",
+    "en": "Built in 10 minutes"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "alexgetmancom-561501",
+  "rank": 1923,
+  "category": "engineering",
+  "title": {
+   "en": "An animation written in ARM64 assembly",
+   "zh": "An animation written in ARM64 assembly"
+  },
+  "what": {
+   "en": "A 32-second animation the author says was written entirely in ARM64 assembly, 34,976 bytes including the music.",
+   "zh": "A 32-second animation the author says was written entirely in ARM64 assembly, 34,976 bytes including the music."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "alex getman",
+   "handle": "@alexgetmancom",
+   "url": "https://x.com/alexgetmancom"
+  },
+  "post": "https://x.com/alexgetmancom/status/2132091584946561501",
+  "posted": "2026-12-13T12:33:40Z",
+  "earlyAccess": false,
+  "views": 976,
+  "likes": 30,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132090574379335680/vid/avc1/1280x720/tb2rArwZSwYYpcQZ.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Written entirely in ARM64 assembly",
+    "en": "Written entirely in ARM64 assembly"
+   },
+   {
+    "zh": "34,976 bytes including music",
+    "en": "34,976 bytes including music"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "morbianai-157429",
+  "rank": 2218,
+  "category": "engineering",
+  "title": {
+   "en": "A renderer rewritten for DirectX 9.0c",
+   "zh": "A renderer rewritten for DirectX 9.0c"
+  },
+  "what": {
+   "en": "A 20-second clip of a renderer that GPT-6.3 Astra rewrote for DirectX 9.0c, working from cmd.exe.",
+   "zh": "A 20-second clip of a renderer that GPT-6.3 Astra rewrote for DirectX 9.0c, working from cmd.exe."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "morbian",
+   "handle": "@morbianai",
+   "url": "https://x.com/morbianai"
+  },
+  "post": "https://x.com/morbianai/status/2132104118483157429",
+  "posted": "2026-12-13T13:23:29Z",
+  "earlyAccess": false,
+  "views": 1657,
+  "likes": 28,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132103902417895424/img/-ecy8Te7uHbyi3B8.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132103902417895424/vid/avc1/1440x1080/Phz6SJmU9qo4RqXU.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Renderer rewritten for DirectX 9.0c",
+    "en": "Renderer rewritten for DirectX 9.0c"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "alexmichael-502278",
+  "rank": 2222,
+  "category": "engineering",
+  "title": {
+   "en": "Circuit board layout and routing",
+   "zh": "Circuit board layout and routing"
+  },
+  "what": {
+   "en": "A 12-second clip of GPT-6.3 Astra placing parts and routing traces on a circuit board, one of the slowest jobs in hardware design.",
+   "zh": "A 12-second clip of GPT-6.3 Astra placing parts and routing traces on a circuit board, one of the slowest jobs in hardware design."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Alex",
+   "handle": "@alexmichael",
+   "url": "https://x.com/alexmichael"
+  },
+  "post": "https://x.com/alexmichael/status/2131469768821502278",
+  "posted": "2026-12-11T19:22:48Z",
+  "earlyAccess": false,
+  "views": 2035,
+  "likes": 32,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131469736131141632/vid/avc1/1920x1080/aX1EoKIRhzxhRxWg.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "rufuszone-643107",
+  "rank": 2514,
+  "category": "engineering",
+  "title": {
+   "en": "A finite element analysis test",
+   "zh": "A finite element analysis test"
+  },
+  "what": {
+   "en": "A 34-second test of the model on finite element analysis; the author says it followed the usual steps of pre-processing, meshing, solving and post-processing.",
+   "zh": "A 34-second test of the model on finite element analysis; the author says it followed the usual steps of pre-processing, meshing, solving and post-processing."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Rufus",
+   "handle": "@Rufuszone",
+   "url": "https://x.com/Rufuszone"
+  },
+  "post": "https://x.com/Rufuszone/status/2131537833487643107",
+  "posted": "2026-12-11T23:53:16Z",
+  "earlyAccess": false,
+  "views": 18548,
+  "likes": 5,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131537729569628160/vid/avc1/1920x1080/_qPEvKg3PTq70dLj.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Followed FEA steps: pre-processing, meshing and solving, post-processing",
+    "en": "Followed FEA steps: pre-processing, meshing and solving, post-processing"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "rameadows-660619",
+  "rank": 2705,
+  "category": "engineering",
+  "title": {
+   "en": "A part found, designed and 3D printed",
+   "zh": "A part found, designed and 3D printed"
+  },
+  "what": {
+   "en": "The author says about 1.5 hours of model work and 15 minutes of guidance produced a printed part; it looked up the parts from the author's email and printed in about 2 hours on a Bambu Lab P2S.",
+   "zh": "The author says about 1.5 hours of model work and 15 minutes of guidance produced a printed part; it looked up the parts from the author's email and printed in about 2 hours on a Bambu Lab P2S."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Rusty Meadows",
+   "handle": "@rameadows",
+   "url": "https://x.com/rameadows"
+  },
+  "post": "https://x.com/rameadows/status/2131555190398660619",
+  "posted": "2026-12-12T01:02:14Z",
+  "earlyAccess": false,
+  "views": 1915,
+  "likes": 41,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131554121492914176/vid/avc1/1600x1600/hEVOwoyjNtS_-JRK.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "About 1.5 hours of model work, 15 minutes guidance",
+    "en": "About 1.5 hours of model work, 15 minutes guidance"
+   },
+   {
+    "zh": "Looked up the parts from the author's email",
+    "en": "Looked up the parts from the author's email"
+   },
+   {
+    "zh": "Printed in about 2 hours on a Bambu Lab P2S",
+    "en": "Printed in about 2 hours on a Bambu Lab P2S"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "ayushkumar82274-487116",
+  "rank": 2724,
+  "category": "engineering",
+  "title": {
+   "en": "Mechanical-to-electrical CAD handoff",
+   "zh": "Mechanical-to-electrical CAD handoff"
+  },
+  "what": {
+   "en": "A 25-second clip of the model automating the handoff from mechanical to electrical CAD and keeping a flexible board layout tied to the 3D design, per the post.",
+   "zh": "A 25-second clip of the model automating the handoff from mechanical to electrical CAD and keeping a flexible board layout tied to the 3D design, per the post."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Ayush",
+   "handle": "@AYUSHKUMAR82274",
+   "url": "https://x.com/AYUSHKUMAR82274"
+  },
+  "post": "https://x.com/AYUSHKUMAR82274/status/2131506682895487116",
+  "posted": "2026-12-11T21:49:29Z",
+  "earlyAccess": false,
+  "views": 806,
+  "likes": 6,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131506357757157376/vid/avc1/1920x1080/oVmtWqYhQmRSm2Mu.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "ayushkumar82274-791407",
+  "rank": 2781,
+  "category": "engineering",
+  "title": {
+   "en": "Eight-layer PCB layout for a processor and LPDDR4",
+   "zh": "Eight-layer PCB layout for a processor and LPDDR4"
+  },
+  "what": {
+   "en": "A 12-second clip of the model laying out an eight-layer PCB for a processor and LPDDR4 memory; the post gives no more detail.",
+   "zh": "A 12-second clip of the model laying out an eight-layer PCB for a processor and LPDDR4 memory; the post gives no more detail."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Ayush",
+   "handle": "@AYUSHKUMAR82274",
+   "url": "https://x.com/AYUSHKUMAR82274"
+  },
+  "post": "https://x.com/AYUSHKUMAR82274/status/2131505523178791407",
+  "posted": "2026-12-11T21:44:52Z",
+  "earlyAccess": false,
+  "views": 1024,
+  "likes": 10,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131505330962268160/img/4jvK_QEIqmi0u9SS.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131505330962268160/vid/avc1/3840x2160/SAum4r7qF5B35Qrg.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "arianitg99-289298",
+  "rank": 2854,
+  "category": "engineering",
+  "title": {
+   "en": "Structural engineering with Astra",
+   "zh": "Structural engineering with Astra"
+  },
+  "what": {
+   "en": "A 63-second clip applying the model to structural engineering; the post gives no more detail.",
+   "zh": "A 63-second clip applying the model to structural engineering; the post gives no more detail."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Arianit",
+   "handle": "@arianitg99",
+   "url": "https://x.com/arianitg99"
+  },
+  "post": "https://x.com/arianitg99/status/2131526702979289298",
+  "posted": "2026-12-11T23:09:02Z",
+  "earlyAccess": false,
+  "views": 353,
+  "likes": 3,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131524476298743809/vid/avc1/1280x720/RZBF_MsPgAAdIPIM.mp4?tag=14",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ }
+]

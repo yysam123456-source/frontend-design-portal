@@ -9,7 +9,7 @@ export const componentData: Record<string, ComponentEntry[]> = {
       category: 'text-animation',
       style: ['blur', 'reveal', 'typography'],
       techStack: ['React', 'TypeScript', 'Tailwind CSS'],
-      description: '文字逐字模糊显现动画，支持自定义模糊强度和延迟。',
+      description: 'Character-by-character blur reveal animation with configurable blur strength and delay.',
       demoUrl: 'https://reactbits.dev/text-animations/blur-text',
       codeSnippet: {
         language: 'tsx',
@@ -36,7 +36,7 @@ export default function App() {
       category: 'text-animation',
       style: ['scramble', 'decode', 'cyberpunk'],
       techStack: ['React', 'TypeScript', 'CSS'],
-      description: '文字逐字解码动画，带有赛博朋克风格的字符扰动效果。',
+      description: 'Character-by-character decoding animation with a cyberpunk glyph-scramble effect.',
       demoUrl: 'https://reactbits.dev/text-animations/decoded-text',
       codeSnippet: {
         language: 'tsx',
@@ -61,7 +61,7 @@ export default function App() {
       category: 'background',
       style: ['gradient', 'grain', 'noise'],
       techStack: ['React', 'TypeScript', 'CSS'],
-      description: '带颗粒噪点纹理的渐变背景组件，营造复古胶片质感。',
+      description: 'Gradient background component with a grainy noise texture for a vintage film look.',
       demoUrl: 'https://reactbits.dev/backgrounds/grainient',
       codeSnippet: {
         language: 'tsx',
@@ -88,7 +88,7 @@ export default function App() {
       category: 'animation',
       style: ['ease', 'transform', 'dom'],
       techStack: ['JavaScript', 'ESM'],
-      description: '基础的 DOM 元素位移动画，展示 Anime.js 简洁的 API。',
+      description: 'A basic DOM element translation animation demonstrating Anime.js’s concise API.',
       demoUrl: 'https://animejs.com/documentation/#staggeringBasics',
       codeSnippet: {
         language: 'js',
@@ -113,7 +113,7 @@ animate('.square', {
       category: 'animation',
       style: ['svg', 'path', 'draw'],
       techStack: ['JavaScript', 'ESM'],
-      description: 'SVG 路径描边动画，支持 stroke-dashoffset 动画。',
+      description: 'SVG path drawing animation driven by stroke-dashoffset.',
       demoUrl: 'https://animejs.com/documentation/#svgMotionPath',
       codeSnippet: {
         language: 'js',
@@ -136,7 +136,7 @@ animate('#path', {
       category: 'button',
       style: ['neon', 'glow', 'hover'],
       techStack: ['HTML', 'CSS'],
-      description: '霓虹发光按钮效果，悬停时产生辉光扩散动画。',
+      description: 'Neon glowing button that blooms with a spreading glow on hover.',
       demoUrl: 'https://uiverse.io/buttons',
       codeSnippet: {
         language: 'html',
@@ -170,7 +170,7 @@ animate('#path', {
       category: 'card',
       style: ['glassmorphism', 'blur', 'modern'],
       techStack: ['HTML', 'CSS'],
-      description: '毛玻璃效果卡片，带有背景模糊和半透明边框。',
+      description: 'Frosted-glass card with backdrop blur and translucent borders.',
       demoUrl: 'https://uiverse.io/cards',
       codeSnippet: {
         language: 'html',
@@ -200,7 +200,7 @@ animate('#path', {
       category: 'interaction',
       style: ['spring', 'physics', 'card'],
       techStack: ['React', 'Tailwind CSS', 'Framer Motion'],
-      description: '带有弹性物理效果的卡片悬停交互，使用 Framer Motion spring。',
+      description: 'Card hover interaction with springy physics, built on Framer Motion spring.',
       demoUrl: 'https://animata.design/interaction/bouncy-cards',
       codeSnippet: {
         language: 'tsx',
@@ -227,7 +227,7 @@ export default function BouncyCard() {
       category: 'text-animation',
       style: ['marquee', 'infinite', 'scroll'],
       techStack: ['React', 'Tailwind CSS'],
-      description: '无限循环的跑马灯文字效果，支持水平和垂直方向。',
+      description: 'Infinite looping marquee text that works horizontally or vertically.',
       demoUrl: 'https://animata.design/text/marquee',
       codeSnippet: {
         language: 'tsx',
@@ -254,7 +254,7 @@ export default function BouncyCard() {
       category: 'ui-component',
       style: ['terminal', 'code', 'dark'],
       techStack: ['React', 'Next.js', 'Tailwind CSS'],
-      description: '仿终端风格的代码展示组件，带有光标闪烁和命令行效果。',
+      description: 'Terminal-style code display component with a blinking cursor and command-line look.',
       demoUrl: 'https://eldoraui.site/docs/components/terminal',
       codeSnippet: {
         language: 'tsx',
@@ -280,7 +280,7 @@ export default function App() {
       category: 'hud',
       style: ['game-ui', 'zelda', 'pixel'],
       techStack: ['React', 'Less', 'TypeScript'],
-      description: '塞尔达风格的心形生命值条，支持当前值、最大值和 bonus 心。',
+      description: 'Zelda-style heart health bar supporting current value, max value and bonus hearts.',
       demoUrl: 'https://chaos-xxl.github.io/zelda-hyrule-ui/#/docs',
       codeSnippet: {
         language: 'tsx',
@@ -302,7 +302,7 @@ export default function App() {
       category: 'background',
       style: ['sheikah', 'glow', 'dark'],
       techStack: ['React', 'Less', 'TypeScript'],
-      description: '希卡之石风格的暗色背景，带有扫描线动画效果。',
+      description: 'Sheikah Slate-style dark background with an animated scanline effect.',
       demoUrl: 'https://chaos-xxl.github.io/zelda-hyrule-ui/#/docs',
       codeSnippet: {
         language: 'tsx',
@@ -329,7 +329,7 @@ export default function App() {
       category: 'logo-animation',
       style: ['svg', 'reveal', 'minimal'],
       techStack: ['SVG', 'CSS Animation'],
-      description: '品牌 Logo 水平展开动画，1900ms 时长，平滑的 SVG 路径动画。',
+      description: 'Brand logo horizontal unfold animation, 1900 ms, smooth SVG path animation.',
       demoUrl: 'https://nolangz.github.io/pixel2motion/',
       codeSnippet: {
         language: 'html',

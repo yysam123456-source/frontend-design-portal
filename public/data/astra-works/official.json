@@ -1,1 +1,423 @@
-[{"id":"gpt-6-3-astra-launch-film","rank":1,"category":"official","title":{"en":"The launch film 6.3 Astra made itself","zh":"6.3 Astra 自己做的发布片"},"what":{"en":"OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it.","zh":"OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的。我们没找到公开的制作过程，也不知道人参与了多少。"},"stack":[],"shares":["recipe"],"author":{"name":"OpenAI","handle":"@OpenAI","url":"https://x.com/OpenAI"},"post":"https://x.com/OpenAI/status/2131466959531442389","posted":"2026-12-11T19:11:38Z","earlyAccess":false,"views":19249733,"likes":91284,"cover":"https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg","mp4":"https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4","links":[{"label":"Demo","url":"https://openai.com/index/introducing-gpt-6-3-astra/"}],"tools":[],"authorSays":[],"prompt":null,"recipe":"https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/gpt-6-3-astra-launch-film.md","note":null,"vs":[]},{"id":"openaidevs-945381","rank":8,"category":"official","title":{"en":"OpenAI Devs launch video for GPT-6.3 Astra","zh":"GPT-6.3 Astra 官方发布视频"},"what":{"en":"A 76-second launch video from @OpenAIDevs presenting GPT-6.3 Astra as its top model for coding, design and professional work.","zh":"OpenAI Devs 发布的 76 秒介绍视频，称 GPT-6.3 Astra 是面向编程、设计和专业工作的新旗舰模型。"},"stack":[],"shares":[],"author":{"name":"OpenAI Developers","handle":"@OpenAIDevs","url":"https://x.com/OpenAIDevs"},"post":"https://x.com/OpenAIDevs/status/2131467777986945381","posted":"2026-12-11T19:14:53Z","earlyAccess":false,"views":2366002,"likes":12011,"cover":"https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg","mp4":"https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"chatgpt-140040","rank":18,"category":"official","title":{"en":"ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2","zh":"ChatGPT 官方的新旧模型对比"},"what":{"en":"A 49-second video from the ChatGPT account setting GPT-6.3 Astra against GPT-6.2, with a demo link; the post doesn't say what task they were given.","zh":"ChatGPT 官方账号的 49 秒视频，对比 GPT-6.3 Astra 与 GPT-6.2，附演示链接，没说比的是什么任务。"},"stack":[],"shares":[],"author":{"name":"ChatGPT","handle":"@ChatGPT","url":"https://x.com/ChatGPT"},"post":"https://x.com/ChatGPT/status/2131482018211140040","posted":"2026-12-11T20:11:28Z","earlyAccess":false,"views":887280,"likes":10619,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg","mp4":"https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4","links":[{"label":"Demo","url":"https://openai.com/index/introducing-gpt-6-3-astra/"}],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":["GPT-6.2"]},{"id":"openai-823298","rank":24,"category":"official","title":{"en":"OpenAI demo of Astra perceiving motion and sound","zh":"OpenAI 演示 Astra 感知动作和声音"},"what":{"en":"A 75-second video from OpenAI showing GPT-6.3 Astra taking in motion and sound directly, which OpenAI says its models could not do before.","zh":"OpenAI 发布的 75 秒视频，演示 GPT-6.3 Astra 直接感知画面里的动作和声音，OpenAI 称这是首次做到。"},"stack":[],"shares":[],"author":{"name":"OpenAI","handle":"@OpenAI","url":"https://x.com/OpenAI"},"post":"https://x.com/OpenAI/status/2131478217202823298","posted":"2026-12-11T19:56:22Z","earlyAccess":false,"views":1112718,"likes":7029,"cover":"https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg","mp4":"https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"chatgpt-703535","rank":60,"category":"official","title":{"en":"ChatGPT account reel of community GPT-6.3 Astra builds","zh":"ChatGPT 官方转发的社区作品集锦"},"what":{"en":"A 60-second reel from the ChatGPT account of things people built with the model, with sound; the post names GPT-6.2 for comparison.","zh":"ChatGPT 官方账号发布的 60 秒集锦，展示大家用该模型做的作品，带声音。"},"stack":[],"shares":[],"author":{"name":"ChatGPT","handle":"@ChatGPT","url":"https://x.com/ChatGPT"},"post":"https://x.com/ChatGPT/status/2131516978896703535","posted":"2026-12-11T22:30:24Z","earlyAccess":false,"views":476169,"likes":5970,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg","mp4":"https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":["GPT-6.2"]},{"id":"openaidevs-729453","rank":99,"category":"official","title":{"en":"Audio and video understanding in Codex and the APIs","zh":"Codex 与 API 的音视频理解"},"what":{"en":"A 151-second OpenAI Devs video with demos of the model taking in audio and video, in Codex and in two of the company's APIs.","zh":"OpenAI Devs 的 151 秒视频，带演示，介绍模型在 Codex 以及 Responses 和 Agents 两个 API 中理解音频与视频。"},"stack":["codex"],"shares":["notes"],"author":{"name":"OpenAI Developers","handle":"@OpenAIDevs","url":"https://x.com/OpenAIDevs"},"post":"https://x.com/OpenAIDevs/status/2131497013447729453","posted":"2026-12-11T21:11:03Z","earlyAccess":false,"views":242987,"likes":2134,"cover":"https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg","mp4":"https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4","links":[{"label":"Demo","url":"https://developers.openai.com/api/docs/guides/audio-understanding"},{"label":"Demo","url":"https://developers.openai.com/api/docs/guides/tools-video-understanding"}],"tools":["Codex"],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"openaidevs-320247","rank":213,"category":"official","title":{"en":"Persistent mode in Codex and the API","zh":"Codex 与 API 的 Persistent 模式"},"what":{"en":"A 17-second OpenAI Devs demo of persistent mode, letting the model work to a deadline or without interruption until done; demo linked.","zh":"OpenAI Devs 的 17 秒演示，介绍 persistent 模式：可设定期限，也可让模型不间断工作到任务完成，附演示。"},"stack":["codex"],"shares":["notes"],"author":{"name":"OpenAI Developers","handle":"@OpenAIDevs","url":"https://x.com/OpenAIDevs"},"post":"https://x.com/OpenAIDevs/status/2131467829304320247","posted":"2026-12-11T19:15:05Z","earlyAccess":false,"views":93488,"likes":740,"cover":"https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg","mp4":"https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16","links":[{"label":"Demo","url":"https://openai.com/index/introducing-gpt-6-3-astra"}],"tools":["Codex"],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"chatgpt-882591","rank":270,"category":"official","title":{"en":"ChatGPT's video on GPT-6.3 Astra as a collaborator","zh":"ChatGPT 官方介绍协作能力的视频"},"what":{"en":"A 28-second ChatGPT video presenting the model as faster and a better collaborator that communicates clearly and uses your context.","zh":"ChatGPT 官方的 28 秒视频，介绍该模型更快、更善于协作，沟通清晰并能用好上下文。"},"stack":[],"shares":[],"author":{"name":"ChatGPT","handle":"@ChatGPT","url":"https://x.com/ChatGPT"},"post":"https://x.com/ChatGPT/status/2131482222347882591","posted":"2026-12-11T20:12:17Z","earlyAccess":false,"views":96600,"likes":628,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131482020492824576/img/LCmw60J_XFByaVSi.jpg","mp4":"https://video.twimg.com/amplify_video/2131482020492824576/vid/avc1/1440x1080/Yb1VWbTxztNUEblz.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"openaidevs-233146","rank":276,"category":"official","title":{"en":"Audio processed directly as tokens","zh":"直接把音频当 token 处理"},"what":{"en":"A 75-second OpenAI Devs demo of the model handling audio directly as tokens, as it does text and images. Demo linked.","zh":"OpenAI Devs 的 75 秒演示，模型像处理文本和图像一样直接把音频当作 token 处理，附演示链接。"},"stack":[],"shares":[],"author":{"name":"OpenAI Developers","handle":"@OpenAIDevs","url":"https://x.com/OpenAIDevs"},"post":"https://x.com/OpenAIDevs/status/2131467944186233146","posted":"2026-12-11T19:15:33Z","earlyAccess":false,"views":50188,"likes":521,"cover":"https://pbs.twimg.com/media/HZR_ejSaEAEOpl9.jpg","mp4":"https://video.twimg.com/amplify_video/2131467842944196608/vid/avc1/1920x1080/2zOLarqaGsBLBO1k.mp4?tag=16","links":[{"label":"Demo","url":"https://openai.com/index/introducing-gpt-6-3-astra"}],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"victornunez-886877","rank":368,"category":"official","title":{"en":"A launch teaser for GPT-6.3 Astra","zh":"GPT-6.3 Astra 发布预告"},"what":{"en":"An 18-second launch clip from OpenAI staff introducing GPT-6.3 Astra as the new flagship model.","zh":"OpenAI 员工发布的 18 秒发布短片，介绍 GPT-6.3 Astra 为新的旗舰模型。"},"stack":[],"shares":[],"author":{"name":"Victor E. Nunez","handle":"@victornunez","url":"https://x.com/victornunez"},"post":"https://x.com/victornunez/status/2131467269821886877","posted":"2026-12-11T19:12:52Z","earlyAccess":false,"views":19266,"likes":337,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131467202612076544/img/5CK92bhFJkiFAO9k.jpg","mp4":"https://video.twimg.com/amplify_video/2131467202612076544/vid/avc1/2622x1206/gr6eKvPNwOdsDH3i.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"dylanabruscato-380497","rank":1107,"category":"official","title":{"en":"An Easter egg on the launch page","zh":"发布页上的一个彩蛋"},"what":{"en":"A 21-second clip of a hidden Easter egg on the GPT-6.3 Astra launch page; the post doesn't explain how it was made.","zh":"一段约 21 秒的视频，展示 GPT-6.3 Astra 发布页上藏的一个小彩蛋，帖子没说是怎么做的。"},"stack":[],"shares":[],"author":{"name":"Dylan Abruscato","handle":"@DylanAbruscato","url":"https://x.com/DylanAbruscato"},"post":"https://x.com/DylanAbruscato/status/2131490848307380497","posted":"2026-12-11T20:46:34Z","earlyAccess":false,"views":9867,"likes":82,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg","mp4":"https://video.twimg.com/amplify_video/2131490771333517312/vid/avc1/1320x2268/U92xP2v2JDRzkISR.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]}]
+[
+ {
+  "id": "gpt-6-3-astra-launch-film",
+  "rank": 1,
+  "category": "official",
+  "title": {
+   "en": "The launch film 6.3 Astra made itself",
+   "zh": "The launch film 6.3 Astra made itself"
+  },
+  "what": {
+   "en": "OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it.",
+   "zh": "OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it."
+  },
+  "stack": [],
+  "shares": [
+   "recipe"
+  ],
+  "author": {
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "url": "https://x.com/OpenAI"
+  },
+  "post": "https://x.com/OpenAI/status/2131466959531442389",
+  "posted": "2026-12-11T19:11:38Z",
+  "earlyAccess": false,
+  "views": 19249733,
+  "likes": 91284,
+  "cover": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   }
+  ],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/gpt-6-3-astra-launch-film.md",
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "openaidevs-945381",
+  "rank": 8,
+  "category": "official",
+  "title": {
+   "en": "OpenAI Devs launch video for GPT-6.3 Astra",
+   "zh": "OpenAI Devs launch video for GPT-6.3 Astra"
+  },
+  "what": {
+   "en": "A 76-second launch video from @OpenAIDevs presenting GPT-6.3 Astra as its top model for coding, design and professional work.",
+   "zh": "A 76-second launch video from @OpenAIDevs presenting GPT-6.3 Astra as its top model for coding, design and professional work."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "OpenAI Developers",
+   "handle": "@OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs"
+  },
+  "post": "https://x.com/OpenAIDevs/status/2131467777986945381",
+  "posted": "2026-12-11T19:14:53Z",
+  "earlyAccess": false,
+  "views": 2366002,
+  "likes": 12011,
+  "cover": "https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "chatgpt-140040",
+  "rank": 18,
+  "category": "official",
+  "title": {
+   "en": "ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2",
+   "zh": "ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2"
+  },
+  "what": {
+   "en": "A 49-second video from the ChatGPT account setting GPT-6.3 Astra against GPT-6.2, with a demo link; the post doesn't say what task they were given.",
+   "zh": "A 49-second video from the ChatGPT account setting GPT-6.3 Astra against GPT-6.2, with a demo link; the post doesn't say what task they were given."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "ChatGPT",
+   "handle": "@ChatGPT",
+   "url": "https://x.com/ChatGPT"
+  },
+  "post": "https://x.com/ChatGPT/status/2131482018211140040",
+  "posted": "2026-12-11T20:11:28Z",
+  "earlyAccess": false,
+  "views": 887280,
+  "likes": 10619,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   }
+  ],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": [
+   "GPT-6.2"
+  ]
+ },
+ {
+  "id": "openai-823298",
+  "rank": 24,
+  "category": "official",
+  "title": {
+   "en": "OpenAI demo of Astra perceiving motion and sound",
+   "zh": "OpenAI demo of Astra perceiving motion and sound"
+  },
+  "what": {
+   "en": "A 75-second video from OpenAI showing GPT-6.3 Astra taking in motion and sound directly, which OpenAI says its models could not do before.",
+   "zh": "A 75-second video from OpenAI showing GPT-6.3 Astra taking in motion and sound directly, which OpenAI says its models could not do before."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "OpenAI",
+   "handle": "@OpenAI",
+   "url": "https://x.com/OpenAI"
+  },
+  "post": "https://x.com/OpenAI/status/2131478217202823298",
+  "posted": "2026-12-11T19:56:22Z",
+  "earlyAccess": false,
+  "views": 1112718,
+  "likes": 7029,
+  "cover": "https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "chatgpt-703535",
+  "rank": 60,
+  "category": "official",
+  "title": {
+   "en": "ChatGPT account reel of community GPT-6.3 Astra builds",
+   "zh": "ChatGPT account reel of community GPT-6.3 Astra builds"
+  },
+  "what": {
+   "en": "A 60-second reel from the ChatGPT account of things people built with the model, with sound; the post names GPT-6.2 for comparison.",
+   "zh": "A 60-second reel from the ChatGPT account of things people built with the model, with sound; the post names GPT-6.2 for comparison."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "ChatGPT",
+   "handle": "@ChatGPT",
+   "url": "https://x.com/ChatGPT"
+  },
+  "post": "https://x.com/ChatGPT/status/2131516978896703535",
+  "posted": "2026-12-11T22:30:24Z",
+  "earlyAccess": false,
+  "views": 476169,
+  "likes": 5970,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": [
+   "GPT-6.2"
+  ]
+ },
+ {
+  "id": "openaidevs-729453",
+  "rank": 99,
+  "category": "official",
+  "title": {
+   "en": "Audio and video understanding in Codex and the APIs",
+   "zh": "Audio and video understanding in Codex and the APIs"
+  },
+  "what": {
+   "en": "A 151-second OpenAI Devs video with demos of the model taking in audio and video, in Codex and in two of the company's APIs.",
+   "zh": "A 151-second OpenAI Devs video with demos of the model taking in audio and video, in Codex and in two of the company's APIs."
+  },
+  "stack": [
+   "codex"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "OpenAI Developers",
+   "handle": "@OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs"
+  },
+  "post": "https://x.com/OpenAIDevs/status/2131497013447729453",
+  "posted": "2026-12-11T21:11:03Z",
+  "earlyAccess": false,
+  "views": 242987,
+  "likes": 2134,
+  "cover": "https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://developers.openai.com/api/docs/guides/audio-understanding"
+   },
+   {
+    "label": "Demo",
+    "url": "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "openaidevs-320247",
+  "rank": 213,
+  "category": "official",
+  "title": {
+   "en": "Persistent mode in Codex and the API",
+   "zh": "Persistent mode in Codex and the API"
+  },
+  "what": {
+   "en": "A 17-second OpenAI Devs demo of persistent mode, letting the model work to a deadline or without interruption until done; demo linked.",
+   "zh": "A 17-second OpenAI Devs demo of persistent mode, letting the model work to a deadline or without interruption until done; demo linked."
+  },
+  "stack": [
+   "codex"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "OpenAI Developers",
+   "handle": "@OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs"
+  },
+  "post": "https://x.com/OpenAIDevs/status/2131467829304320247",
+  "posted": "2026-12-11T19:15:05Z",
+  "earlyAccess": false,
+  "views": 93488,
+  "likes": 740,
+  "cover": "https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+   }
+  ],
+  "tools": [
+   "Codex"
+  ],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "chatgpt-882591",
+  "rank": 270,
+  "category": "official",
+  "title": {
+   "en": "ChatGPT's video on GPT-6.3 Astra as a collaborator",
+   "zh": "ChatGPT's video on GPT-6.3 Astra as a collaborator"
+  },
+  "what": {
+   "en": "A 28-second ChatGPT video presenting the model as faster and a better collaborator that communicates clearly and uses your context.",
+   "zh": "A 28-second ChatGPT video presenting the model as faster and a better collaborator that communicates clearly and uses your context."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "ChatGPT",
+   "handle": "@ChatGPT",
+   "url": "https://x.com/ChatGPT"
+  },
+  "post": "https://x.com/ChatGPT/status/2131482222347882591",
+  "posted": "2026-12-11T20:12:17Z",
+  "earlyAccess": false,
+  "views": 96600,
+  "likes": 628,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131482020492824576/img/LCmw60J_XFByaVSi.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131482020492824576/vid/avc1/1440x1080/Yb1VWbTxztNUEblz.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "openaidevs-233146",
+  "rank": 276,
+  "category": "official",
+  "title": {
+   "en": "Audio processed directly as tokens",
+   "zh": "Audio processed directly as tokens"
+  },
+  "what": {
+   "en": "A 75-second OpenAI Devs demo of the model handling audio directly as tokens, as it does text and images. Demo linked.",
+   "zh": "A 75-second OpenAI Devs demo of the model handling audio directly as tokens, as it does text and images. Demo linked."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "OpenAI Developers",
+   "handle": "@OpenAIDevs",
+   "url": "https://x.com/OpenAIDevs"
+  },
+  "post": "https://x.com/OpenAIDevs/status/2131467944186233146",
+  "posted": "2026-12-11T19:15:33Z",
+  "earlyAccess": false,
+  "views": 50188,
+  "likes": 521,
+  "cover": "https://pbs.twimg.com/media/HZR_ejSaEAEOpl9.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131467842944196608/vid/avc1/1920x1080/2zOLarqaGsBLBO1k.mp4?tag=16",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+   }
+  ],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "victornunez-886877",
+  "rank": 368,
+  "category": "official",
+  "title": {
+   "en": "A launch teaser for GPT-6.3 Astra",
+   "zh": "A launch teaser for GPT-6.3 Astra"
+  },
+  "what": {
+   "en": "An 18-second launch clip from OpenAI staff introducing GPT-6.3 Astra as the new flagship model.",
+   "zh": "An 18-second launch clip from OpenAI staff introducing GPT-6.3 Astra as the new flagship model."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Victor E. Nunez",
+   "handle": "@victornunez",
+   "url": "https://x.com/victornunez"
+  },
+  "post": "https://x.com/victornunez/status/2131467269821886877",
+  "posted": "2026-12-11T19:12:52Z",
+  "earlyAccess": false,
+  "views": 19266,
+  "likes": 337,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131467202612076544/img/5CK92bhFJkiFAO9k.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131467202612076544/vid/avc1/2622x1206/gr6eKvPNwOdsDH3i.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "dylanabruscato-380497",
+  "rank": 1107,
+  "category": "official",
+  "title": {
+   "en": "An Easter egg on the launch page",
+   "zh": "An Easter egg on the launch page"
+  },
+  "what": {
+   "en": "A 21-second clip of a hidden Easter egg on the GPT-6.3 Astra launch page; the post doesn't explain how it was made.",
+   "zh": "A 21-second clip of a hidden Easter egg on the GPT-6.3 Astra launch page; the post doesn't explain how it was made."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Dylan Abruscato",
+   "handle": "@DylanAbruscato",
+   "url": "https://x.com/DylanAbruscato"
+  },
+  "post": "https://x.com/DylanAbruscato/status/2131490848307380497",
+  "posted": "2026-12-11T20:46:34Z",
+  "earlyAccess": false,
+  "views": 9867,
+  "likes": 82,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131490771333517312/vid/avc1/1320x2268/U92xP2v2JDRzkISR.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ }
+]

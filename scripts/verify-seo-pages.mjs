@@ -11,7 +11,7 @@ import path from 'path'
 const rootDir = path.join(import.meta.dirname, '..')
 const distDir = path.join(rootDir, 'dist')
 const SITE = 'https://fxlab.craftisle.com'
-const PAGE_ROOTS = ['components', 'projects', 'categories']
+const PAGE_ROOTS = ['components', 'projects', 'categories', 'live']
 
 if (!fs.existsSync(distDir)) {
   console.error('[verify] dist/ not found - run `npm run build` first')
@@ -33,9 +33,9 @@ const allHtml = walkHtml(distDir)
 const pages = []
 const inbound = new Map()
 
-// `components` and `showcases` are SPA view shells, not generated content pages;
-// they are validated separately below.
-const SPA_SHELLS = new Set(['components', 'showcases'])
+// `components` is an SPA view shell, not a generated content page; it is validated
+// separately below. `/showcases/` is now a legacy redirect shell (checked below too).
+const SPA_SHELLS = new Set(['components'])
 
 for (const file of allHtml) {
   const rel = path.relative(distDir, file).split(path.sep).join('/')
@@ -124,7 +124,7 @@ for (const { slug, file } of sample) {
   if (!/hreflang="en"/.test(html)) failures.push(`${slug}: missing hreflang="en"`)
   if (!/hreflang="x-default"/.test(html)) failures.push(`${slug}: missing hreflang="x-default"`)
 
-  const links = (html.match(/href="\/(components|projects|categories)\//g) || []).length
+  const links = (html.match(/href="\/(components|projects|categories|live|works)\//g) || []).length
   if (links < 3) failures.push(`${slug}: only ${links} internal links (min 3)`)
 }
 
@@ -160,6 +160,23 @@ for (const dir of SPA_SHELLS) {
   shellResults.push(
     canonical && canonical[1] === expected ? `${dir}: ok` : `${dir}: canonical=${canonical ? canonical[1] : 'none'}`
   )
+}
+
+// --- legacy /showcases/ redirect shell --------------------------------------
+// The old Showcases browser is retired; /showcases/ must forward to `/` (keeping
+// the query string so ?showcase=<liveId> and ?showcase=works&work=<key> still work)
+// and must not be indexed as a page of its own.
+const legacyShellFailures = []
+{
+  const p = path.join(distDir, 'showcases', 'index.html')
+  if (!fs.existsSync(p)) legacyShellFailures.push('showcases: MISSING redirect shell')
+  else {
+    const html = fs.readFileSync(p, 'utf8')
+    if (!/name="robots" content="noindex/.test(html)) legacyShellFailures.push('showcases: robots is not noindex')
+    if (!/location\.replace\('\/' \+ location\.search/.test(html)) legacyShellFailures.push('showcases: redirect keeps no query string')
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)
+    if (!canonical || canonical[1] !== `${SITE}/`) legacyShellFailures.push('showcases: canonical should be site root')
+  }
 }
 
 // --- 404 page --------------------------------------------------------------
@@ -230,6 +247,7 @@ console.log(`dist total files     : ${fileCount} / 20000`)
 console.log(`titles > 72 chars    : ${titleLong} (of sample)`)
 console.log(`descriptions > 160   : ${descLong} (of sample)`)
 console.log(`SPA view shells      : ${shellResults.join(' | ')}`)
+console.log(`legacy /showcases/   : ${legacyShellFailures.length ? legacyShellFailures.join('; ') : 'ok (redirect -> /) · live shells: ' + pages.filter((p) => p.slug.startsWith('live/')).length}`)
 console.log(`slash-less links     : ${slashlessLinks.size} (each would 308-redirect)`)
 console.log(`404 page             : ${notFound404Failures.length ? notFound404Failures.join('; ') : 'ok (noindex)'}`)
 
@@ -242,6 +260,7 @@ if (offsite.length > 0) hardFailures.push('sitemap contains non-fxlab urls')
 if (fileCount >= 20000) hardFailures.push(`dist exceeds Cloudflare Pages 20000-file limit (${fileCount})`)
 if (slashlessLinks.size > 0) hardFailures.push(`${slashlessLinks.size} internal links missing a trailing slash`)
 if (shellResults.some((r) => !r.endsWith(': ok'))) hardFailures.push('SPA view shell problem')
+if (legacyShellFailures.length > 0) hardFailures.push(legacyShellFailures.join('; '))
 if (sitemapUrls.some((u) => u !== `${SITE}/` && !u.endsWith('/') && !FILE_LIKE.test(u)))
   hardFailures.push('sitemap contains slash-less urls')
 const sitemapRaw = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : ''

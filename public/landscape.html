@@ -281,7 +281,7 @@ body,
 
   <div class="col-l">
     <div class="eyebrow">FRAME / 365</div>
-    <div class="big-cn">普請</div>
+    <div class="big-cn">BUILD</div>
     <div class="sub-cn">TENSHU&nbsp;GROWTH&nbsp;STUDY</div>
     <div class="quote">
       <div><i>“The viewpoint never moves.</i></div>
@@ -298,12 +298,12 @@ body,
       <svg viewBox="0 0 16 16"><path d="M8 1.6 L14.8 14 L1.2 14 Z" fill="none" stroke="#968c7a" stroke-width="1.2"/></svg>
       <svg viewBox="0 0 16 16"><path d="M8 1.2 L14.8 8 L8 14.8 L1.2 8 Z" fill="none" stroke="#968c7a" stroke-width="1.2"/></svg>
     </div>
-    <div class="title-cn"><b>天守</b><b>生長</b></div>
-    <div class="roman">（Tsuku&nbsp;·&nbsp;築）</div>
+    <div class="title-cn"><b>KEEP</b><b>RISING</b></div>
+    <div class="roman">(Tsuku&nbsp;·&nbsp;Construction)</div>
   </div>
   <div class="tag">ORIGINAL<br>RECONSTRUCTION</div>
 
-  <div class="plaque" id="plaque">準備&nbsp;/&nbsp;<em>READY</em></div>
+  <div class="plaque" id="plaque">STANDBY&nbsp;/&nbsp;<em>READY</em></div>
   <div class="bigpct" id="bigpct"><span id="bigpctNum">0</span><i>%</i></div>
 
   <footer>
@@ -326,8 +326,8 @@ body,
 </script>
 <script>
 /* =====================================================================
-   普請 · 天守生長 — CONSTRUCTION STUDY / 01
-   A procedurally generated Japanese castle keep (天守) assembling itself
+   BUILD · KEEP RISING — CONSTRUCTION STUDY / 01
+   A procedurally generated Japanese castle keep assembling itself
    bottom-up behind a rising cut plane. Earth-tone palette.
    ===================================================================== */
 (function(){
@@ -1928,27 +1928,27 @@ function buildThap(){
  * 5d.  style registry
  * ------------------------------------------------------------------ */
 const STYLES=[ {id:'JAPAN',aud:{music:'music_jp',build:'build_jp',bell:'bell_jp',bg:0.85,bv:0.95},build:buildTenshu,
-  t1:'普請',sub:'TENSHU GROWTH STUDY',t2:'天守',t3:'生長',gloss:'（Tsuku&nbsp;·&nbsp;築）',
+  t1:'BUILD',sub:'TENSHU GROWTH STUDY',t2:'KEEP',t3:'RISING',gloss:'(Tsuku&nbsp;·&nbsp;Construction)',
   caps:[[L.ishi.y0,L.ishi.y1,null],[L.s1.y0,L.s1.y1,L.s1.R],[L.s2.y0,L.s2.y1,L.s2.R],
         [L.s3.y0,L.s3.y1,L.s3.R],[L.s4.y0,L.s4.y1,L.s4.R]],
   scaf:[{top:3.44,base:0.10,w:7.10,d:3.95,bays:8},{top:6.34,base:3.10,w:6.10,d:3.55,bays:7},
         {top:8.90,base:6.00,w:5.20,d:3.05,bays:6},{top:11.26,base:8.55,w:4.45,d:2.60,bays:6},
         {top:13.66,base:10.90,w:3.80,d:2.25,bays:5}],
-  stages:[['準備','READY',0.00],['石垣普請','STONEWORK',3.36],['柱梁組立','TIMBER',6.24],
-          ['白壁塗籠','PLASTER',8.80],['望楼上棟','TURRET',11.16],['瓦葺仕舞','ROOFING',14.30],
-          ['完成','COMPLETE',14.30]]},
+  stages:[['STANDBY','READY',0.00],['STONEWORK','STONEWORK',3.36],['TIMBER FRAME','TIMBER',6.24],
+          ['PLASTER','PLASTER',8.80],['TURRET','TURRET',11.16],['ROOFING','ROOFING',14.30],
+          ['COMPLETE','COMPLETE',14.30]]},
  {id:'CHINA',aud:{music:'music_cn',build:'build_cn',bell:'bell_cn',bg:1.30,bv:0.95},build:buildPagoda,
-  t1:'營造',sub:'PAGODA GROWTH STUDY',t2:'寶塔',t3:'生長',gloss:'（Zào&nbsp;·&nbsp;造）',
+  t1:'BUILD',sub:'PAGODA GROWTH STUDY',t2:'PAGODA',t3:'RISING',gloss:'(Zào&nbsp;·&nbsp;Construction)',
   caps:[[0,0.58,3.10],[0.52,2.20,2.46],[3.34,4.70,2.14],[5.74,6.96,1.84],
         [7.90,8.98,1.56],[9.82,10.78,1.30]],
   scaf:[{top:3.20,base:0.10,w:7.00,d:3.90,bays:8},{top:5.60,base:2.90,w:6.30,d:3.55,bays:7},
         {top:7.80,base:5.30,w:5.50,d:3.10,bays:6},{top:9.80,base:7.50,w:4.70,d:2.65,bays:6},
         {top:13.20,base:9.50,w:4.00,d:2.30,bays:5}],
-  stages:[['准备','READY',0.00],['夯土砌基','PLINTH',2.30],['立柱架梁','TIMBER',5.10],
-          ['斗栱層疊','BRACKETS',7.40],['塗朱飾彩','LACQUER',9.40],['覆瓦裝剎','ROOFING',14.30],
-          ['完成','COMPLETE',14.30]]},
+  stages:[['STANDBY','READY',0.00],['PLINTH','PLINTH',2.30],['TIMBER FRAME','TIMBER',5.10],
+          ['BRACKETS','BRACKETS',7.40],['LACQUER','LACQUER',9.40],['ROOFING','ROOFING',14.30],
+          ['COMPLETE','COMPLETE',14.30]]},
  {id:'VIETNAM',aud:{music:'music_vn',build:'build_vn',bell:'bell_vn',bg:0.82,bv:0.92},build:buildThap,
-  t1:'興工',sub:'THÁP GROWTH STUDY',t2:'佛塔',t3:'生長',gloss:'（Hưng&nbsp;·&nbsp;興）',
+  t1:'BUILD',sub:'THÁP GROWTH STUDY',t2:'PAGODA',t3:'RISING',gloss:'(Hưng&nbsp;·&nbsp;Construction)',
   caps:[[LV.terr[0].y0,LV.terr[0].y1,3.38],[LV.terr[1].y0,LV.terr[1].y1,3.06],
         [LV.plinth.y0,LV.plinth.y1,2.68,8],[LV.body.y0,5.00,2.28,8],
         [5.00,8.20,1.85,8],[8.20,LV.body.y1,1.50,8],[LV.fin.y0,LV.fin.y1,0.56,12]],

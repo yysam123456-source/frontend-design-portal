@@ -22,7 +22,7 @@ export default function GeneratedComponentPreview({
           compact ? 'h-full text-[11px]' : 'min-h-[360px] text-sm'
         }`}
       >
-        暂未生成真实预览
+        Live preview not generated yet
       </div>
     )
   }
@@ -39,7 +39,7 @@ export default function GeneratedComponentPreview({
             }`}
           >
             <Loader2 className="h-4 w-4 animate-spin text-ink-subtle" />
-            {!compact && <span className="text-xs text-ink-subtle">加载真实预览...</span>}
+            {!compact && <span className="text-xs text-ink-subtle">Loading live preview...</span>}
           </div>
         }
       >

@@ -28,7 +28,7 @@ export default class PreviewBoundary extends Component<PreviewBoundaryProps, Pre
             this.props.compact ? 'h-full p-3' : 'min-h-[360px] p-8'
           }`}
         >
-          <div className="text-xs font-medium text-ink">预览渲染失败</div>
+          <div className="text-xs font-medium text-ink">Preview failed to render</div>
           <div className="max-w-md text-[11px] leading-relaxed text-ink-muted">
             {this.state.error.message}
           </div>

@@ -1,1 +1,1839 @@
-[{"id":"khajochi-669166","rank":52,"category":"education","title":{"en":"Dance choreography blocked out with practice visuals","zh":"拆解舞蹈走位并生成练习可视化"},"what":{"en":"A 44-second video in which the model breaks a dance routine into positions and makes visuals to practise along with, per the Thai post.","zh":"一段 44 秒的视频，模型拆解一段舞蹈的走位，并生成可跟着练习的可视化画面。"},"stack":[],"shares":[],"author":{"name":"khajochi","handle":"@khajochi","url":"https://x.com/khajochi"},"post":"https://x.com/khajochi/status/2131963981061669166","posted":"2026-12-13T04:06:37Z","earlyAccess":false,"views":123828,"likes":1537,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131962438090407936/img/FrK-ebAQEG9eENv4.jpg","mp4":"https://video.twimg.com/amplify_video/2131962438090407936/vid/avc1/1440x1440/0Hs_ZyNwLUvSU-iM.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"av1dlive-043323","rank":139,"category":"education","title":{"en":"An F1 explainer on how Verstappen won in Abu Dhabi","zh":"维斯塔潘阿布扎比夺冠的 F1 解说片"},"what":{"en":"A 59-second explainer with arrows and voiceover grading three drivers; the author says the model found the race footage and telemetry and did the editing and piano score.","zh":"一支 59 秒带箭头和配音的解说片，给三位车手打分；作者说模型自己找到比赛画面和遥测数据，并完成剪辑和钢琴配乐。"},"stack":[],"shares":["notes"],"author":{"name":"Avid","handle":"@Av1dlive","url":"https://x.com/Av1dlive"},"post":"https://x.com/Av1dlive/status/2131735149650043323","posted":"2026-12-12T12:57:20Z","earlyAccess":false,"views":128880,"likes":853,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131735071073927168/img/zTSTAsX_yhfSZYJk.jpg","mp4":"https://video.twimg.com/amplify_video/2131735071073927168/vid/avc1/1920x1080/YIAU2JRmmB5hgLbN.mp4","links":[],"tools":[],"authorSays":[{"zh":"Astra 自找比赛画面和遥测","en":"Astra found race footage and F1 telemetry itself"},{"zh":"剪辑、配音、钢琴配乐全由 Astra","en":"Editing, voiceover and piano score all by Astra"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"zubububu-385295","rank":148,"category":"education","title":{"en":"Comparing a score in a video with the actual playing","zh":"对比视频中的谱面与实际演奏"},"what":{"en":"An 18-second page the model produced from the request to compare a video's score with the player's actual moves and show the differences.","zh":"一段 18 秒的页面，模型根据要求把视频里的谱面和实际操作做对比，并显示差异。"},"stack":[],"shares":["prompt"],"author":{"name":"zubu","handle":"@zubububu","url":"https://x.com/zubububu"},"post":"https://x.com/zubububu/status/2132004146098385295","posted":"2026-12-13T06:46:13Z","earlyAccess":false,"views":95095,"likes":1082,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132004019027759104/img/98V7iOpmcrLscWK-.jpg","mp4":"https://video.twimg.com/amplify_video/2132004019027759104/vid/avc1/720x1122/139f_3UXpe7TcyZB.mp4?tag=14","links":[],"tools":[],"authorSays":[],"prompt":"この動画の譜面と、実際に行っている操作を比較して違いを見れるようにして","recipe":null,"note":null,"vs":[]},{"id":"vincenzolandino-018509","rank":152,"category":"education","title":{"en":"A breakdown of the last two laps at Abu Dhabi 2021","zh":"2021 阿布扎比最后两圈拆解"},"what":{"en":"A 139-second video in which the model breaks down the final two laps of the 2021 Abu Dhabi race; the post says little more.","zh":"一段 139 秒视频，模型拆解 2021 年阿布扎比大奖赛的最后两圈，帖子没有更多说明。"},"stack":[],"shares":[],"author":{"name":"Vincenzo Landino 🏎️","handle":"@vincenzolandino","url":"https://x.com/vincenzolandino"},"post":"https://x.com/vincenzolandino/status/2131914711684018509","posted":"2026-12-13T00:50:50Z","earlyAccess":false,"views":161246,"likes":1071,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131914625197256704/img/1tl2m62s1RPTJFbr.jpg","mp4":"https://video.twimg.com/amplify_video/2131914625197256704/vid/avc1/1280x720/SR_8f0L51ntsmjsT.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"ali-nojoumi-189081","rank":160,"category":"education","title":{"en":"An HTML explainer of how a cordless drill works","zh":"讲解充电电钻原理的 HTML 页面"},"what":{"en":"A 64-second look at a single HTML file the model made when asked for a general explanation of how a cordless drill works.","zh":"一段 64 秒的演示，模型应要求生成一个 HTML 文件，概括讲解充电电钻的工作原理。"},"stack":[],"shares":["notes"],"author":{"name":"Ali Nojoumi 🤖","handle":"@ali_nojoumi","url":"https://x.com/ali_nojoumi"},"post":"https://x.com/ali_nojoumi/status/2131749091768189081","posted":"2026-12-12T13:52:44Z","earlyAccess":false,"views":65877,"likes":982,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131745669085827072/img/jd-6__m40G1hwz7K.jpg","mp4":"https://video.twimg.com/amplify_video/2131745669085827072/vid/avc1/1512x720/p30tiGJveAq94jCI.mp4?tag=14","links":[],"tools":[],"authorSays":[{"zh":"要求做一个 HTML 文件","en":"Asked for one HTML file"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"deryatr-504682","rank":177,"category":"education","title":{"en":"An immune cell signaling simulator","zh":"免疫细胞信号传导模拟器"},"what":{"en":"A 2-minute demo of an immune cell signaling simulator; the author believes it is the most complex one ever built.","zh":"一段 2 分钟的免疫细胞信号传导模拟器演示；作者认为这是迄今最复杂的同类模拟器。"},"stack":[],"shares":[],"author":{"name":"Derya Unutmaz, MD","handle":"@DeryaTR_","url":"https://x.com/DeryaTR_"},"post":"https://x.com/DeryaTR_/status/2131507984966504682","posted":"2026-12-11T21:54:39Z","earlyAccess":false,"views":265161,"likes":2680,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131507766837530624/img/yU1vZXQi-b-nWIjz.jpg","mp4":"https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1920x1080/KOtcT6b5U1RLTYs1.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"ironstevezhou-212689","rank":193,"category":"education","title":{"en":"Reconstructing Radiohead's opening 30 seconds in Python","zh":"用 Python 重建 Radiohead 开头 30 秒"},"what":{"en":"A 2-minute video explaining how the first 30 seconds of Everything in Its Right Place were rebuilt in Python; the author says under 10 minutes, no Suno MCP.","zh":"一段 2 分钟视频，讲解如何用 Python 重建《Everything in Its Right Place》的前 30 秒；作者说不到 10 分钟，没用 Suno MCP。"},"stack":["python"],"shares":["prompt","notes"],"author":{"name":"Yang Zhou","handle":"@IronSteveZhou","url":"https://x.com/IronSteveZhou"},"post":"https://x.com/IronSteveZhou/status/2131879416968212689","posted":"2026-12-12T22:30:36Z","earlyAccess":false,"views":130020,"likes":895,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131878627176529920/img/jalqxz_9x683z0kI.jpg","mp4":"https://video.twimg.com/amplify_video/2131878627176529920/vid/avc1/1440x810/hk_PvxNE49ysBBQb.mp4","links":[],"tools":["Python"],"authorSays":[{"zh":"不到 10 分钟","en":"Done in under 10 minutes"},{"zh":"只用 Python，无 Suno MCP","en":"Python only, no Suno MCP"}],"prompt":"Reconstruct the first 30s from Radiohead 'Everything is in its right place' and make a 2-min video explaining in detail what you did.","recipe":null,"note":null,"vs":[]},{"id":"elietoubiana-594789","rank":219,"category":"education","title":{"en":"A test on a hard set of radiology images","zh":"在高难度放射影像上的测试"},"what":{"en":"A 12-second clip of the model being tested on the author's hardest radiology images; the post doesn't give results.","zh":"一段 12 秒片段，作者拿最难的一组放射影像测试模型，帖子没给出结果。"},"stack":[],"shares":[],"author":{"name":"Elie","handle":"@elietoubiana","url":"https://x.com/elietoubiana"},"post":"https://x.com/elietoubiana/status/2131530157823594789","posted":"2026-12-11T23:22:46Z","earlyAccess":false,"views":487538,"likes":4338,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131530101099773952/img/pF2p7S7xNnwMOQXV.jpg","mp4":"https://video.twimg.com/amplify_video/2131530101099773952/vid/avc1/1920x1080/36d7YWd7k9-TQl9Z.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"trungtphan-312927","rank":226,"category":"education","title":{"en":"NBA highlights analyzed with player grades","zh":"带球员评分的 NBA 集锦分析"},"what":{"en":"A 90-second video analyzing famous NBA highlights and grading players; the author says the model found footage and added graphics and narration in about 5 minutes.","zh":"一段 90 秒视频，分析著名 NBA 集锦并给球员打分；作者说模型约 5 分钟找到画面并加上图形和旁白。"},"stack":[],"shares":["notes"],"author":{"name":"Trung Phan","handle":"@TrungTPhan","url":"https://x.com/TrungTPhan"},"post":"https://x.com/TrungTPhan/status/2131764542120312927","posted":"2026-12-12T14:54:07Z","earlyAccess":false,"views":116563,"likes":443,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131764494997344256/img/1aG8vjvOhlsjvr9U.jpg","mp4":"https://video.twimg.com/amplify_video/2131764494997344256/vid/avc1/1280x720/suN1wsaIHgdQ65rg.mp4","links":[],"tools":[],"authorSays":[{"zh":"自己找素材配图形旁白，约 5 分钟","en":"Found footage, added graphics and narration in ~5 min"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"rileybrown-249128","rank":234,"category":"education","title":{"en":"Testing visual understanding, then explaining the process","zh":"测试视觉理解并讲解全过程"},"what":{"en":"A 6-minute video in which the author tests the model's visual understanding and then has it explain how it did everything.","zh":"一段 6 分钟视频，作者测试模型的视觉理解，再让它解释自己是怎么做到的。"},"stack":[],"shares":[],"author":{"name":"Riley Brown","handle":"@rileybrown","url":"https://x.com/rileybrown"},"post":"https://x.com/rileybrown/status/2132117315500249128","posted":"2026-12-13T14:15:55Z","earlyAccess":false,"views":168659,"likes":2266,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132117232553537536/img/pAZjGrHNrfLd2N84.jpg","mp4":"https://video.twimg.com/amplify_video/2132117232553537536/vid/avc1/1920x1080/Kw8adp9HehcbnMkF.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"harveenchadha-400528","rank":258,"category":"education","title":{"en":"A video on the history and values of the Golden Temple","zh":"金庙历史与价值观讲解视频"},"what":{"en":"A 3.5-minute explainer on the Golden Temple's brief history and values, made from a prompt the author's mother suggested.","zh":"一段 3 分半的讲解视频，介绍金庙的历史和价值观，提示词来自作者的母亲。"},"stack":[],"shares":["notes"],"author":{"name":"Harveen Singh Chadha","handle":"@HarveenChadha","url":"https://x.com/HarveenChadha"},"post":"https://x.com/HarveenChadha/status/2131683015575400528","posted":"2026-12-12T09:30:10Z","earlyAccess":false,"views":21161,"likes":494,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131677340942098432/img/p-LKMZpQ4y0tLh3R.jpg","mp4":"https://video.twimg.com/amplify_video/2131677340942098432/vid/avc1/1920x1080/Aa1imTvRPDgT5IkP.mp4","links":[],"tools":[],"authorSays":[{"zh":"提示词来自作者妈妈","en":"Prompt came from the author's mom"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"dereknee-661948","rank":288,"category":"education","title":{"en":"A technical breakdown of the 1984 ad remake","zh":"1984 广告重制版的技术拆解"},"what":{"en":"A 66-second breakdown video made by the model showing how the 1984 remake was built: a custom C++ rasterizer, a Metal renderer and 11 Blender scenes.","zh":"一段 66 秒的拆解视频，由模型生成，展示 1984 重制版是怎么做的：自写 C++ 光栅器、Metal 渲染器和 11 个 Blender 场景。"},"stack":["blender","gpu","native"],"shares":["notes"],"author":{"name":"Derek Nee","handle":"@DerekNee","url":"https://x.com/DerekNee"},"post":"https://x.com/DerekNee/status/2131771166012661948","posted":"2026-12-12T15:20:27Z","earlyAccess":false,"views":43217,"likes":393,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131769786229301248/img/MSDUhsrNaPCrRtlR.jpg","mp4":"https://video.twimg.com/amplify_video/2131769786229301248/vid/avc1/1080x1920/OqhTunlVfeaXSxSW.mp4","links":[],"tools":["C++","Metal","Blender"],"authorSays":[{"zh":"拆解视频由 Astra 生成","en":"Breakdown video generated by Astra"},{"zh":"自写 C++ 光栅器+Metal 渲染","en":"Custom C++ rasterizer plus Metal renderer"},{"zh":"11 个模块化 Blender 场景","en":"11 modular Blender scenes"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"legendaryy-577610","rank":306,"category":"education","title":{"en":"Explaining a brain MRI from 1,392 DICOM images","zh":"解读 1392 张脑部 MRI 的 DICOM"},"what":{"en":"An 86-second video in which the model reads all 1,392 DICOM images of the author's brain MRI to explain months of dizziness, with two 3D artery models.","zh":"一段 86 秒视频，模型读完作者脑部 MRI 的 1392 张 DICOM 图像，尝试解释持续数月的头晕，并做出两个 3D 动脉模型。"},"stack":[],"shares":["notes"],"author":{"name":"Legendary","handle":"@Legendaryy","url":"https://x.com/Legendaryy"},"post":"https://x.com/Legendaryy/status/2131781399879577610","posted":"2026-12-12T16:01:06Z","earlyAccess":false,"views":47494,"likes":328,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131781376353648640/img/QrHtZQgNODQZ2j2d.jpg","mp4":"https://video.twimg.com/amplify_video/2131781376353648640/vid/avc1/1080x1350/VfD7L2UUAR9Ai0pi.mp4?tag=16","links":[],"tools":[],"authorSays":[{"zh":"给了全部 1392 张 DICOM","en":"Given all 1,392 DICOM images"},{"zh":"用扫描数据建两个血管模型","en":"Built two 3D artery models from scan data"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"123dghas-545138","rank":374,"category":"education","title":{"en":"A football tactics breakdown of a World Cup clip","zh":"世界杯片段的足球战术拆解"},"what":{"en":"A 47-second analysis of a wide-angle World Cup clip, with code drawing rings around players and their run lines, per the author.","zh":"一段 47 秒的世界杯广角片段分析；作者说用代码画出球员圈标和跑动路线。"},"stack":[],"shares":["notes"],"author":{"name":"野生观察员","handle":"@123dghas","url":"https://x.com/123dghas"},"post":"https://x.com/123dghas/status/2131748133667545138","posted":"2026-12-12T13:48:55Z","earlyAccess":false,"views":35401,"likes":216,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131746672686555136/img/07ptkAp1R6l-d8NE.jpg","mp4":"https://video.twimg.com/amplify_video/2131746672686555136/vid/avc1/1920x900/1CTWzbMtj5gPUTpt.mp4","links":[],"tools":[],"authorSays":[{"zh":"输入 47 秒世界杯广角原片","en":"Input: a 47-second World Cup wide-angle clip"},{"zh":"写代码画脚底光圈和跑位线","en":"Wrote code to draw player rings and run lines"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"omarsar0-801925","rank":534,"category":"education","title":{"en":"An animated explainer on the attention mechanism","zh":"讲解注意力机制的动画视频"},"what":{"en":"A 4-minute animated video explaining the attention mechanism in LLMs, made from a one-sentence request.","zh":"一支约 4 分钟的动画视频，讲解大语言模型的注意力机制，只用一句话的要求生成。"},"stack":[],"shares":["prompt"],"author":{"name":"elvis","handle":"@omarsar0","url":"https://x.com/omarsar0"},"post":"https://x.com/omarsar0/status/2131836634903801925","posted":"2026-12-12T19:40:36Z","earlyAccess":false,"views":14868,"likes":154,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131836043175264258/img/gClHE9nfS3Klv3Vr.jpg","mp4":"https://video.twimg.com/amplify_video/2131836043175264258/vid/avc1/1920x1080/IKDyAdO_tscwNIhd.mp4","links":[],"tools":[],"authorSays":[],"prompt":"Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs.","recipe":null,"note":null,"vs":[]},{"id":"xiaoyuboi-417501","rank":611,"category":"education","title":{"en":"Two 3D science videos in half an hour","zh":"半小时做出的两条 3D 科普视频"},"what":{"en":"Two 3D science explainers made in about half an hour; the author says Astra wrote code that controls Blender.","zh":"两条 3D 科普视频，大约半小时做完；作者说 Astra 写代码来控制 Blender。"},"stack":["blender"],"shares":["notes"],"author":{"name":"小宇","handle":"@xiaoyuboi","url":"https://x.com/xiaoyuboi"},"post":"https://x.com/xiaoyuboi/status/2131655290156417501","posted":"2026-12-12T07:40:00Z","earlyAccess":false,"views":17118,"likes":122,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131655169985376256/img/_vacXBX-Sxd4dPB5.jpg","mp4":"https://video.twimg.com/amplify_video/2131655169985376256/vid/avc1/1080x1920/oZnGxvkZbs2RYhQw.mp4","links":[],"tools":["Blender"],"authorSays":[{"zh":"两条视频约半小时","en":"Two videos in about half an hour"},{"zh":"Astra 写代码控制 Blender","en":"Astra wrote code to control Blender"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"deryatr-921185","rank":612,"category":"education","title":{"en":"A Butterfly Atlas, an interactive 3D field guide","zh":"蝴蝶图鉴：可互动的 3D 野外指南"},"what":{"en":"A 2-minute video of the Butterfly Atlas, an interactive 3D field guide covering 25 butterfly species.","zh":"一段 2 分钟的视频，展示蝴蝶图鉴，这是一本可互动的 3D 野外指南，涵盖 25 种蝴蝶。"},"stack":[],"shares":[],"author":{"name":"Derya Unutmaz, MD","handle":"@DeryaTR_","url":"https://x.com/DeryaTR_"},"post":"https://x.com/DeryaTR_/status/2131924562853921185","posted":"2026-12-13T01:29:59Z","earlyAccess":false,"views":10293,"likes":162,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131899840669855744/img/IX0Ny3M09ZpZ_ZC6.jpg","mp4":"https://video.twimg.com/amplify_video/2131899840669855744/vid/avc1/1920x1080/_ZEvLhcfkBMHmR9m.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"crazykaomei-210886","rank":623,"category":"education","title":{"en":"An explainer video from the explainer-video skill","zh":"用 explainer-video 技能做的解说视频"},"what":{"en":"A 32-second explainer made by running the open-source explainer-video skill.","zh":"一段 32 秒的解说视频，由开源的 explainer-video 技能生成。"},"stack":[],"shares":["notes"],"author":{"name":"疯狂的烤妹儿 🩵","handle":"@CrazyKaomei","url":"https://x.com/CrazyKaomei"},"post":"https://x.com/CrazyKaomei/status/2131632746955210886","posted":"2026-12-12T06:10:25Z","earlyAccess":false,"views":7548,"likes":115,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131632379336990720/img/BC9nZFrjc_rWqIEJ.jpg","mp4":"https://video.twimg.com/amplify_video/2131632379336990720/vid/avc1/1920x1080/EFaRdUlET6vgsgb-.mp4","links":[],"tools":["explainer-video"],"authorSays":[{"zh":"跑开源 explainer-video","en":"Ran the open-source explainer-video skill"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"rvm0n-645597","rank":719,"category":"education","title":{"en":"An explainer on a Scriabin etude","zh":"斯克里亚宾练习曲讲解视频"},"what":{"en":"A 135-second explainer on a Scriabin etude, made for a self-taught pianist who wanted to understand the pieces they are learning.","zh":"一支 135 秒的斯克里亚宾练习曲讲解视频，为自学钢琴、想看懂所练曲目的作者而做。"},"stack":[],"shares":[],"author":{"name":"Ramon 🎹","handle":"@rvm0n_","url":"https://x.com/rvm0n_"},"post":"https://x.com/rvm0n_/status/2131728130058645597","posted":"2026-12-12T12:29:26Z","earlyAccess":false,"views":5146,"likes":107,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131727141939105792/img/qJxEjptqLC-3JPeX.jpg","mp4":"https://video.twimg.com/amplify_video/2131727141939105792/vid/avc1/3840x2160/InnnYhhpnxWFWS8q.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"op7418-505865","rank":772,"category":"education","title":{"en":"A science explainer animated in SVG","zh":"SVG 矢量动画科普视频"},"what":{"en":"A 46-second science explainer in which every frame is drawn as SVG vector graphics.","zh":"一段 46 秒的科普动画，每一帧都用 SVG 矢量绘制。"},"stack":["web"],"shares":["notes"],"author":{"name":"歸藏(guizang.ai)","handle":"@op7418","url":"https://x.com/op7418"},"post":"https://x.com/op7418/status/2131667425284505865","posted":"2026-12-12T08:28:13Z","earlyAccess":false,"views":17691,"likes":52,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg","mp4":"https://video.twimg.com/amplify_video/2131667074900721664/vid/avc1/1920x1080/oM7D-qBdoQcQWRQ-.mp4","links":[],"tools":["SVG"],"authorSays":[{"zh":"所有画面都用 SVG 画","en":"Every frame drawn in SVG"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"csaba-kissi-343070","rank":848,"category":"education","title":{"en":"A narrated explainer made in 10 minutes","zh":"10 分钟做出的带旁白讲解片"},"what":{"en":"A 42-second explainer; the author says it took 10 minutes including the narration, and the post does not name the topic.","zh":"一段 42 秒的讲解视频，作者说含旁白用了 10 分钟，帖子没说主题。"},"stack":[],"shares":["notes"],"author":{"name":"Csaba Kissi","handle":"@csaba_kissi","url":"https://x.com/csaba_kissi"},"post":"https://x.com/csaba_kissi/status/2131845729417343070","posted":"2026-12-12T20:16:44Z","earlyAccess":false,"views":8085,"likes":93,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131845624786006016/img/omRKDEH0BpLBP_Lu.jpg","mp4":"https://video.twimg.com/amplify_video/2131845624786006016/vid/avc1/1920x1080/GFmzJQV-TbiH-Kx2.mp4","links":[],"tools":[],"authorSays":[{"zh":"10 分钟，含配音旁白","en":"Took 10 minutes, narration included"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"0xfflock-016234","rank":860,"category":"education","title":{"en":"A complex idea explained visually, rendered with fframes","zh":"用 fframes 渲染的概念可视化讲解"},"what":{"en":"A 36-second video rendered with fframes in which the model visually explains a complex concept; the post does not name the concept.","zh":"一段 36 秒的视频，用 fframes 渲染，模型把一个复杂概念可视化讲解；帖子没说是什么概念。"},"stack":[],"shares":["notes"],"author":{"name":"Dmitriy Kovalenko","handle":"@0xfflock","url":"https://x.com/0xfflock"},"post":"https://x.com/0xfflock/status/2131511433167016234","posted":"2026-12-11T22:08:21Z","earlyAccess":false,"views":7354,"likes":165,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131510193544626176/img/TYTcelcQWx6SKkD1.jpg","mp4":"https://video.twimg.com/amplify_video/2131510193544626176/vid/avc1/1920x1080/OP4X5w8l6KZPOstB.mp4","links":[],"tools":["fframes"],"authorSays":[{"zh":"用 fframes 渲染","en":"Rendered with fframes"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"arin-yumi-329978","rank":1099,"category":"education","title":{"en":"A ten-minute explainer on Japanese politics","zh":"10 分钟的日本时政讲解片"},"what":{"en":"A 10-minute video explaining the Consumption Tax Cut Bill, a controversy over the Education Minister, and the Diet session extension, made from one prompt; the author calls the graphics lame.","zh":"一段 10 分钟的视频，讲解消费税减税法案、教育大臣的争议和国会会期延长，一条提示做成；作者说图形比较粗糙。"},"stack":[],"shares":["notes"],"author":{"name":"由仁アリン Arin Yuni","handle":"@Arin_Yumi","url":"https://x.com/Arin_Yumi"},"post":"https://x.com/Arin_Yumi/status/2131807235844329978","posted":"2026-12-12T17:43:46Z","earlyAccess":false,"views":3988,"likes":57,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131807111021801472/img/3Y06jd-Z3O9Kjm4M.jpg","mp4":"https://video.twimg.com/amplify_video/2131807111021801472/vid/avc1/1920x1080/oNETT8aebYBYwZQ3.mp4","links":[],"tools":[],"authorSays":[{"zh":"一条提示词完成","en":"Made entirely from a single prompt"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"swiat-ai-699692","rank":1114,"category":"education","title":{"en":"An explainer animation","zh":"一段讲解动画"},"what":{"en":"A 32-second explanatory animation made with the model; the post doesn't say what topic it explains.","zh":"一段 32 秒的讲解动画，帖子没说讲的是什么主题。"},"stack":["media-ai"],"shares":["notes"],"author":{"name":"Świat AI","handle":"@swiat_ai","url":"https://x.com/swiat_ai"},"post":"https://x.com/swiat_ai/status/2132053765712699692","posted":"2026-12-13T10:03:24Z","earlyAccess":false,"views":10257,"likes":74,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132052848351346689/img/lm7ubgEJAstDONJt.jpg","mp4":"https://video.twimg.com/amplify_video/2132052848351346689/vid/avc1/1080x1920/FzRm5dQoRn7plKfO.mp4","links":[],"tools":["ElevenLabs"],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"daigakuyounoaka-948251","rank":1163,"category":"education","title":{"en":"An explainer video for the author's own paper","zh":"作者自己论文的讲解视频"},"what":{"en":"A 108-second explainer video for the author's paper; the author says they gave only the paper link, then made light wording edits.","zh":"一段 108 秒的论文讲解视频；作者说只给了论文链接，之后做了少量措辞修改。"},"stack":[],"shares":["notes"],"author":{"name":"T. Inada","handle":"@daigakuyounoaka","url":"https://x.com/daigakuyounoaka"},"post":"https://x.com/daigakuyounoaka/status/2131787646703948251","posted":"2026-12-12T16:25:56Z","earlyAccess":false,"views":2628,"likes":44,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131787013456347136/img/wy45z_RQWJMjhtW-.jpg","mp4":"https://video.twimg.com/amplify_video/2131787013456347136/vid/avc1/1280x720/OoY1zaggFSNyd5oM.mp4?tag=14","links":[],"tools":[],"authorSays":[{"zh":"只给论文链接，再微调措辞","en":"Only the paper link given, then light wording edits"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"jwt0625-594851","rank":1195,"category":"education","title":{"en":"An explainer on atom probe tomography","zh":"原子探针断层扫描讲解视频"},"what":{"en":"A 100-second video explaining atom probe tomography; the post gives no detail on how it was made.","zh":"一段 100 秒的视频，讲解原子探针断层扫描；帖子没说制作方式。"},"stack":[],"shares":[],"author":{"name":"outside five sigma","handle":"@jwt0625","url":"https://x.com/jwt0625"},"post":"https://x.com/jwt0625/status/2132035976738594851","posted":"2026-12-13T08:52:42Z","earlyAccess":false,"views":4266,"likes":78,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132033902424596480/img/noqItqgqmRFqp9ye.jpg","mp4":"https://video.twimg.com/amplify_video/2132033902424596480/vid/avc1/1920x1080/aYx5S0wEo8V9uplG.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"alexutopia-815328","rank":1231,"category":"education","title":{"en":"An explainer of AI for kids","zh":"给孩子讲 AI 的科普短片"},"what":{"en":"A 58-second explainer on AI for kids; the author says the model wrote the script, animation, music and narration and trained a small AI model in Python.","zh":"一支 58 秒的给孩子讲 AI 的科普短片；作者说脚本、动画、音乐和旁白都由模型完成，还用 Python 训练了一个小模型。"},"stack":["python"],"shares":["notes"],"author":{"name":"Alex Utopia","handle":"@alexutopia","url":"https://x.com/alexutopia"},"post":"https://x.com/alexutopia/status/2131862496021815328","posted":"2026-12-12T21:23:21Z","earlyAccess":false,"views":1642,"likes":49,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131852312821874688/img/UmeDG_YlJ_DRVMTc.jpg","mp4":"https://video.twimg.com/amplify_video/2131852312821874688/vid/avc1/1920x1080/xolgiLvCnuCA2NBP.mp4","links":[],"tools":["Python"],"authorSays":[{"zh":"脚本动画音乐旁白都由 Astra 做","en":"Astra wrote script, animation, music and narration"},{"zh":"用 Python 训练了一个小模型","en":"Trained a small AI model in Python"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"numbcoder-781648","rank":1246,"category":"education","title":{"en":"A guitar lesson video from a quick cover arrangement","zh":"由快速改编翻奏生成的吉他教学视频"},"what":{"en":"A 40-second guitar lesson video; the author says they used a quickly rearranged cover to avoid online tabs.","zh":"一段 40 秒的吉他教学视频；作者说用了快速改编的翻奏版本，以避开网上现成的谱子。"},"stack":[],"shares":["notes"],"author":{"name":"Seekr","handle":"@Numbcoder","url":"https://x.com/Numbcoder"},"post":"https://x.com/Numbcoder/status/2132043007767781648","posted":"2026-12-13T09:20:39Z","earlyAccess":false,"views":56546,"likes":614,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132042809050087424/img/x1u46cfZ3_NC3-yQ.jpg","mp4":"https://video.twimg.com/amplify_video/2132042809050087424/vid/avc1/1280x720/VJkdytWDyYmCYl6U.mp4?tag=14","links":[],"tools":[],"authorSays":[{"zh":"选改编快版曲子，防网上找谱","en":"Used a fast rearranged cover to avoid online tabs"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"shaunralston-777513","rank":1476,"category":"education","title":{"en":"An interactive breakdown of Pentatonix's Hallelujah","zh":"Pentatonix《Hallelujah》互动拆解"},"what":{"en":"An interactive walkthrough of Pentatonix's Hallelujah with pitch markings synced to the song and vocal exercises, showing how the lead passes between singers.","zh":"对 Pentatonix 版《Hallelujah》的互动解析：音高标注随歌曲同步，配有声乐练习，展示主唱如何轮换、和声如何交织。"},"stack":[],"shares":[],"author":{"name":"Shaun Ralston","handle":"@shaunralston","url":"https://x.com/shaunralston"},"post":"https://x.com/shaunralston/status/2131856442512777513","posted":"2026-12-12T20:59:18Z","earlyAccess":false,"views":1354,"likes":31,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131856391413649408/img/GinIfLgdzHmalWkA.jpg","mp4":"https://video.twimg.com/amplify_video/2131856391413649408/vid/avc1/1920x1080/n1ErVXDm9hWMJp6R.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"lanzhiai-277103","rank":1584,"category":"education","title":{"en":"An automated bilingual interactive picture book for kids","zh":"全自动的中英双语儿童互动绘本"},"what":{"en":"A custom English-learning picture book with layered illustrations, voiceover, an interactive web page and video export. Astra wrote and reviewed it; gpt-image-2.6-flare drew and ElevenLabs voiced it.","zh":"一套定制的儿童英语启蒙绘本：多层插画、配音、互动网页和视频导出。Astra 负责写作与审查，gpt-image-2.6-flare 出图，ElevenLabs 配音。"},"stack":["media-ai"],"shares":["notes"],"author":{"name":"澜知 AI","handle":"@LanzhiAI","url":"https://x.com/LanzhiAI"},"post":"https://x.com/LanzhiAI/status/2132019442691277103","posted":"2026-12-13T07:47:00Z","earlyAccess":false,"views":2490,"likes":33,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132018169074032640/img/sWybh53v6hcB_Rjy.jpg","mp4":"https://video.twimg.com/amplify_video/2132018169074032640/vid/avc1/1920x1080/zHt2o0DCT55Eekuw.mp4","links":[],"tools":["gpt-image-2.6-flare","ElevenLabs"],"authorSays":[{"zh":"Astra 高思考档写故事分镜","en":"Story, storyboard and review by Astra on high thinking"},{"zh":"12 张插画用 GPT 图像模型","en":"12 layered illustrations by gpt-image-2.6-flare"},{"zh":"配音用 ElevenLabs","en":"Voices by ElevenLabs eleven_v4"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"drnassiriafshar-063031","rank":1605,"category":"education","title":{"en":"A medical animation made purely in code","zh":"纯代码做的医学动画"},"what":{"en":"A 31-second medical animation. The author says it took a few minutes, all in code, with no Blender, AI video or manual animation.","zh":"一段 31 秒的医学动画。作者说只用了几分钟，全部是代码，没有 Blender、AI 视频或手工动画。"},"stack":["blender"],"shares":["notes"],"author":{"name":"Farhad Nassiri Afshar, MD","handle":"@DrNassiriAfshar","url":"https://x.com/DrNassiriAfshar"},"post":"https://x.com/DrNassiriAfshar/status/2131913666778063031","posted":"2026-12-13T00:46:41Z","earlyAccess":false,"views":1265,"likes":23,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131913654199373824/img/2QtIfnzoV5-WH9Ez.jpg","mp4":"https://video.twimg.com/amplify_video/2131913654199373824/vid/avc1/720x1280/unQ-htVxuBGGw7P4.mp4","links":[],"tools":["Blender"],"authorSays":[{"zh":"几分钟内纯代码做成","en":"Made in a few minutes, purely in code"},{"zh":"无 Blender/视频AI/手动动画","en":"No Blender, AI video or manual animation"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"meta8mate-169127","rank":1642,"category":"education","title":{"en":"A short explainer on the quantum threat","zh":"量子危机科普短片"},"what":{"en":"A 59-second explainer video on the quantum threat to security, which the author asked GPT-6.3 Astra to make.","zh":"一段 59 秒的科普视频，讲量子计算带来的安全威胁，作者让 GPT-6.3 Astra 来做。"},"stack":[],"shares":[],"author":{"name":"机灵的杰尼君🔶BNB","handle":"@Meta8Mate","url":"https://x.com/Meta8Mate"},"post":"https://x.com/Meta8Mate/status/2131698434189169127","posted":"2026-12-12T10:31:26Z","earlyAccess":false,"views":7274,"likes":18,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131698402333507584/img/vUdUwF3MhT_ZX22e.jpg","mp4":"https://video.twimg.com/amplify_video/2131698402333507584/vid/avc1/1920x1080/3AglQFy6aUwqltG3.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"christianreber-886382","rank":1664,"category":"education","title":{"en":"A coding session with two kids, aged 9 and 11","zh":"和 9 岁、11 岁孩子一起写代码"},"what":{"en":"A 42-second clip from a GPT-6.3 coding session the author did with his 9- and 11-year-old children; the post doesn't say what they built.","zh":"作者与 9 岁、11 岁的孩子一起用 GPT-6.3 写代码的 42 秒片段，帖子没说做了什么。"},"stack":[],"shares":["notes"],"author":{"name":"Christian Reber","handle":"@christianreber","url":"https://x.com/christianreber"},"post":"https://x.com/christianreber/status/2132084080346886382","posted":"2026-12-13T12:03:51Z","earlyAccess":false,"views":3438,"likes":38,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132083687197933568/img/afzvwPFTqVJWxdsY.jpg","mp4":"https://video.twimg.com/amplify_video/2132083687197933568/vid/avc1/2982x1500/uhDRzNWP8RzRKSYP.mp4","links":[],"tools":[],"authorSays":[{"zh":"和 9 岁、11 岁孩子一起做","en":"One coding session with his 9- and 11-year-old"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"polpotgaming4-034016","rank":1689,"category":"education","title":{"en":"A Kurzgesagt-style video in one shot, no AI video","zh":"一次生成的 Kurzgesagt 风格视频"},"what":{"en":"A 16-second explainer in the Kurzgesagt style. The author says it was one prompt, one shot, with no AI video model.","zh":"一段 16 秒、Kurzgesagt 风格的科普视频。作者说一条提示词、一次完成，没有用 AI 视频模型。"},"stack":[],"shares":["notes"],"author":{"name":"'nishedPolPotGaming𓌏𓉥","handle":"@Polpotgaming4","url":"https://x.com/Polpotgaming4"},"post":"https://x.com/Polpotgaming4/status/2132061629538034016","posted":"2026-12-13T10:34:38Z","earlyAccess":false,"views":925,"likes":39,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132061596910583808/img/MsbtnO7sKzzngdAD.jpg","mp4":"https://video.twimg.com/amplify_video/2132061596910583808/vid/avc1/720x720/mS_u4B7M4w8a6K02.mp4","links":[],"tools":[],"authorSays":[{"zh":"一条提示词一次出片，无 AI 视频","en":"One shot, one prompt, no AI video model"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"justin-hart-935698","rank":1709,"category":"education","title":{"en":"A 9-minute documentary explaining an astronomy post","zh":"解释一条天文帖子的 9 分钟纪录片"},"what":{"en":"A roughly 9-minute documentary the author asked for to explain an astronomy post in more detail; the author says it also found the paper.","zh":"作者要求做的一部约 9 分钟的纪录片，更详细地解释一条天文帖子；作者说它还找到了相关论文。"},"stack":[],"shares":["notes"],"author":{"name":"Justin Hart","handle":"@justin_hart","url":"https://x.com/justin_hart"},"post":"https://x.com/justin_hart/status/2131977249846935698","posted":"2026-12-13T04:59:21Z","earlyAccess":false,"views":5053,"likes":20,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131977117135237120/img/hsg8SAvsdtes3RRk.jpg","mp4":"https://video.twimg.com/amplify_video/2131977117135237120/vid/avc1/1280x720/R4rz0qZuZaG743wa.mp4","links":[],"tools":[],"authorSays":[{"zh":"请它做 9 分钟纪录片解读帖子","en":"Asked for a 9-minute documentary explaining a post"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"0interestrates-908325","rank":1712,"category":"education","title":{"en":"Inside a TSMC fab, in Blender","zh":"Blender 里的台积电晶圆厂内景"},"what":{"en":"A 2.5-minute Blender tour inside a TSMC fab, which the author asked for to learn how chips are made.","zh":"一段两分半钟的 Blender 漫游，带你进入台积电晶圆厂，作者想借此了解芯片怎么造。"},"stack":["blender"],"shares":["notes"],"author":{"name":"rahul","handle":"@0interestrates","url":"https://x.com/0interestrates"},"post":"https://x.com/0interestrates/status/2131570192144908325","posted":"2026-12-12T02:01:51Z","earlyAccess":false,"views":148187,"likes":2343,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131564212166262784/img/x_guOdoSBnRw7fS8.jpg","mp4":"https://video.twimg.com/amplify_video/2131564212166262784/vid/avc1/3840x2160/zPAZG7KY-FVE1XjE.mp4","links":[],"tools":["Blender"],"authorSays":[{"zh":"用 Blender 制作","en":"Made in Blender"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"nanchang-x-164275","rank":1719,"category":"education","title":{"en":"From the solar system to the universe, at the lightest setting","zh":"轻度模式下做的太阳系到宇宙演示"},"what":{"en":"A 60-second animated tour from the solar system out to the universe. The author says it used the lowest reasoning mode and 7 minutes, moving the 5-hour quota from 99% to 91%.","zh":"一段 60 秒的动态演示，从太阳系一路到宇宙。作者说用最低推理档，共 7 分钟，5 小时额度从 99% 降到 91%。"},"stack":[],"shares":["notes"],"author":{"name":"南常","handle":"@nanchang_x","url":"https://x.com/nanchang_x"},"post":"https://x.com/nanchang_x/status/2131582995178164275","posted":"2026-12-12T02:52:43Z","earlyAccess":false,"views":603,"likes":14,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131582774100553728/img/y7_jOgXzb66-Yrja.jpg","mp4":"https://video.twimg.com/amplify_video/2131582774100553728/vid/avc1/1280x720/Lk7QelhFCVwOxPBE.mp4","links":[],"tools":[],"authorSays":[{"zh":"最低档轻度模式","en":"Light (lowest) reasoning mode"},{"zh":"整个过程 7 分钟","en":"7 minutes in total"},{"zh":"5 小时额度 99%→91%","en":"5-hour quota went 99% to 91%"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"chiragrx07-020110","rank":1883,"category":"education","title":{"en":"A beating heart with four synced heart murmurs","zh":"带四种同步杂音的跳动心脏"},"what":{"en":"A beating heart that plays four different heart murmurs, each timed to the cardiac cycle, meant to make cardiology easier to grasp.","zh":"一颗跳动的心脏，配有四种不同的心脏杂音，每种都与心动周期同步，用来直观讲解心脏病学。"},"stack":[],"shares":[],"author":{"name":"Dr CHIRAG 🩺","handle":"@Chiragrx07","url":"https://x.com/Chiragrx07"},"post":"https://x.com/Chiragrx07/status/2132120221356020110","posted":"2026-12-13T14:27:28Z","earlyAccess":false,"views":2762,"likes":64,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132119964358443008/img/z5pcInRefwouhrgd.jpg","mp4":"https://video.twimg.com/amplify_video/2132119964358443008/vid/avc1/1600x1040/K0hIaQhTIQbUfLh6.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"csaba-kissi-546580","rank":2120,"category":"education","title":{"en":"A four-stroke engine explainer video","zh":"四冲程发动机讲解视频"},"what":{"en":"A 48-second explainer on how a four-stroke engine works; the author says it was built in 10 minutes, narration included, with no third-party API.","zh":"一支 48 秒的四冲程发动机讲解视频；作者说用了 10 分钟，含旁白，没有第三方 API。"},"stack":[],"shares":["notes"],"author":{"name":"Csaba Kissi","handle":"@csaba_kissi","url":"https://x.com/csaba_kissi"},"post":"https://x.com/csaba_kissi/status/2132127806020546580","posted":"2026-12-13T14:57:36Z","earlyAccess":false,"views":6554,"likes":79,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132127408446648321/img/tbAwhwWvfmrTm7Zc.jpg","mp4":"https://video.twimg.com/amplify_video/2132127408446648321/vid/avc1/1920x1080/ni5a8RAU3uwD7ouY.mp4","links":[],"tools":[],"authorSays":[{"zh":"10 分钟做完","en":"Built in 10 minutes"},{"zh":"含旁白，未用第三方 API","en":"Narration included, no third-party API"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"mylifcc-289598","rank":2124,"category":"education","title":{"en":"Astra's mathematical modelling in a 28-second demo","zh":"28 秒演示 Astra 的数学建模"},"what":{"en":"A 28-second demo of Astra's mathematical modelling; the post gives no further detail on the model.","zh":"Astra 数学建模能力的 28 秒演示，帖子没有更多细节。"},"stack":[],"shares":[],"author":{"name":"lifcc","handle":"@mylifcc","url":"https://x.com/mylifcc"},"post":"https://x.com/mylifcc/status/2131647357578289598","posted":"2026-12-12T07:08:28Z","earlyAccess":false,"views":1730,"likes":10,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131646738100531200/img/aIu2zp4mTfi7jwmo.jpg","mp4":"https://video.twimg.com/amplify_video/2131646738100531200/vid/avc1/1920x1080/lAXuTnHdXqGlvTpW.mp4","links":[],"tools":[],"authorSays":[],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"norabestai-207784","rank":2301,"category":"education","title":{"en":"A Chinese science video about cats, Xueersi style","zh":"学而思风格的猫咪科普视频"},"what":{"en":"A six-minute explainer on cats of the world; the author asked for Xueersi style with free rein and says transitions and Chinese voice beat Gemini and Claude.","zh":"一支六分钟的世界猫咪科普视频；作者要求学而思风格、自由发挥，并说衔接和中文配音优于 Gemini 和 Claude。"},"stack":[],"shares":["notes"],"author":{"name":"Nora","handle":"@NoraBestAI","url":"https://x.com/NoraBestAI"},"post":"https://x.com/NoraBestAI/status/2131688516191207784","posted":"2026-12-12T09:52:01Z","earlyAccess":false,"views":687,"likes":8,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131688028137721856/img/FxlJH2rQHeNh7whD.jpg","mp4":"https://video.twimg.com/amplify_video/2131688028137721856/vid/avc1/1920x1080/5_-FmtFiU4ZvK6p6.mp4","links":[],"tools":[],"authorSays":[{"zh":"要求学而思风格，自由发挥","en":"Asked for Xueersi-style science video, free rein"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"decoded08-289091","rank":2428,"category":"education","title":{"en":"A retry storm simulator with an Outage button","zh":"带故障按钮的重试风暴模拟器"},"what":{"en":"A simulator of 1,000 clients around a central API with an Outage button; the author says it ran in 14 minutes using Codex and two subagents, 41k tokens.","zh":"1,000 个客户端围着一个中心 API、带故障按钮的重试模拟器；作者说用 Codex 和两个子智能体 14 分钟跑通，共 41k token。"},"stack":["codex"],"shares":["prompt","notes"],"author":{"name":"Amit Gawali","handle":"@Decoded08","url":"https://x.com/Decoded08"},"post":"https://x.com/Decoded08/status/2132076811538289091","posted":"2026-12-13T11:34:58Z","earlyAccess":false,"views":450,"likes":6,"cover":"https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg","mp4":"https://video.twimg.com/amplify_video/2132076787983081472/vid/avc1/1080x1350/AZk0-n3Vpq3K6rvw.mp4","links":[],"tools":["Codex","Playwright MCP"],"authorSays":[{"zh":"14 分钟跑起来","en":"Running in 14 minutes"},{"zh":"2 个子代理，共 41k token","en":"2 subagents, 41k tokens total"},{"zh":"Astra 规划，子代理做模拟和动画","en":"Astra planned; subagents built sim and animation"}],"prompt":"Draw 1,000 clients around a central API. Give me an Outage button.","recipe":null,"note":null,"vs":[]},{"id":"abhineetbiju-536963","rank":2657,"category":"education","title":{"en":"A cinematic explainer on red-black trees","zh":"红黑树的电影感讲解片"},"what":{"en":"A 230-second explainer on red-black trees; the author says the model wrote its own 3D rendering engine, on Max and Ultra, using 1% of the weekly limit.","zh":"一支 230 秒的红黑树讲解片；作者说模型自己写了 3D 渲染引擎，用 Max 和 Ultra 档位，花了每周额度的 1%。"},"stack":[],"shares":["notes"],"author":{"name":"Abhineet","handle":"@AbhineetBiju","url":"https://x.com/AbhineetBiju"},"post":"https://x.com/AbhineetBiju/status/2131507483747536963","posted":"2026-12-11T21:52:40Z","earlyAccess":false,"views":552,"likes":8,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg","mp4":"https://video.twimg.com/amplify_video/2131494166647738368/vid/avc1/3840x2160/ep8vlnyQQ0hItuJU.mp4","links":[],"tools":[],"authorSays":[{"zh":"自己从零写 3D 渲染引擎","en":"Wrote its own 3D rendering engine"},{"zh":"两个对话共用周额度 1%","en":"Two chats used 1% of weekly limit"},{"zh":"分别用 Max 和 Ultra 跑","en":"Ran on Max and Ultra"}],"prompt":null,"recipe":null,"note":null,"vs":[]},{"id":"okbinnie-818797","rank":2750,"category":"education","title":{"en":"A transformer explainer built in Codex","zh":"在 Codex 里做的 Transformer 讲解"},"what":{"en":"A 16-second look at a lesson on how transformers work; the author says the model built and trained a transformer on a Mac in Codex.","zh":"一段 16 秒的视频，是一节关于 Transformer 原理的课；作者说模型在 Codex 里于 Mac 上搭建并训练了一个 Transformer。"},"stack":["codex"],"shares":["notes"],"author":{"name":"Binnie","handle":"@okbinnie","url":"https://x.com/okbinnie"},"post":"https://x.com/okbinnie/status/2131504412111818797","posted":"2026-12-11T21:40:27Z","earlyAccess":false,"views":430,"likes":3,"cover":"https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg","mp4":"https://video.twimg.com/amplify_video/2131504209774403584/vid/avc1/1440x1440/uGcgFIbiKd_OxiJX.mp4","links":[],"tools":["Codex"],"authorSays":[{"zh":"在 Codex 里跑","en":"Run in Codex"},{"zh":"从零搭建并在 Mac 上训练","en":"Built and trained a transformer on a Mac"}],"prompt":null,"recipe":null,"note":null,"vs":[]}]
+[
+ {
+  "id": "khajochi-669166",
+  "rank": 52,
+  "category": "education",
+  "title": {
+   "en": "Dance choreography blocked out with practice visuals",
+   "zh": "Dance choreography blocked out with practice visuals"
+  },
+  "what": {
+   "en": "A 44-second video in which the model breaks a dance routine into positions and makes visuals to practise along with, per the Thai post.",
+   "zh": "A 44-second video in which the model breaks a dance routine into positions and makes visuals to practise along with, per the Thai post."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "khajochi",
+   "handle": "@khajochi",
+   "url": "https://x.com/khajochi"
+  },
+  "post": "https://x.com/khajochi/status/2131963981061669166",
+  "posted": "2026-12-13T04:06:37Z",
+  "earlyAccess": false,
+  "views": 123828,
+  "likes": 1537,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131962438090407936/img/FrK-ebAQEG9eENv4.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131962438090407936/vid/avc1/1440x1440/0Hs_ZyNwLUvSU-iM.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "av1dlive-043323",
+  "rank": 139,
+  "category": "education",
+  "title": {
+   "en": "An F1 explainer on how Verstappen won in Abu Dhabi",
+   "zh": "An F1 explainer on how Verstappen won in Abu Dhabi"
+  },
+  "what": {
+   "en": "A 59-second explainer with arrows and voiceover grading three drivers; the author says the model found the race footage and telemetry and did the editing and piano score.",
+   "zh": "A 59-second explainer with arrows and voiceover grading three drivers; the author says the model found the race footage and telemetry and did the editing and piano score."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Avid",
+   "handle": "@Av1dlive",
+   "url": "https://x.com/Av1dlive"
+  },
+  "post": "https://x.com/Av1dlive/status/2131735149650043323",
+  "posted": "2026-12-12T12:57:20Z",
+  "earlyAccess": false,
+  "views": 128880,
+  "likes": 853,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131735071073927168/img/zTSTAsX_yhfSZYJk.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131735071073927168/vid/avc1/1920x1080/YIAU2JRmmB5hgLbN.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Astra found race footage and F1 telemetry itself",
+    "en": "Astra found race footage and F1 telemetry itself"
+   },
+   {
+    "zh": "Editing, voiceover and piano score all by Astra",
+    "en": "Editing, voiceover and piano score all by Astra"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "zubububu-385295",
+  "rank": 148,
+  "category": "education",
+  "title": {
+   "en": "Comparing a score in a video with the actual playing",
+   "zh": "Comparing a score in a video with the actual playing"
+  },
+  "what": {
+   "en": "An 18-second page the model produced from the request to compare a video's score with the player's actual moves and show the differences.",
+   "zh": "An 18-second page the model produced from the request to compare a video's score with the player's actual moves and show the differences."
+  },
+  "stack": [],
+  "shares": [
+   "prompt"
+  ],
+  "author": {
+   "name": "zubu",
+   "handle": "@zubububu",
+   "url": "https://x.com/zubububu"
+  },
+  "post": "https://x.com/zubububu/status/2132004146098385295",
+  "posted": "2026-12-13T06:46:13Z",
+  "earlyAccess": false,
+  "views": 95095,
+  "likes": 1082,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132004019027759104/img/98V7iOpmcrLscWK-.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132004019027759104/vid/avc1/720x1122/139f_3UXpe7TcyZB.mp4?tag=14",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": "Compare the score of this video with the actual inputs to make the differences visible.",
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "vincenzolandino-018509",
+  "rank": 152,
+  "category": "education",
+  "title": {
+   "en": "A breakdown of the last two laps at Abu Dhabi 2021",
+   "zh": "A breakdown of the last two laps at Abu Dhabi 2021"
+  },
+  "what": {
+   "en": "A 139-second video in which the model breaks down the final two laps of the 2021 Abu Dhabi race; the post says little more.",
+   "zh": "A 139-second video in which the model breaks down the final two laps of the 2021 Abu Dhabi race; the post says little more."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Vincenzo Landino 🏎️",
+   "handle": "@vincenzolandino",
+   "url": "https://x.com/vincenzolandino"
+  },
+  "post": "https://x.com/vincenzolandino/status/2131914711684018509",
+  "posted": "2026-12-13T00:50:50Z",
+  "earlyAccess": false,
+  "views": 161246,
+  "likes": 1071,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131914625197256704/img/1tl2m62s1RPTJFbr.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131914625197256704/vid/avc1/1280x720/SR_8f0L51ntsmjsT.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "ali-nojoumi-189081",
+  "rank": 160,
+  "category": "education",
+  "title": {
+   "en": "An HTML explainer of how a cordless drill works",
+   "zh": "An HTML explainer of how a cordless drill works"
+  },
+  "what": {
+   "en": "A 64-second look at a single HTML file the model made when asked for a general explanation of how a cordless drill works.",
+   "zh": "A 64-second look at a single HTML file the model made when asked for a general explanation of how a cordless drill works."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Ali Nojoumi 🤖",
+   "handle": "@ali_nojoumi",
+   "url": "https://x.com/ali_nojoumi"
+  },
+  "post": "https://x.com/ali_nojoumi/status/2131749091768189081",
+  "posted": "2026-12-12T13:52:44Z",
+  "earlyAccess": false,
+  "views": 65877,
+  "likes": 982,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131745669085827072/img/jd-6__m40G1hwz7K.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131745669085827072/vid/avc1/1512x720/p30tiGJveAq94jCI.mp4?tag=14",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Asked for one HTML file",
+    "en": "Asked for one HTML file"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "deryatr-504682",
+  "rank": 177,
+  "category": "education",
+  "title": {
+   "en": "An immune cell signaling simulator",
+   "zh": "An immune cell signaling simulator"
+  },
+  "what": {
+   "en": "A 2-minute demo of an immune cell signaling simulator; the author believes it is the most complex one ever built.",
+   "zh": "A 2-minute demo of an immune cell signaling simulator; the author believes it is the most complex one ever built."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Derya Unutmaz, MD",
+   "handle": "@DeryaTR_",
+   "url": "https://x.com/DeryaTR_"
+  },
+  "post": "https://x.com/DeryaTR_/status/2131507984966504682",
+  "posted": "2026-12-11T21:54:39Z",
+  "earlyAccess": false,
+  "views": 265161,
+  "likes": 2680,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131507766837530624/img/yU1vZXQi-b-nWIjz.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1920x1080/KOtcT6b5U1RLTYs1.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "ironstevezhou-212689",
+  "rank": 193,
+  "category": "education",
+  "title": {
+   "en": "Reconstructing Radiohead's opening 30 seconds in Python",
+   "zh": "Reconstructing Radiohead's opening 30 seconds in Python"
+  },
+  "what": {
+   "en": "A 2-minute video explaining how the first 30 seconds of Everything in Its Right Place were rebuilt in Python; the author says under 10 minutes, no Suno MCP.",
+   "zh": "A 2-minute video explaining how the first 30 seconds of Everything in Its Right Place were rebuilt in Python; the author says under 10 minutes, no Suno MCP."
+  },
+  "stack": [
+   "python"
+  ],
+  "shares": [
+   "prompt",
+   "notes"
+  ],
+  "author": {
+   "name": "Yang Zhou",
+   "handle": "@IronSteveZhou",
+   "url": "https://x.com/IronSteveZhou"
+  },
+  "post": "https://x.com/IronSteveZhou/status/2131879416968212689",
+  "posted": "2026-12-12T22:30:36Z",
+  "earlyAccess": false,
+  "views": 130020,
+  "likes": 895,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131878627176529920/img/jalqxz_9x683z0kI.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131878627176529920/vid/avc1/1440x810/hk_PvxNE49ysBBQb.mp4",
+  "links": [],
+  "tools": [
+   "Python"
+  ],
+  "authorSays": [
+   {
+    "zh": "Done in under 10 minutes",
+    "en": "Done in under 10 minutes"
+   },
+   {
+    "zh": "Python only, no Suno MCP",
+    "en": "Python only, no Suno MCP"
+   }
+  ],
+  "prompt": "Reconstruct the first 30s from Radiohead 'Everything is in its right place' and make a 2-min video explaining in detail what you did.",
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "elietoubiana-594789",
+  "rank": 219,
+  "category": "education",
+  "title": {
+   "en": "A test on a hard set of radiology images",
+   "zh": "A test on a hard set of radiology images"
+  },
+  "what": {
+   "en": "A 12-second clip of the model being tested on the author's hardest radiology images; the post doesn't give results.",
+   "zh": "A 12-second clip of the model being tested on the author's hardest radiology images; the post doesn't give results."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Elie",
+   "handle": "@elietoubiana",
+   "url": "https://x.com/elietoubiana"
+  },
+  "post": "https://x.com/elietoubiana/status/2131530157823594789",
+  "posted": "2026-12-11T23:22:46Z",
+  "earlyAccess": false,
+  "views": 487538,
+  "likes": 4338,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131530101099773952/img/pF2p7S7xNnwMOQXV.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131530101099773952/vid/avc1/1920x1080/36d7YWd7k9-TQl9Z.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "trungtphan-312927",
+  "rank": 226,
+  "category": "education",
+  "title": {
+   "en": "NBA highlights analyzed with player grades",
+   "zh": "NBA highlights analyzed with player grades"
+  },
+  "what": {
+   "en": "A 90-second video analyzing famous NBA highlights and grading players; the author says the model found footage and added graphics and narration in about 5 minutes.",
+   "zh": "A 90-second video analyzing famous NBA highlights and grading players; the author says the model found footage and added graphics and narration in about 5 minutes."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Trung Phan",
+   "handle": "@TrungTPhan",
+   "url": "https://x.com/TrungTPhan"
+  },
+  "post": "https://x.com/TrungTPhan/status/2131764542120312927",
+  "posted": "2026-12-12T14:54:07Z",
+  "earlyAccess": false,
+  "views": 116563,
+  "likes": 443,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131764494997344256/img/1aG8vjvOhlsjvr9U.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131764494997344256/vid/avc1/1280x720/suN1wsaIHgdQ65rg.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Found footage, added graphics and narration in ~5 min",
+    "en": "Found footage, added graphics and narration in ~5 min"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "rileybrown-249128",
+  "rank": 234,
+  "category": "education",
+  "title": {
+   "en": "Testing visual understanding, then explaining the process",
+   "zh": "Testing visual understanding, then explaining the process"
+  },
+  "what": {
+   "en": "A 6-minute video in which the author tests the model's visual understanding and then has it explain how it did everything.",
+   "zh": "A 6-minute video in which the author tests the model's visual understanding and then has it explain how it did everything."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Riley Brown",
+   "handle": "@rileybrown",
+   "url": "https://x.com/rileybrown"
+  },
+  "post": "https://x.com/rileybrown/status/2132117315500249128",
+  "posted": "2026-12-13T14:15:55Z",
+  "earlyAccess": false,
+  "views": 168659,
+  "likes": 2266,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132117232553537536/img/pAZjGrHNrfLd2N84.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132117232553537536/vid/avc1/1920x1080/Kw8adp9HehcbnMkF.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "harveenchadha-400528",
+  "rank": 258,
+  "category": "education",
+  "title": {
+   "en": "A video on the history and values of the Golden Temple",
+   "zh": "A video on the history and values of the Golden Temple"
+  },
+  "what": {
+   "en": "A 3.5-minute explainer on the Golden Temple's brief history and values, made from a prompt the author's mother suggested.",
+   "zh": "A 3.5-minute explainer on the Golden Temple's brief history and values, made from a prompt the author's mother suggested."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Harveen Singh Chadha",
+   "handle": "@HarveenChadha",
+   "url": "https://x.com/HarveenChadha"
+  },
+  "post": "https://x.com/HarveenChadha/status/2131683015575400528",
+  "posted": "2026-12-12T09:30:10Z",
+  "earlyAccess": false,
+  "views": 21161,
+  "likes": 494,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131677340942098432/img/p-LKMZpQ4y0tLh3R.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131677340942098432/vid/avc1/1920x1080/Aa1imTvRPDgT5IkP.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Prompt came from the author's mom",
+    "en": "Prompt came from the author's mom"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "dereknee-661948",
+  "rank": 288,
+  "category": "education",
+  "title": {
+   "en": "A technical breakdown of the 1984 ad remake",
+   "zh": "A technical breakdown of the 1984 ad remake"
+  },
+  "what": {
+   "en": "A 66-second breakdown video made by the model showing how the 1984 remake was built: a custom C++ rasterizer, a Metal renderer and 11 Blender scenes.",
+   "zh": "A 66-second breakdown video made by the model showing how the 1984 remake was built: a custom C++ rasterizer, a Metal renderer and 11 Blender scenes."
+  },
+  "stack": [
+   "blender",
+   "gpu",
+   "native"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Derek Nee",
+   "handle": "@DerekNee",
+   "url": "https://x.com/DerekNee"
+  },
+  "post": "https://x.com/DerekNee/status/2131771166012661948",
+  "posted": "2026-12-12T15:20:27Z",
+  "earlyAccess": false,
+  "views": 43217,
+  "likes": 393,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131769786229301248/img/MSDUhsrNaPCrRtlR.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131769786229301248/vid/avc1/1080x1920/OqhTunlVfeaXSxSW.mp4",
+  "links": [],
+  "tools": [
+   "C++",
+   "Metal",
+   "Blender"
+  ],
+  "authorSays": [
+   {
+    "zh": "Breakdown video generated by Astra",
+    "en": "Breakdown video generated by Astra"
+   },
+   {
+    "zh": "Custom C++ rasterizer plus Metal renderer",
+    "en": "Custom C++ rasterizer plus Metal renderer"
+   },
+   {
+    "zh": "11 modular Blender scenes",
+    "en": "11 modular Blender scenes"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "legendaryy-577610",
+  "rank": 306,
+  "category": "education",
+  "title": {
+   "en": "Explaining a brain MRI from 1,392 DICOM images",
+   "zh": "Explaining a brain MRI from 1,392 DICOM images"
+  },
+  "what": {
+   "en": "An 86-second video in which the model reads all 1,392 DICOM images of the author's brain MRI to explain months of dizziness, with two 3D artery models.",
+   "zh": "An 86-second video in which the model reads all 1,392 DICOM images of the author's brain MRI to explain months of dizziness, with two 3D artery models."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Legendary",
+   "handle": "@Legendaryy",
+   "url": "https://x.com/Legendaryy"
+  },
+  "post": "https://x.com/Legendaryy/status/2131781399879577610",
+  "posted": "2026-12-12T16:01:06Z",
+  "earlyAccess": false,
+  "views": 47494,
+  "likes": 328,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131781376353648640/img/QrHtZQgNODQZ2j2d.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131781376353648640/vid/avc1/1080x1350/VfD7L2UUAR9Ai0pi.mp4?tag=16",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Given all 1,392 DICOM images",
+    "en": "Given all 1,392 DICOM images"
+   },
+   {
+    "zh": "Built two 3D artery models from scan data",
+    "en": "Built two 3D artery models from scan data"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "123dghas-545138",
+  "rank": 374,
+  "category": "education",
+  "title": {
+   "en": "A football tactics breakdown of a World Cup clip",
+   "zh": "A football tactics breakdown of a World Cup clip"
+  },
+  "what": {
+   "en": "A 47-second analysis of a wide-angle World Cup clip, with code drawing rings around players and their run lines, per the author.",
+   "zh": "A 47-second analysis of a wide-angle World Cup clip, with code drawing rings around players and their run lines, per the author."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Ye Sheng Guan Cha Yuan",
+   "handle": "@123dghas",
+   "url": "https://x.com/123dghas"
+  },
+  "post": "https://x.com/123dghas/status/2131748133667545138",
+  "posted": "2026-12-12T13:48:55Z",
+  "earlyAccess": false,
+  "views": 35401,
+  "likes": 216,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131746672686555136/img/07ptkAp1R6l-d8NE.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131746672686555136/vid/avc1/1920x900/1CTWzbMtj5gPUTpt.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Input: a 47-second World Cup wide-angle clip",
+    "en": "Input: a 47-second World Cup wide-angle clip"
+   },
+   {
+    "zh": "Wrote code to draw player rings and run lines",
+    "en": "Wrote code to draw player rings and run lines"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "omarsar0-801925",
+  "rank": 534,
+  "category": "education",
+  "title": {
+   "en": "An animated explainer on the attention mechanism",
+   "zh": "An animated explainer on the attention mechanism"
+  },
+  "what": {
+   "en": "A 4-minute animated video explaining the attention mechanism in LLMs, made from a one-sentence request.",
+   "zh": "A 4-minute animated video explaining the attention mechanism in LLMs, made from a one-sentence request."
+  },
+  "stack": [],
+  "shares": [
+   "prompt"
+  ],
+  "author": {
+   "name": "elvis",
+   "handle": "@omarsar0",
+   "url": "https://x.com/omarsar0"
+  },
+  "post": "https://x.com/omarsar0/status/2131836634903801925",
+  "posted": "2026-12-12T19:40:36Z",
+  "earlyAccess": false,
+  "views": 14868,
+  "likes": 154,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131836043175264258/img/gClHE9nfS3Klv3Vr.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131836043175264258/vid/avc1/1920x1080/IKDyAdO_tscwNIhd.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": "Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs.",
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "xiaoyuboi-417501",
+  "rank": 611,
+  "category": "education",
+  "title": {
+   "en": "Two 3D science videos in half an hour",
+   "zh": "Two 3D science videos in half an hour"
+  },
+  "what": {
+   "en": "Two 3D science explainers made in about half an hour; the author says Astra wrote code that controls Blender.",
+   "zh": "Two 3D science explainers made in about half an hour; the author says Astra wrote code that controls Blender."
+  },
+  "stack": [
+   "blender"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Xiao Yu",
+   "handle": "@xiaoyuboi",
+   "url": "https://x.com/xiaoyuboi"
+  },
+  "post": "https://x.com/xiaoyuboi/status/2131655290156417501",
+  "posted": "2026-12-12T07:40:00Z",
+  "earlyAccess": false,
+  "views": 17118,
+  "likes": 122,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131655169985376256/img/_vacXBX-Sxd4dPB5.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131655169985376256/vid/avc1/1080x1920/oZnGxvkZbs2RYhQw.mp4",
+  "links": [],
+  "tools": [
+   "Blender"
+  ],
+  "authorSays": [
+   {
+    "zh": "Two videos in about half an hour",
+    "en": "Two videos in about half an hour"
+   },
+   {
+    "zh": "Astra wrote code to control Blender",
+    "en": "Astra wrote code to control Blender"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "deryatr-921185",
+  "rank": 612,
+  "category": "education",
+  "title": {
+   "en": "A Butterfly Atlas, an interactive 3D field guide",
+   "zh": "A Butterfly Atlas, an interactive 3D field guide"
+  },
+  "what": {
+   "en": "A 2-minute video of the Butterfly Atlas, an interactive 3D field guide covering 25 butterfly species.",
+   "zh": "A 2-minute video of the Butterfly Atlas, an interactive 3D field guide covering 25 butterfly species."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Derya Unutmaz, MD",
+   "handle": "@DeryaTR_",
+   "url": "https://x.com/DeryaTR_"
+  },
+  "post": "https://x.com/DeryaTR_/status/2131924562853921185",
+  "posted": "2026-12-13T01:29:59Z",
+  "earlyAccess": false,
+  "views": 10293,
+  "likes": 162,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131899840669855744/img/IX0Ny3M09ZpZ_ZC6.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131899840669855744/vid/avc1/1920x1080/_ZEvLhcfkBMHmR9m.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "crazykaomei-210886",
+  "rank": 623,
+  "category": "education",
+  "title": {
+   "en": "An explainer video from the explainer-video skill",
+   "zh": "An explainer video from the explainer-video skill"
+  },
+  "what": {
+   "en": "A 32-second explainer made by running the open-source explainer-video skill.",
+   "zh": "A 32-second explainer made by running the open-source explainer-video skill."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Feng Kuang De Kao Mei Er",
+   "handle": "@CrazyKaomei",
+   "url": "https://x.com/CrazyKaomei"
+  },
+  "post": "https://x.com/CrazyKaomei/status/2131632746955210886",
+  "posted": "2026-12-12T06:10:25Z",
+  "earlyAccess": false,
+  "views": 7548,
+  "likes": 115,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131632379336990720/img/BC9nZFrjc_rWqIEJ.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131632379336990720/vid/avc1/1920x1080/EFaRdUlET6vgsgb-.mp4",
+  "links": [],
+  "tools": [
+   "explainer-video"
+  ],
+  "authorSays": [
+   {
+    "zh": "Ran the open-source explainer-video skill",
+    "en": "Ran the open-source explainer-video skill"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "rvm0n-645597",
+  "rank": 719,
+  "category": "education",
+  "title": {
+   "en": "An explainer on a Scriabin etude",
+   "zh": "An explainer on a Scriabin etude"
+  },
+  "what": {
+   "en": "A 135-second explainer on a Scriabin etude, made for a self-taught pianist who wanted to understand the pieces they are learning.",
+   "zh": "A 135-second explainer on a Scriabin etude, made for a self-taught pianist who wanted to understand the pieces they are learning."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Ramon 🎹",
+   "handle": "@rvm0n_",
+   "url": "https://x.com/rvm0n_"
+  },
+  "post": "https://x.com/rvm0n_/status/2131728130058645597",
+  "posted": "2026-12-12T12:29:26Z",
+  "earlyAccess": false,
+  "views": 5146,
+  "likes": 107,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131727141939105792/img/qJxEjptqLC-3JPeX.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131727141939105792/vid/avc1/3840x2160/InnnYhhpnxWFWS8q.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "op7418-505865",
+  "rank": 772,
+  "category": "education",
+  "title": {
+   "en": "A science explainer animated in SVG",
+   "zh": "A science explainer animated in SVG"
+  },
+  "what": {
+   "en": "A 46-second science explainer in which every frame is drawn as SVG vector graphics.",
+   "zh": "A 46-second science explainer in which every frame is drawn as SVG vector graphics."
+  },
+  "stack": [
+   "web"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Gui Cang guizang.ai",
+   "handle": "@op7418",
+   "url": "https://x.com/op7418"
+  },
+  "post": "https://x.com/op7418/status/2131667425284505865",
+  "posted": "2026-12-12T08:28:13Z",
+  "earlyAccess": false,
+  "views": 17691,
+  "likes": 52,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131667074900721664/img/oRbFF2wbb0q-AwOW.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131667074900721664/vid/avc1/1920x1080/oM7D-qBdoQcQWRQ-.mp4",
+  "links": [],
+  "tools": [
+   "SVG"
+  ],
+  "authorSays": [
+   {
+    "zh": "Every frame drawn in SVG",
+    "en": "Every frame drawn in SVG"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "csaba-kissi-343070",
+  "rank": 848,
+  "category": "education",
+  "title": {
+   "en": "A narrated explainer made in 10 minutes",
+   "zh": "A narrated explainer made in 10 minutes"
+  },
+  "what": {
+   "en": "A 42-second explainer; the author says it took 10 minutes including the narration, and the post does not name the topic.",
+   "zh": "A 42-second explainer; the author says it took 10 minutes including the narration, and the post does not name the topic."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Csaba Kissi",
+   "handle": "@csaba_kissi",
+   "url": "https://x.com/csaba_kissi"
+  },
+  "post": "https://x.com/csaba_kissi/status/2131845729417343070",
+  "posted": "2026-12-12T20:16:44Z",
+  "earlyAccess": false,
+  "views": 8085,
+  "likes": 93,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131845624786006016/img/omRKDEH0BpLBP_Lu.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131845624786006016/vid/avc1/1920x1080/GFmzJQV-TbiH-Kx2.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Took 10 minutes, narration included",
+    "en": "Took 10 minutes, narration included"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "0xfflock-016234",
+  "rank": 860,
+  "category": "education",
+  "title": {
+   "en": "A complex idea explained visually, rendered with fframes",
+   "zh": "A complex idea explained visually, rendered with fframes"
+  },
+  "what": {
+   "en": "A 36-second video rendered with fframes in which the model visually explains a complex concept; the post does not name the concept.",
+   "zh": "A 36-second video rendered with fframes in which the model visually explains a complex concept; the post does not name the concept."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Dmitriy Kovalenko",
+   "handle": "@0xfflock",
+   "url": "https://x.com/0xfflock"
+  },
+  "post": "https://x.com/0xfflock/status/2131511433167016234",
+  "posted": "2026-12-11T22:08:21Z",
+  "earlyAccess": false,
+  "views": 7354,
+  "likes": 165,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131510193544626176/img/TYTcelcQWx6SKkD1.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131510193544626176/vid/avc1/1920x1080/OP4X5w8l6KZPOstB.mp4",
+  "links": [],
+  "tools": [
+   "fframes"
+  ],
+  "authorSays": [
+   {
+    "zh": "Rendered with fframes",
+    "en": "Rendered with fframes"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "arin-yumi-329978",
+  "rank": 1099,
+  "category": "education",
+  "title": {
+   "en": "A ten-minute explainer on Japanese politics",
+   "zh": "A ten-minute explainer on Japanese politics"
+  },
+  "what": {
+   "en": "A 10-minute video explaining the Consumption Tax Cut Bill, a controversy over the Education Minister, and the Diet session extension, made from one prompt; the author calls the graphics lame.",
+   "zh": "A 10-minute video explaining the Consumption Tax Cut Bill, a controversy over the Education Minister, and the Diet session extension, made from one prompt; the author calls the graphics lame."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Arin_Yumi",
+   "handle": "@Arin_Yumi",
+   "url": "https://x.com/Arin_Yumi"
+  },
+  "post": "https://x.com/Arin_Yumi/status/2131807235844329978",
+  "posted": "2026-12-12T17:43:46Z",
+  "earlyAccess": false,
+  "views": 3988,
+  "likes": 57,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131807111021801472/img/3Y06jd-Z3O9Kjm4M.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131807111021801472/vid/avc1/1920x1080/oNETT8aebYBYwZQ3.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Made entirely from a single prompt",
+    "en": "Made entirely from a single prompt"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "swiat-ai-699692",
+  "rank": 1114,
+  "category": "education",
+  "title": {
+   "en": "An explainer animation",
+   "zh": "An explainer animation"
+  },
+  "what": {
+   "en": "A 32-second explanatory animation made with the model; the post doesn't say what topic it explains.",
+   "zh": "A 32-second explanatory animation made with the model; the post doesn't say what topic it explains."
+  },
+  "stack": [
+   "media-ai"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Świat AI",
+   "handle": "@swiat_ai",
+   "url": "https://x.com/swiat_ai"
+  },
+  "post": "https://x.com/swiat_ai/status/2132053765712699692",
+  "posted": "2026-12-13T10:03:24Z",
+  "earlyAccess": false,
+  "views": 10257,
+  "likes": 74,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132052848351346689/img/lm7ubgEJAstDONJt.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132052848351346689/vid/avc1/1080x1920/FzRm5dQoRn7plKfO.mp4",
+  "links": [],
+  "tools": [
+   "ElevenLabs"
+  ],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "daigakuyounoaka-948251",
+  "rank": 1163,
+  "category": "education",
+  "title": {
+   "en": "An explainer video for the author's own paper",
+   "zh": "An explainer video for the author's own paper"
+  },
+  "what": {
+   "en": "A 108-second explainer video for the author's paper; the author says they gave only the paper link, then made light wording edits.",
+   "zh": "A 108-second explainer video for the author's paper; the author says they gave only the paper link, then made light wording edits."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "T. Inada",
+   "handle": "@daigakuyounoaka",
+   "url": "https://x.com/daigakuyounoaka"
+  },
+  "post": "https://x.com/daigakuyounoaka/status/2131787646703948251",
+  "posted": "2026-12-12T16:25:56Z",
+  "earlyAccess": false,
+  "views": 2628,
+  "likes": 44,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131787013456347136/img/wy45z_RQWJMjhtW-.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131787013456347136/vid/avc1/1280x720/OoY1zaggFSNyd5oM.mp4?tag=14",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Only the paper link given, then light wording edits",
+    "en": "Only the paper link given, then light wording edits"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "jwt0625-594851",
+  "rank": 1195,
+  "category": "education",
+  "title": {
+   "en": "An explainer on atom probe tomography",
+   "zh": "An explainer on atom probe tomography"
+  },
+  "what": {
+   "en": "A 100-second video explaining atom probe tomography; the post gives no detail on how it was made.",
+   "zh": "A 100-second video explaining atom probe tomography; the post gives no detail on how it was made."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "outside five sigma",
+   "handle": "@jwt0625",
+   "url": "https://x.com/jwt0625"
+  },
+  "post": "https://x.com/jwt0625/status/2132035976738594851",
+  "posted": "2026-12-13T08:52:42Z",
+  "earlyAccess": false,
+  "views": 4266,
+  "likes": 78,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132033902424596480/img/noqItqgqmRFqp9ye.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132033902424596480/vid/avc1/1920x1080/aYx5S0wEo8V9uplG.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "alexutopia-815328",
+  "rank": 1231,
+  "category": "education",
+  "title": {
+   "en": "An explainer of AI for kids",
+   "zh": "An explainer of AI for kids"
+  },
+  "what": {
+   "en": "A 58-second explainer on AI for kids; the author says the model wrote the script, animation, music and narration and trained a small AI model in Python.",
+   "zh": "A 58-second explainer on AI for kids; the author says the model wrote the script, animation, music and narration and trained a small AI model in Python."
+  },
+  "stack": [
+   "python"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Alex Utopia",
+   "handle": "@alexutopia",
+   "url": "https://x.com/alexutopia"
+  },
+  "post": "https://x.com/alexutopia/status/2131862496021815328",
+  "posted": "2026-12-12T21:23:21Z",
+  "earlyAccess": false,
+  "views": 1642,
+  "likes": 49,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131852312821874688/img/UmeDG_YlJ_DRVMTc.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131852312821874688/vid/avc1/1920x1080/xolgiLvCnuCA2NBP.mp4",
+  "links": [],
+  "tools": [
+   "Python"
+  ],
+  "authorSays": [
+   {
+    "zh": "Astra wrote script, animation, music and narration",
+    "en": "Astra wrote script, animation, music and narration"
+   },
+   {
+    "zh": "Trained a small AI model in Python",
+    "en": "Trained a small AI model in Python"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "numbcoder-781648",
+  "rank": 1246,
+  "category": "education",
+  "title": {
+   "en": "A guitar lesson video from a quick cover arrangement",
+   "zh": "A guitar lesson video from a quick cover arrangement"
+  },
+  "what": {
+   "en": "A 40-second guitar lesson video; the author says they used a quickly rearranged cover to avoid online tabs.",
+   "zh": "A 40-second guitar lesson video; the author says they used a quickly rearranged cover to avoid online tabs."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Seekr",
+   "handle": "@Numbcoder",
+   "url": "https://x.com/Numbcoder"
+  },
+  "post": "https://x.com/Numbcoder/status/2132043007767781648",
+  "posted": "2026-12-13T09:20:39Z",
+  "earlyAccess": false,
+  "views": 56546,
+  "likes": 614,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132042809050087424/img/x1u46cfZ3_NC3-yQ.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132042809050087424/vid/avc1/1280x720/VJkdytWDyYmCYl6U.mp4?tag=14",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Used a fast rearranged cover to avoid online tabs",
+    "en": "Used a fast rearranged cover to avoid online tabs"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "shaunralston-777513",
+  "rank": 1476,
+  "category": "education",
+  "title": {
+   "en": "An interactive breakdown of Pentatonix's Hallelujah",
+   "zh": "An interactive breakdown of Pentatonix's Hallelujah"
+  },
+  "what": {
+   "en": "An interactive walkthrough of Pentatonix's Hallelujah with pitch markings synced to the song and vocal exercises, showing how the lead passes between singers.",
+   "zh": "An interactive walkthrough of Pentatonix's Hallelujah with pitch markings synced to the song and vocal exercises, showing how the lead passes between singers."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Shaun Ralston",
+   "handle": "@shaunralston",
+   "url": "https://x.com/shaunralston"
+  },
+  "post": "https://x.com/shaunralston/status/2131856442512777513",
+  "posted": "2026-12-12T20:59:18Z",
+  "earlyAccess": false,
+  "views": 1354,
+  "likes": 31,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131856391413649408/img/GinIfLgdzHmalWkA.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131856391413649408/vid/avc1/1920x1080/n1ErVXDm9hWMJp6R.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "lanzhiai-277103",
+  "rank": 1584,
+  "category": "education",
+  "title": {
+   "en": "An automated bilingual interactive picture book for kids",
+   "zh": "An automated bilingual interactive picture book for kids"
+  },
+  "what": {
+   "en": "A custom English-learning picture book with layered illustrations, voiceover, an interactive web page and video export. Astra wrote and reviewed it; gpt-image-2.6-flare drew and ElevenLabs voiced it.",
+   "zh": "A custom English-learning picture book with layered illustrations, voiceover, an interactive web page and video export. Astra wrote and reviewed it; gpt-image-2.6-flare drew and ElevenLabs voiced it."
+  },
+  "stack": [
+   "media-ai"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Lan Zhi AI",
+   "handle": "@LanzhiAI",
+   "url": "https://x.com/LanzhiAI"
+  },
+  "post": "https://x.com/LanzhiAI/status/2132019442691277103",
+  "posted": "2026-12-13T07:47:00Z",
+  "earlyAccess": false,
+  "views": 2490,
+  "likes": 33,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132018169074032640/img/sWybh53v6hcB_Rjy.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132018169074032640/vid/avc1/1920x1080/zHt2o0DCT55Eekuw.mp4",
+  "links": [],
+  "tools": [
+   "gpt-image-2.6-flare",
+   "ElevenLabs"
+  ],
+  "authorSays": [
+   {
+    "zh": "Story, storyboard and review by Astra on high thinking",
+    "en": "Story, storyboard and review by Astra on high thinking"
+   },
+   {
+    "zh": "12 layered illustrations by gpt-image-2.6-flare",
+    "en": "12 layered illustrations by gpt-image-2.6-flare"
+   },
+   {
+    "zh": "Voices by ElevenLabs eleven_v4",
+    "en": "Voices by ElevenLabs eleven_v4"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "drnassiriafshar-063031",
+  "rank": 1605,
+  "category": "education",
+  "title": {
+   "en": "A medical animation made purely in code",
+   "zh": "A medical animation made purely in code"
+  },
+  "what": {
+   "en": "A 31-second medical animation. The author says it took a few minutes, all in code, with no Blender, AI video or manual animation.",
+   "zh": "A 31-second medical animation. The author says it took a few minutes, all in code, with no Blender, AI video or manual animation."
+  },
+  "stack": [
+   "blender"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Farhad Nassiri Afshar, MD",
+   "handle": "@DrNassiriAfshar",
+   "url": "https://x.com/DrNassiriAfshar"
+  },
+  "post": "https://x.com/DrNassiriAfshar/status/2131913666778063031",
+  "posted": "2026-12-13T00:46:41Z",
+  "earlyAccess": false,
+  "views": 1265,
+  "likes": 23,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131913654199373824/img/2QtIfnzoV5-WH9Ez.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131913654199373824/vid/avc1/720x1280/unQ-htVxuBGGw7P4.mp4",
+  "links": [],
+  "tools": [
+   "Blender"
+  ],
+  "authorSays": [
+   {
+    "zh": "Made in a few minutes, purely in code",
+    "en": "Made in a few minutes, purely in code"
+   },
+   {
+    "zh": "No Blender, AI video or manual animation",
+    "en": "No Blender, AI video or manual animation"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "meta8mate-169127",
+  "rank": 1642,
+  "category": "education",
+  "title": {
+   "en": "A short explainer on the quantum threat",
+   "zh": "A short explainer on the quantum threat"
+  },
+  "what": {
+   "en": "A 59-second explainer video on the quantum threat to security, which the author asked GPT-6.3 Astra to make.",
+   "zh": "A 59-second explainer video on the quantum threat to security, which the author asked GPT-6.3 Astra to make."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Ji Ling De Jie Ni Jun BNB",
+   "handle": "@Meta8Mate",
+   "url": "https://x.com/Meta8Mate"
+  },
+  "post": "https://x.com/Meta8Mate/status/2131698434189169127",
+  "posted": "2026-12-12T10:31:26Z",
+  "earlyAccess": false,
+  "views": 7274,
+  "likes": 18,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131698402333507584/img/vUdUwF3MhT_ZX22e.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131698402333507584/vid/avc1/1920x1080/3AglQFy6aUwqltG3.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "christianreber-886382",
+  "rank": 1664,
+  "category": "education",
+  "title": {
+   "en": "A coding session with two kids, aged 9 and 11",
+   "zh": "A coding session with two kids, aged 9 and 11"
+  },
+  "what": {
+   "en": "A 42-second clip from a GPT-6.3 coding session the author did with his 9- and 11-year-old children; the post doesn't say what they built.",
+   "zh": "A 42-second clip from a GPT-6.3 coding session the author did with his 9- and 11-year-old children; the post doesn't say what they built."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Christian Reber",
+   "handle": "@christianreber",
+   "url": "https://x.com/christianreber"
+  },
+  "post": "https://x.com/christianreber/status/2132084080346886382",
+  "posted": "2026-12-13T12:03:51Z",
+  "earlyAccess": false,
+  "views": 3438,
+  "likes": 38,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132083687197933568/img/afzvwPFTqVJWxdsY.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132083687197933568/vid/avc1/2982x1500/uhDRzNWP8RzRKSYP.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "One coding session with his 9- and 11-year-old",
+    "en": "One coding session with his 9- and 11-year-old"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "polpotgaming4-034016",
+  "rank": 1689,
+  "category": "education",
+  "title": {
+   "en": "A Kurzgesagt-style video in one shot, no AI video",
+   "zh": "A Kurzgesagt-style video in one shot, no AI video"
+  },
+  "what": {
+   "en": "A 16-second explainer in the Kurzgesagt style. The author says it was one prompt, one shot, with no AI video model.",
+   "zh": "A 16-second explainer in the Kurzgesagt style. The author says it was one prompt, one shot, with no AI video model."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "'nishedPolPotGaming𓌏𓉥",
+   "handle": "@Polpotgaming4",
+   "url": "https://x.com/Polpotgaming4"
+  },
+  "post": "https://x.com/Polpotgaming4/status/2132061629538034016",
+  "posted": "2026-12-13T10:34:38Z",
+  "earlyAccess": false,
+  "views": 925,
+  "likes": 39,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132061596910583808/img/MsbtnO7sKzzngdAD.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132061596910583808/vid/avc1/720x720/mS_u4B7M4w8a6K02.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "One shot, one prompt, no AI video model",
+    "en": "One shot, one prompt, no AI video model"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "justin-hart-935698",
+  "rank": 1709,
+  "category": "education",
+  "title": {
+   "en": "A 9-minute documentary explaining an astronomy post",
+   "zh": "A 9-minute documentary explaining an astronomy post"
+  },
+  "what": {
+   "en": "A roughly 9-minute documentary the author asked for to explain an astronomy post in more detail; the author says it also found the paper.",
+   "zh": "A roughly 9-minute documentary the author asked for to explain an astronomy post in more detail; the author says it also found the paper."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Justin Hart",
+   "handle": "@justin_hart",
+   "url": "https://x.com/justin_hart"
+  },
+  "post": "https://x.com/justin_hart/status/2131977249846935698",
+  "posted": "2026-12-13T04:59:21Z",
+  "earlyAccess": false,
+  "views": 5053,
+  "likes": 20,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131977117135237120/img/hsg8SAvsdtes3RRk.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131977117135237120/vid/avc1/1280x720/R4rz0qZuZaG743wa.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Asked for a 9-minute documentary explaining a post",
+    "en": "Asked for a 9-minute documentary explaining a post"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "0interestrates-908325",
+  "rank": 1712,
+  "category": "education",
+  "title": {
+   "en": "Inside a TSMC fab, in Blender",
+   "zh": "Inside a TSMC fab, in Blender"
+  },
+  "what": {
+   "en": "A 2.5-minute Blender tour inside a TSMC fab, which the author asked for to learn how chips are made.",
+   "zh": "A 2.5-minute Blender tour inside a TSMC fab, which the author asked for to learn how chips are made."
+  },
+  "stack": [
+   "blender"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "rahul",
+   "handle": "@0interestrates",
+   "url": "https://x.com/0interestrates"
+  },
+  "post": "https://x.com/0interestrates/status/2131570192144908325",
+  "posted": "2026-12-12T02:01:51Z",
+  "earlyAccess": false,
+  "views": 148187,
+  "likes": 2343,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131564212166262784/img/x_guOdoSBnRw7fS8.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131564212166262784/vid/avc1/3840x2160/zPAZG7KY-FVE1XjE.mp4",
+  "links": [],
+  "tools": [
+   "Blender"
+  ],
+  "authorSays": [
+   {
+    "zh": "Made in Blender",
+    "en": "Made in Blender"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "nanchang-x-164275",
+  "rank": 1719,
+  "category": "education",
+  "title": {
+   "en": "From the solar system to the universe, at the lightest setting",
+   "zh": "From the solar system to the universe, at the lightest setting"
+  },
+  "what": {
+   "en": "A 60-second animated tour from the solar system out to the universe. The author says it used the lowest reasoning mode and 7 minutes, moving the 5-hour quota from 99% to 91%.",
+   "zh": "A 60-second animated tour from the solar system out to the universe. The author says it used the lowest reasoning mode and 7 minutes, moving the 5-hour quota from 99% to 91%."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Nan Chang",
+   "handle": "@nanchang_x",
+   "url": "https://x.com/nanchang_x"
+  },
+  "post": "https://x.com/nanchang_x/status/2131582995178164275",
+  "posted": "2026-12-12T02:52:43Z",
+  "earlyAccess": false,
+  "views": 603,
+  "likes": 14,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131582774100553728/img/y7_jOgXzb66-Yrja.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131582774100553728/vid/avc1/1280x720/Lk7QelhFCVwOxPBE.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Light (lowest) reasoning mode",
+    "en": "Light (lowest) reasoning mode"
+   },
+   {
+    "zh": "7 minutes in total",
+    "en": "7 minutes in total"
+   },
+   {
+    "zh": "5-hour quota went 99% to 91%",
+    "en": "5-hour quota went 99% to 91%"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "chiragrx07-020110",
+  "rank": 1883,
+  "category": "education",
+  "title": {
+   "en": "A beating heart with four synced heart murmurs",
+   "zh": "A beating heart with four synced heart murmurs"
+  },
+  "what": {
+   "en": "A beating heart that plays four different heart murmurs, each timed to the cardiac cycle, meant to make cardiology easier to grasp.",
+   "zh": "A beating heart that plays four different heart murmurs, each timed to the cardiac cycle, meant to make cardiology easier to grasp."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "Dr CHIRAG 🩺",
+   "handle": "@Chiragrx07",
+   "url": "https://x.com/Chiragrx07"
+  },
+  "post": "https://x.com/Chiragrx07/status/2132120221356020110",
+  "posted": "2026-12-13T14:27:28Z",
+  "earlyAccess": false,
+  "views": 2762,
+  "likes": 64,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132119964358443008/img/z5pcInRefwouhrgd.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132119964358443008/vid/avc1/1600x1040/K0hIaQhTIQbUfLh6.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "csaba-kissi-546580",
+  "rank": 2120,
+  "category": "education",
+  "title": {
+   "en": "A four-stroke engine explainer video",
+   "zh": "A four-stroke engine explainer video"
+  },
+  "what": {
+   "en": "A 48-second explainer on how a four-stroke engine works; the author says it was built in 10 minutes, narration included, with no third-party API.",
+   "zh": "A 48-second explainer on how a four-stroke engine works; the author says it was built in 10 minutes, narration included, with no third-party API."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Csaba Kissi",
+   "handle": "@csaba_kissi",
+   "url": "https://x.com/csaba_kissi"
+  },
+  "post": "https://x.com/csaba_kissi/status/2132127806020546580",
+  "posted": "2026-12-13T14:57:36Z",
+  "earlyAccess": false,
+  "views": 6554,
+  "likes": 79,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132127408446648321/img/tbAwhwWvfmrTm7Zc.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132127408446648321/vid/avc1/1920x1080/ni5a8RAU3uwD7ouY.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Built in 10 minutes",
+    "en": "Built in 10 minutes"
+   },
+   {
+    "zh": "Narration included, no third-party API",
+    "en": "Narration included, no third-party API"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "mylifcc-289598",
+  "rank": 2124,
+  "category": "education",
+  "title": {
+   "en": "Astra's mathematical modelling in a 28-second demo",
+   "zh": "Astra's mathematical modelling in a 28-second demo"
+  },
+  "what": {
+   "en": "A 28-second demo of Astra's mathematical modelling; the post gives no further detail on the model.",
+   "zh": "A 28-second demo of Astra's mathematical modelling; the post gives no further detail on the model."
+  },
+  "stack": [],
+  "shares": [],
+  "author": {
+   "name": "lifcc",
+   "handle": "@mylifcc",
+   "url": "https://x.com/mylifcc"
+  },
+  "post": "https://x.com/mylifcc/status/2131647357578289598",
+  "posted": "2026-12-12T07:08:28Z",
+  "earlyAccess": false,
+  "views": 1730,
+  "likes": 10,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131646738100531200/img/aIu2zp4mTfi7jwmo.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131646738100531200/vid/avc1/1920x1080/lAXuTnHdXqGlvTpW.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "norabestai-207784",
+  "rank": 2301,
+  "category": "education",
+  "title": {
+   "en": "A Chinese science video about cats, Xueersi style",
+   "zh": "A Chinese science video about cats, Xueersi style"
+  },
+  "what": {
+   "en": "A six-minute explainer on cats of the world; the author asked for Xueersi style with free rein and says transitions and Chinese voice beat Gemini and Claude.",
+   "zh": "A six-minute explainer on cats of the world; the author asked for Xueersi style with free rein and says transitions and Chinese voice beat Gemini and Claude."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Nora",
+   "handle": "@NoraBestAI",
+   "url": "https://x.com/NoraBestAI"
+  },
+  "post": "https://x.com/NoraBestAI/status/2131688516191207784",
+  "posted": "2026-12-12T09:52:01Z",
+  "earlyAccess": false,
+  "views": 687,
+  "likes": 8,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131688028137721856/img/FxlJH2rQHeNh7whD.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131688028137721856/vid/avc1/1920x1080/5_-FmtFiU4ZvK6p6.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Asked for Xueersi-style science video, free rein",
+    "en": "Asked for Xueersi-style science video, free rein"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "decoded08-289091",
+  "rank": 2428,
+  "category": "education",
+  "title": {
+   "en": "A retry storm simulator with an Outage button",
+   "zh": "A retry storm simulator with an Outage button"
+  },
+  "what": {
+   "en": "A simulator of 1,000 clients around a central API with an Outage button; the author says it ran in 14 minutes using Codex and two subagents, 41k tokens.",
+   "zh": "A simulator of 1,000 clients around a central API with an Outage button; the author says it ran in 14 minutes using Codex and two subagents, 41k tokens."
+  },
+  "stack": [
+   "codex"
+  ],
+  "shares": [
+   "prompt",
+   "notes"
+  ],
+  "author": {
+   "name": "Amit Gawali",
+   "handle": "@Decoded08",
+   "url": "https://x.com/Decoded08"
+  },
+  "post": "https://x.com/Decoded08/status/2132076811538289091",
+  "posted": "2026-12-13T11:34:58Z",
+  "earlyAccess": false,
+  "views": 450,
+  "likes": 6,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2132076787983081472/vid/avc1/1080x1350/AZk0-n3Vpq3K6rvw.mp4",
+  "links": [],
+  "tools": [
+   "Codex",
+   "Playwright MCP"
+  ],
+  "authorSays": [
+   {
+    "zh": "Running in 14 minutes",
+    "en": "Running in 14 minutes"
+   },
+   {
+    "zh": "2 subagents, 41k tokens total",
+    "en": "2 subagents, 41k tokens total"
+   },
+   {
+    "zh": "Astra planned; subagents built sim and animation",
+    "en": "Astra planned; subagents built sim and animation"
+   }
+  ],
+  "prompt": "Draw 1,000 clients around a central API. Give me an Outage button.",
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "abhineetbiju-536963",
+  "rank": 2657,
+  "category": "education",
+  "title": {
+   "en": "A cinematic explainer on red-black trees",
+   "zh": "A cinematic explainer on red-black trees"
+  },
+  "what": {
+   "en": "A 230-second explainer on red-black trees; the author says the model wrote its own 3D rendering engine, on Max and Ultra, using 1% of the weekly limit.",
+   "zh": "A 230-second explainer on red-black trees; the author says the model wrote its own 3D rendering engine, on Max and Ultra, using 1% of the weekly limit."
+  },
+  "stack": [],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Abhineet",
+   "handle": "@AbhineetBiju",
+   "url": "https://x.com/AbhineetBiju"
+  },
+  "post": "https://x.com/AbhineetBiju/status/2131507483747536963",
+  "posted": "2026-12-11T21:52:40Z",
+  "earlyAccess": false,
+  "views": 552,
+  "likes": 8,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131494166647738368/vid/avc1/3840x2160/ep8vlnyQQ0hItuJU.mp4",
+  "links": [],
+  "tools": [],
+  "authorSays": [
+   {
+    "zh": "Wrote its own 3D rendering engine",
+    "en": "Wrote its own 3D rendering engine"
+   },
+   {
+    "zh": "Two chats used 1% of weekly limit",
+    "en": "Two chats used 1% of weekly limit"
+   },
+   {
+    "zh": "Ran on Max and Ultra",
+    "en": "Ran on Max and Ultra"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ },
+ {
+  "id": "okbinnie-818797",
+  "rank": 2750,
+  "category": "education",
+  "title": {
+   "en": "A transformer explainer built in Codex",
+   "zh": "A transformer explainer built in Codex"
+  },
+  "what": {
+   "en": "A 16-second look at a lesson on how transformers work; the author says the model built and trained a transformer on a Mac in Codex.",
+   "zh": "A 16-second look at a lesson on how transformers work; the author says the model built and trained a transformer on a Mac in Codex."
+  },
+  "stack": [
+   "codex"
+  ],
+  "shares": [
+   "notes"
+  ],
+  "author": {
+   "name": "Binnie",
+   "handle": "@okbinnie",
+   "url": "https://x.com/okbinnie"
+  },
+  "post": "https://x.com/okbinnie/status/2131504412111818797",
+  "posted": "2026-12-11T21:40:27Z",
+  "earlyAccess": false,
+  "views": 430,
+  "likes": 3,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg",
+  "mp4": "https://video.twimg.com/amplify_video/2131504209774403584/vid/avc1/1440x1440/uGcgFIbiKd_OxiJX.mp4",
+  "links": [],
+  "tools": [
+   "Codex"
+  ],
+  "authorSays": [
+   {
+    "zh": "Run in Codex",
+    "en": "Run in Codex"
+   },
+   {
+    "zh": "Built and trained a transformer on a Mac",
+    "en": "Built and trained a transformer on a Mac"
+   }
+  ],
+  "prompt": null,
+  "recipe": null,
+  "note": null,
+  "vs": []
+ }
+]

@@ -269,7 +269,7 @@ ${jsonLdBlocks.map((b) => `<script type="application/ld+json">${jsonLd(b)}</scri
     <nav class="topnav">
       <a href="/components/">Components</a>
       <a href="/categories/buttons/">Categories</a>
-      <a href="/showcases/">Showcases</a>
+      <a href="/works/">Works</a>
     </nav>
   </div>
 </header>
@@ -968,12 +968,6 @@ const SPA_VIEWS = [
     description:
       `Search and filter ${TOTAL_COMPONENTS} open-source frontend components — buttons, cards, loaders, text animations, ASCII art and backgrounds. Every entry has a live preview and copy-ready code.`,
   },
-  {
-    dir: 'showcases',
-    title: 'Showcases — Frontend Design Case Studies & Live Demos',
-    description:
-      'Curated frontend design showcases and full-page demos built with React, Three.js, PixiJS and Tailwind CSS, with live previews and source links.',
-  },
 ]
 
 if (fs.existsSync(SPA_SHELL_SOURCE)) {
@@ -1023,6 +1017,29 @@ if (fs.existsSync(SPA_SHELL_SOURCE)) {
     writePage(path.join(view.dir, 'index.html'), html)
     log(`spa view shell : ${slugPath(view.dir)}`)
   }
+
+  // `/showcases/` is retired: the old Showcases browser was replaced by the unified
+  // gallery at `/`. Old links (`?showcase=<liveId>`, `?showcase=works&work=<key>`)
+  // are understood by GalleryPage, so this shell only forwards to `/` keeping the
+  // query string, and stays out of the index.
+  const legacyShowcasesHtml = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showcases — moved to Frontend Design Gallery</title>
+<link rel="canonical" href="${SITE}/">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=/">
+<script>location.replace('/' + location.search + location.hash)</script>
+</head>
+<body>
+<p>The Showcases view has moved to the gallery. <a href="/">Continue to Frontend Design Gallery</a>.</p>
+</body>
+</html>
+`
+  writePage(path.join('showcases', 'index.html'), legacyShowcasesHtml)
+  log('legacy redirect : /showcases/ -> /')
 } else {
   log('WARNING: dist/index.html missing - SPA view shells not written')
 }
@@ -1082,12 +1099,11 @@ function writeSitemapShard(relPath, entries) {
   fs.writeFileSync(path.join(DIST, relPath), sitemapDoc(relPath, entries), 'utf8')
 }
 
-// 首页 + 两个 SPA 视图外壳 + 静态 demo 文档：由 dist/index.html / public 文件派生
+// 首页 + SPA 组件外壳 + 静态 demo 文档：由 dist/index.html / public 文件派生
 const pagesShard = []
 const indexMtime = fileMtime('dist/index.html')
 pagesShard.push({ loc: `${SITE}/`, lastmod: indexMtime })
 pagesShard.push({ loc: `${SITE}/components/`, lastmod: indexMtime })
-pagesShard.push({ loc: `${SITE}/showcases/`, lastmod: indexMtime })
 for (const p of [
   '/kage.html',
   '/landscape.html',

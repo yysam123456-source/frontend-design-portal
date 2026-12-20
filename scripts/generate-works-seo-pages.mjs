@@ -132,7 +132,6 @@ ${jsonLd.map((b) => `<script type="application/ld+json">${escJson(b)}</script>`)
     <nav class="topnav">
       <a href="/components/">Components</a>
       <a href="/categories/buttons/">Categories</a>
-      <a href="/showcases/">Showcases</a>
       <a href="/works/">Works</a>
     </nav>
   </div>
@@ -145,7 +144,6 @@ ${body}
     <p>Frontend Design Gallery — open-source UI components, animations and a curated outbound gallery of AI / Web3D works. Covers, videos and prompts remain the property of their original authors.</p>
     <div class="row">
       <a href="/">Gallery home</a>
-      <a href="/showcases/">Showcases</a>
       <a href="/works/">Works gallery</a>
       <a href="https://github.com/yysam123456-source/frontend-design-portal">GitHub</a>
     </div>
@@ -211,10 +209,10 @@ function normAstra(row) {
     collection: 'astra',
     id: row.id,
     slug: `astra/${row.id}`,
-    title: row.title.zh || row.title.en,
-    titleAlt: row.title.en && row.title.en !== row.title.zh ? row.title.en : '',
-    summary: row.what.zh || row.what.en,
-    summaryAlt: row.what.en && row.what.en !== row.what.zh ? row.what.en : '',
+    title: row.title.en || row.title.zh,
+    titleAlt: '',
+    summary: row.what.en || row.what.zh,
+    summaryAlt: '',
     categoryId: row.category,
     categoryLabel: cat?.label ?? row.category,
     rank: row.rank,
@@ -229,9 +227,9 @@ function normAstra(row) {
     stacks: (row.stack ?? []).map((s) => stackLabels.get(s) ?? s),
     tools: row.tools ?? [],
     forms: (row.shares ?? []).map((s) => s[0].toUpperCase() + s.slice(1)),
-    authorSays: (row.authorSays ?? []).map((s) => s.zh || s.en).filter(Boolean),
+    authorSays: (row.authorSays ?? []).map((s) => s.en || s.zh).filter(Boolean),
     prompt: row.prompt ?? '',
-    note: row.note ? row.note.zh || row.note.en : '',
+    note: row.note ? row.note.en || row.note.zh : '',
     links: row.links ?? [],
     recipe: row.recipe ?? '',
     rich: Boolean((row.links && row.links.length) || row.prompt || row.recipe),
@@ -286,7 +284,7 @@ const workBySlug = new Map()
 for (const w of astraWorks) if (w.rich) workBySlug.set(w.slug, w)
 for (const list of Object.values(curatedWorks)) for (const w of list) if (w.rich) workBySlug.set(w.slug, w)
 
-const galleryHref = (key) => `/showcases/?showcase=works&work=${encodeURIComponent(key)}`
+const galleryHref = (key) => `/?work=${encodeURIComponent(key)}`
 
 log(
   `loaded ${astraWorks.length} astra (${astraWorks.filter((w) => w.rich).length} rich) + ` +
@@ -452,7 +450,7 @@ const sitemapEntries = []
   <h1>Works Gallery — AI, Web3D &amp; Creative Coding</h1>
   <p class="lede">An outbound gallery of 3,043 works gathered from five curated sources: the CC0 Awesome GPT-6.3 Astra index, the Aholo 3D AI Hackathon Top 50, Web3D Daily Top 20, The Golden Line, and the 76 single-file HTML studies of Claude Fable 5.2. Every card links to the original author's post, demo or repository; media is never mirrored.</p>
   <div class="wk-links">
-    <a class="btn btn-primary" href="/showcases/?showcase=works">Open the interactive gallery (filter, search, preview) →</a>
+    <a class="btn btn-primary" href="/">Open the interactive gallery (filter, search, preview) →</a>
   </div>
 </section>
 
@@ -603,9 +601,9 @@ for (const [colId, cfg] of Object.entries(CURATED)) {
   ]
   const intro = {
     aholo:
-      'The 50 finalists of the Aholo Global 3D AI Hackathon, collected by WeChat account 库库玩 AI. 40 entries publish a demo, GitHub repository or social post; the other 10 have no public material yet. Built on Aholo Lux3D and related 3D AI tools.',
+      'The 50 finalists of the Aholo Global 3D AI Hackathon, collected by the WeChat account Kukuwan AI. 40 entries publish a demo, GitHub repository or social post; the other 10 have no public material yet. Built on Aholo Lux3D and related 3D AI tools.',
     web3d:
-      'Web3D 聚乐部 Daily Top 20 (issue 28, ranking date 2026-11-28): twenty viral Web3D, WebGL/WebGPU and AI-generated 3D posts from X. Seven entries include public links; the rest list title, author, stack and likes only.',
+      'Web3D Club Daily Top 20 (issue 28, ranking date 2026-11-28): twenty viral Web3D, WebGL/WebGPU and AI-generated 3D posts from X. Seven entries include public links; the rest list title, author, stack and likes only.',
     'golden-line':
       'The Golden Line by Prasenjit (StarKnightt): an endless cinematic steam-train ride through European countryside, written from scratch with Claude Sonnet Next in Claude Code. Zero image, model or audio assets — about 23,000 lines of JavaScript across 107 files, on three.js + WebGPU. MIT licensed.',
     fable:
