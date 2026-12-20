@@ -20,6 +20,9 @@ function seoPagesPlugin() {
       execFileSync(process.execPath, [path.resolve(__dirname, 'scripts/generate-seo-pages.mjs')], {
         stdio: 'inherit',
       })
+      execFileSync(process.execPath, [path.resolve(__dirname, 'scripts/generate-works-seo-pages.mjs')], {
+        stdio: 'inherit',
+      })
     },
   }
 }

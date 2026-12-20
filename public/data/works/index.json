@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-20T11:00:00.000Z",
+  "collections": [
+    {
+      "id": "astra",
+      "name": "Awesome GPT-6.3 Astra",
+      "short": "Astra 作品",
+      "tagline": "flowith-ai 维护的 GPT-6.3 Astra 作品元数据索引 · 2896 条 X 原帖 · CC0",
+      "count": 2896,
+      "source": "flowith-ai/awesome-gpt-6.3-astra",
+      "sourceUrl": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "articleUrl": null,
+      "accent": "#7cf7b0"
+    },
+    {
+      "id": "aholo",
+      "name": "Aholo 全球 3D AI 黑客松 Top 50",
+      "short": "Aholo Top50",
+      "tagline": "50 件入围作品 · 40 件有 Demo / 源码 / 社媒入口 · 10 件暂无公开材料",
+      "count": 50,
+      "source": "库库玩 AI · 公众号",
+      "sourceUrl": "https://www.aholo.cn/hackathon/top50",
+      "articleUrl": "https://mp.weixin.qq.com/s/KiGpkVA7EjpRH5mi2ySNBg",
+      "accent": "#f59e0b"
+    },
+    {
+      "id": "web3d",
+      "name": "Web3D 聚乐部 · 每日精选 Top 20（第 28 期）",
+      "short": "Web3D 每日精选",
+      "tagline": "2026-11-28 榜单 · 20 条中 7 条带公开链接，其余仅标题 / 作者 / 技术栈 / 点赞",
+      "count": 20,
+      "source": "Web3D聚乐部 · 公众号",
+      "sourceUrl": "https://threejsai.com",
+      "articleUrl": "https://mp.weixin.qq.com/s/rHG68R5bwWjfok6EVReFPA",
+      "accent": "#38bdf8"
+    },
+    {
+      "id": "golden-line",
+      "name": "The Golden Line · 无尽蒸汽火车之旅",
+      "short": "The Golden Line",
+      "tagline": "零素材、全代码的 Three.js + WebGPU 蒸汽火车电影之旅（MIT）",
+      "count": 1,
+      "source": "StarKnightt/golden-line",
+      "sourceUrl": "https://github.com/StarKnightt/golden-line",
+      "articleUrl": "https://mp.weixin.qq.com/s/3GVTFNRjz65r5xVsHmsaFg",
+      "accent": "#e9b96b"
+    },
+    {
+      "id": "fable",
+      "name": "Claude Fable 5.2 · 76 HTML 视觉作品",
+      "short": "Fable 76",
+      "tagline": "MiaAI-Lab 的 76 个单文件 HTML 作品 · 截图与原始画面热链自作者 GitHub Pages",
+      "count": 76,
+      "source": "MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "sourceUrl": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "articleUrl": "https://mp.weixin.qq.com/s/7FHt9j8I2DhCw9pm2hp2ZQ",
+      "accent": "#a78bfa"
+    }
+  ]
+}

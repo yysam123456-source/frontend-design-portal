@@ -1,0 +1,167 @@
+{
+  "source": "flowith-ai/awesome-gpt-6.3-astra",
+  "sourceUrl": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+  "license": "CC0-1.0",
+  "attribution": "Awesome GPT-6.3 Astra (CC0)",
+  "commit": "1dd424d66cb6e52defe51ad000e5717389ca0492",
+  "syncedAt": "2026-12-20T10:55:43.005Z",
+  "statsAt": "2026-12-14T09:10:49Z",
+  "total": 2896,
+  "forms": {
+    "demo": 106,
+    "code": 25,
+    "prompt": 224,
+    "recipe": 25,
+    "notes": 2135
+  },
+  "categories": [
+    {
+      "id": "av",
+      "label": "音视频",
+      "labelEn": "Audio / Video",
+      "color": "#f59e0b",
+      "count": 907,
+      "file": "av.json"
+    },
+    {
+      "id": "3d",
+      "label": "3D 建模",
+      "labelEn": "3D",
+      "color": "#34d399",
+      "count": 557,
+      "file": "3d.json"
+    },
+    {
+      "id": "compare",
+      "label": "模型对比",
+      "labelEn": "Compare",
+      "color": "#e879f9",
+      "count": 382,
+      "file": "compare.json"
+    },
+    {
+      "id": "games",
+      "label": "游戏",
+      "labelEn": "Games",
+      "color": "#fb7185",
+      "count": 343,
+      "file": "games.json"
+    },
+    {
+      "id": "more",
+      "label": "更多实验",
+      "labelEn": "More",
+      "color": "#94a3b8",
+      "count": 328,
+      "file": "more.json"
+    },
+    {
+      "id": "visuals",
+      "label": "视觉艺术",
+      "labelEn": "Visuals",
+      "color": "#22d3ee",
+      "count": 114,
+      "file": "visuals.json"
+    },
+    {
+      "id": "agents",
+      "label": "智能体",
+      "labelEn": "Agents",
+      "color": "#a78bfa",
+      "count": 98,
+      "file": "agents.json"
+    },
+    {
+      "id": "ui",
+      "label": "界面",
+      "labelEn": "UI",
+      "color": "#38bdf8",
+      "count": 84,
+      "file": "ui.json"
+    },
+    {
+      "id": "education",
+      "label": "教育",
+      "labelEn": "Education",
+      "color": "#fb923c",
+      "count": 44,
+      "file": "education.json"
+    },
+    {
+      "id": "engineering",
+      "label": "工程",
+      "labelEn": "Engineering",
+      "color": "#2dd4bf",
+      "count": 18,
+      "file": "engineering.json"
+    },
+    {
+      "id": "official",
+      "label": "官方",
+      "labelEn": "Official",
+      "color": "#a3e635",
+      "count": 11,
+      "file": "official.json"
+    },
+    {
+      "id": "dataviz",
+      "label": "数据可视化",
+      "labelEn": "Data Viz",
+      "color": "#818cf8",
+      "count": 10,
+      "file": "dataviz.json"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "blender",
+      "label": "Blender",
+      "count": 300
+    },
+    {
+      "id": "media-ai",
+      "label": "Media AI",
+      "count": 209
+    },
+    {
+      "id": "threejs",
+      "label": "Three.js",
+      "count": 191
+    },
+    {
+      "id": "codex",
+      "label": "Codex",
+      "count": 120
+    },
+    {
+      "id": "native",
+      "label": "Native",
+      "count": 65
+    },
+    {
+      "id": "gpu",
+      "label": "GPU",
+      "count": 59
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "count": 55
+    },
+    {
+      "id": "engines",
+      "label": "Engines",
+      "count": 37
+    },
+    {
+      "id": "web",
+      "label": "Web",
+      "count": 22
+    },
+    {
+      "id": "code-video",
+      "label": "Code Video",
+      "count": 22
+    }
+  ]
+}

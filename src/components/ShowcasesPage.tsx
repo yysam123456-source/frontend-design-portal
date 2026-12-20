@@ -18,6 +18,7 @@ import AsciiSharksShowcase from './showcases/AsciiSharksShowcase'
 import AsciiRestShowcase from './showcases/AsciiRestShowcase'
 import AsciiMagicShowcase from './showcases/AsciiMagicShowcase'
 import Ascii3DShowcase from './showcases/Ascii3DShowcase'
+import WorksGalleryShowcase from './showcases/WorksGalleryShowcase'
 import TextFireworksShowcase from './showcases/TextFireworksShowcase'
 import NebulaGalaxyShowcase from './showcases/NebulaGalaxyShowcase'
 
@@ -327,7 +328,7 @@ const SHOWCASE_TAGS = [
 ] as const
 
 type ShowcaseTag = (typeof SHOWCASE_TAGS)[number]
-type ShowcaseGroup = 'THREE.JS' | 'ASCII' | 'FABLE'
+type ShowcaseGroup = 'WORKS' | 'THREE.JS' | 'ASCII' | 'FABLE'
 type BrowserGroup = ShowcaseGroup | 'OTHER' | 'ALL'
 
 type ShowcaseEntry = {
@@ -344,6 +345,19 @@ type ShowcaseEntry = {
 }
 
 const SHOWCASES = [
+  /* 作品浏览：外链画廊，汇总 Astra / Aholo / Web3D / Golden Line / Fable 76 */
+  {
+    id: 'works',
+    label: '作品浏览 Works',
+    desc: 'Astra 2896 · Aholo Top50 · Web3D 20 · Golden Line · Fable 76 — outbound gallery',
+    icon: '🖼',
+    group: 'WORKS',
+    tags: ['Interaction', 'Scene', 'Generative'],
+    keywords: [
+      '作品', '画廊', 'gallery', 'works', 'showcase', 'awesome', 'astra', 'gpt-6.3', 'aholo', 'hackathon',
+      'web3d', 'golden line', '火车', 'fable', 'prompt', 'filter', '搜索',
+    ],
+  },
   /* Three.js 项目统一归入 THREE.JS 分组（含 three.js WebGPU 渲染器项目） */
   {
     id: 'nebula',
@@ -735,6 +749,7 @@ function ShowcaseBrowser({
   const counts = useMemo<Record<BrowserGroup, number>>(
     () => ({
       ALL: entries.length,
+      WORKS: entries.filter(entry => entry.group === 'WORKS').length,
       'THREE.JS': entries.filter(entry => entry.group === 'THREE.JS').length,
       ASCII: entries.filter(entry => entry.group === 'ASCII').length,
       FABLE: entries.filter(entry => entry.group === 'FABLE').length,
@@ -787,7 +802,7 @@ function ShowcaseBrowser({
 
   const sections = useMemo(() => {
     if (!showSections) return []
-    const order: BrowserGroup[] = ['THREE.JS', 'ASCII', 'FABLE', 'OTHER']
+    const order: BrowserGroup[] = ['WORKS', 'THREE.JS', 'ASCII', 'FABLE', 'OTHER']
     return order
       .map(key => ({ key, items: sorted.filter(entry => groupKey(entry) === key) }))
       .filter(section => section.items.length > 0)
@@ -898,7 +913,7 @@ function ShowcaseBrowser({
             className="mt-3 flex gap-2 overflow-x-auto pb-1"
             style={{ scrollbarWidth: 'none' }}
           >
-            {(['ALL', 'THREE.JS', 'ASCII', 'FABLE', 'OTHER'] as const).map(key => (
+            {(['ALL', 'WORKS', 'THREE.JS', 'ASCII', 'FABLE', 'OTHER'] as const).map(key => (
               <button
                 key={key}
                 type="button"
@@ -1039,8 +1054,17 @@ function ShowcaseBrowser({
   )
 }
 
+function resolveInitialShowcase(): ShowcaseId {
+  if (typeof window !== 'undefined') {
+    const requested = new URLSearchParams(window.location.search).get('showcase')
+    const hit = SHOWCASES.find((showcase) => showcase.id === requested)
+    if (hit) return hit.id
+  }
+  return 'nebula'
+}
+
 export default function ShowcasesPage({ onNavigate }: { onNavigate?: OnNavigate }) {
-  const [activeId, setActiveId] = useState<ShowcaseId>('nebula')
+  const [activeId, setActiveId] = useState<ShowcaseId>(resolveInitialShowcase)
   const [transitioning, setTransitioning] = useState(false)
   const [browserOpen, setBrowserOpen] = useState(false)
   const [loading, setLoading] = useState<{
@@ -1301,6 +1325,7 @@ export default function ShowcasesPage({ onNavigate }: { onNavigate?: OnNavigate 
         {activeId === 'ascii-magic' && <AsciiMagicShowcase />}
         {activeId === 'ascii' && <AsciiSharksShowcase />}
         {activeId === 'ascii-3d' && <Ascii3DShowcase />}
+        {activeId === 'works' && <WorksGalleryShowcase />}
         {activeId === 'looseleaf' && (
           <IframeShowcase
             src="/looseleaf-showcase.html"
