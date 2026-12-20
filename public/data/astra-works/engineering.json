@@ -50,7 +50,8 @@
    "zh": "The author's X bio: “research @openai”.",
    "en": "The author's X bio: “research @openai”."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/arm-assembly-64k-demo.webp"
  },
  {
   "id": "petergostev-322476",
@@ -95,7 +96,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/petergostev-322476.webp"
  },
  {
   "id": "kellyv-ai-483303",
@@ -140,7 +142,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/kellyv-ai-483303.webp"
  },
  {
   "id": "morbianai-316118",
@@ -174,7 +177,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/morbianai-316118.webp"
  },
  {
   "id": "goodside-549836",
@@ -215,7 +219,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/goodside-549836.webp"
  },
  {
   "id": "stefan-3d-ai-712415",
@@ -273,7 +278,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/stefan-3d-ai-712415.webp"
  },
  {
   "id": "0interestrates-099179",
@@ -318,7 +324,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/0interestrates-099179.webp"
  },
  {
   "id": "swaglord-420-495809",
@@ -383,7 +390,8 @@
   "note": null,
   "vs": [
    "Gemini"
-  ]
+  ],
+  "thumb": "thumbs/astra/engineering/swaglord-420-495809.webp"
  },
  {
   "id": "nickbaumann-894131",
@@ -428,7 +436,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/nickbaumann-894131.webp"
  },
  {
   "id": "leapofcode-589552",
@@ -469,7 +478,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/leapofcode-589552.webp"
  },
  {
   "id": "alexgetmancom-561501",
@@ -514,7 +524,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/alexgetmancom-561501.webp"
  },
  {
   "id": "morbianai-157429",
@@ -555,7 +566,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/morbianai-157429.webp"
  },
  {
   "id": "alexmichael-502278",
@@ -589,7 +601,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/alexmichael-502278.webp"
  },
  {
   "id": "rufuszone-643107",
@@ -630,7 +643,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/rufuszone-643107.webp"
  },
  {
   "id": "rameadows-660619",
@@ -679,7 +693,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/rameadows-660619.webp"
  },
  {
   "id": "ayushkumar82274-487116",
@@ -713,7 +728,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/ayushkumar82274-487116.webp"
  },
  {
   "id": "ayushkumar82274-791407",
@@ -747,7 +763,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/engineering/ayushkumar82274-791407.webp"
  },
  {
   "id": "arianitg99-289298",
@@ -781,6 +798,7 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": ""
  }
 ]

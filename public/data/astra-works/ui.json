@@ -33,7 +33,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/matteodotsui-561556.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/matteodotsui-561556.webp"
  },
  {
   "id": "jaytel-738907",
@@ -78,7 +79,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/jaytel-738907.webp"
  },
  {
   "id": "amirhossein693-548196",
@@ -123,7 +125,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/amirhossein693-548196.webp"
  },
  {
   "id": "imax-cinema-280497",
@@ -164,7 +167,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/imax-cinema-280497.webp"
  },
  {
   "id": "petergostev-349679",
@@ -215,7 +219,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/petergostev-349679.webp"
  },
  {
   "id": "notjazii-515461",
@@ -260,7 +265,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/notjazii-515461.webp"
  },
  {
   "id": "turingou-010583",
@@ -301,7 +307,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/turingou-010583.webp"
  },
  {
   "id": "adishj-212452",
@@ -342,7 +349,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/adishj-212452.webp"
  },
  {
   "id": "turingou-213970",
@@ -387,7 +395,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/turingou-213970.webp"
  },
  {
   "id": "op7418-573441",
@@ -437,7 +446,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/op7418-573441.webp"
  },
  {
   "id": "uncle-render-658774",
@@ -482,7 +492,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/uncle-render-658774.webp"
  },
  {
   "id": "thorstenball-613281",
@@ -518,7 +529,8 @@
   "prompt": "let me navigate the Amp codebase with the file navigator from Jurassic Park.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/thorstenball-613281.webp"
  },
  {
   "id": "vib3coded-910463",
@@ -559,7 +571,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/vib3coded-910463.webp"
  },
  {
   "id": "jaydendavisnc-959653",
@@ -595,7 +608,8 @@
   "note": null,
   "vs": [
    "Opus 5.5"
-  ]
+  ],
+  "thumb": "thumbs/astra/ui/jaydendavisnc-959653.webp"
  },
  {
   "id": "tobiadonadon-577831",
@@ -636,7 +650,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/tobiadonadon-577831.webp"
  },
  {
   "id": "adamholtererer-036636",
@@ -670,7 +685,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/adamholtererer-036636.webp"
  },
  {
   "id": "haru-yanagi-171098",
@@ -716,7 +732,8 @@
   "prompt": "Create a gacha pull animation like a mobile RPG.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/haru-yanagi-171098.webp"
  },
  {
   "id": "gigabit-million-486331",
@@ -752,7 +769,8 @@
   "prompt": "Make a gacha pull animation.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/gigabit-million-486331.webp"
  },
  {
   "id": "notjazii-466360",
@@ -786,7 +804,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/notjazii-466360.webp"
  },
  {
   "id": "nayuengin-210187",
@@ -837,7 +856,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/nayuengin-210187.webp"
  },
  {
   "id": "hamidoai1-384153",
@@ -878,7 +898,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/hamidoai1-384153.webp"
  },
  {
   "id": "koppkev-387987",
@@ -923,7 +944,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/koppkev-387987.webp"
  },
  {
   "id": "web3niels-133711",
@@ -957,7 +979,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/web3niels-133711.webp"
  },
  {
   "id": "finiyang-685831",
@@ -991,7 +1014,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/finiyang-685831.webp"
  },
  {
   "id": "jshguo-559923",
@@ -1025,7 +1049,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/jshguo-559923.webp"
  },
  {
   "id": "nezumi-uranai-309844",
@@ -1061,7 +1086,8 @@
   "prompt": "Make a fortune-telling app.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/nezumi-uranai-309844.webp"
  },
  {
   "id": "korodesign-154175",
@@ -1112,7 +1138,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/korodesign-154175.webp"
  },
  {
   "id": "yamachan-ai-log-783556",
@@ -1153,7 +1180,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/yamachan-ai-log-783556.webp"
  },
  {
   "id": "kplikethebird-842345",
@@ -1203,7 +1231,8 @@
   "vs": [
    "Opus 5.5",
    "Claude Fable"
-  ]
+  ],
+  "thumb": "thumbs/astra/ui/kplikethebird-842345.webp"
  },
  {
   "id": "798145343h-185993",
@@ -1244,7 +1273,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/798145343h-185993.webp"
  },
  {
   "id": "korodesign-515530",
@@ -1295,7 +1325,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/korodesign-515530.webp"
  },
  {
   "id": "mirochill-256878",
@@ -1329,7 +1360,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/mirochill-256878.webp"
  },
  {
   "id": "0xgoldtooth-257495",
@@ -1382,7 +1414,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/0xgoldtooth-257495.webp"
  },
  {
   "id": "nayuengin-068393",
@@ -1423,7 +1456,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/nayuengin-068393.webp"
  },
  {
   "id": "argofowl-195549",
@@ -1457,7 +1491,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/argofowl-195549.webp"
  },
  {
   "id": "dex-ion10-212155",
@@ -1493,7 +1528,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/ui/dex-ion10-212155.webp"
  },
  {
   "id": "aziz4ai-790589",
@@ -1534,7 +1570,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/aziz4ai-790589.webp"
  },
  {
   "id": "saram54956-820316",
@@ -1568,7 +1605,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/saram54956-820316.webp"
  },
  {
   "id": "efferdco-350586",
@@ -1612,7 +1650,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/efferdco-350586.webp"
  },
  {
   "id": "wjayesh-624943",
@@ -1661,7 +1700,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/wjayesh-624943.webp"
  },
  {
   "id": "mylifcc-010801",
@@ -1695,7 +1735,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/mylifcc-010801.webp"
  },
  {
   "id": "melvynx-258518",
@@ -1729,7 +1770,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/melvynx-258518.webp"
  },
  {
   "id": "iamtanzil-944398",
@@ -1774,7 +1816,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/iamtanzil-944398.webp"
  },
  {
   "id": "fkadev-377485",
@@ -1808,7 +1851,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/fkadev-377485.webp"
  },
  {
   "id": "korodesign-563099",
@@ -1848,7 +1892,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/korodesign-563099.webp"
  },
  {
   "id": "halukik-0520-266859",
@@ -1893,7 +1938,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/halukik-0520-266859.webp"
  },
  {
   "id": "uru9un-828793",
@@ -1934,7 +1980,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/uru9un-828793.webp"
  },
  {
   "id": "clairevo-083497",
@@ -1975,7 +2022,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/clairevo-083497.webp"
  },
  {
   "id": "animatesyukifan-124825",
@@ -2020,7 +2068,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/animatesyukifan-124825.webp"
  },
  {
   "id": "veleria-ai-012450",
@@ -2061,7 +2110,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/veleria-ai-012450.webp"
  },
  {
   "id": "duange6099-695421",
@@ -2095,7 +2145,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/duange6099-695421.webp"
  },
  {
   "id": "uniuni2923-775721",
@@ -2140,7 +2191,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/uniuni2923-775721.webp"
  },
  {
   "id": "maybeflorent-687374",
@@ -2187,7 +2239,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/maybeflorent-687374.webp"
  },
  {
   "id": "nana-ai-diary-307123",
@@ -2241,7 +2294,8 @@
    "zh": "Shared by @nana_ai_diary; someone else made it.",
    "en": "Shared by @nana_ai_diary; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/nana-ai-diary-307123.webp"
  },
  {
   "id": "akshitvrma-043626",
@@ -2282,7 +2336,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/akshitvrma-043626.webp"
  },
  {
   "id": "phatlines-340582",
@@ -2327,7 +2382,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/phatlines-340582.webp"
  },
  {
   "id": "imagineart-x-491402",
@@ -2383,7 +2439,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/imagineart-x-491402.webp"
  },
  {
   "id": "hamerti015-352275",
@@ -2424,7 +2481,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/hamerti015-352275.webp"
  },
  {
   "id": "xiaox12xiao-970924",
@@ -2465,7 +2523,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/xiaox12xiao-970924.webp"
  },
  {
   "id": "nestymee-911276",
@@ -2512,7 +2571,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/nestymee-911276.webp"
  },
  {
   "id": "yasirahmadnoori-291813",
@@ -2555,7 +2615,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/yasirahmadnoori-291813.webp"
  },
  {
   "id": "gabrielchua-829262",
@@ -2596,7 +2657,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/gabrielchua-829262.webp"
  },
  {
   "id": "uncle-render-034550",
@@ -2637,7 +2699,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/uncle-render-034550.webp"
  },
  {
   "id": "motionsitesai-935849",
@@ -2678,7 +2741,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/motionsitesai-935849.webp"
  },
  {
   "id": "daradoescode-062957",
@@ -2712,7 +2776,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/daradoescode-062957.webp"
  },
  {
   "id": "jamesperkins-391104",
@@ -2748,7 +2813,8 @@
   "prompt": "Create me a launch video in the same style and design as Unkey for our private app to app connections.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/jamesperkins-391104.webp"
  },
  {
   "id": "beingsalluu-821162",
@@ -2799,7 +2865,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/beingsalluu-821162.webp"
  },
  {
   "id": "iamtanzil-719742",
@@ -2840,7 +2907,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/iamtanzil-719742.webp"
  },
  {
   "id": "2201660-arora-587560",
@@ -2885,7 +2953,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/2201660-arora-587560.webp"
  },
  {
   "id": "heyyashd-298762",
@@ -2926,7 +2995,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/heyyashd-298762.webp"
  },
  {
   "id": "ceddc-707348",
@@ -2972,7 +3042,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/ceddc-707348.webp"
  },
  {
   "id": "hamidoai1-030426",
@@ -3013,7 +3084,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/hamidoai1-030426.webp"
  },
  {
   "id": "az1992albert-424331",
@@ -3054,7 +3126,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/az1992albert-424331.webp"
  },
  {
   "id": "ldt0545-981345",
@@ -3088,7 +3161,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/ldt0545-981345.webp"
  },
  {
   "id": "densitylucky-292058",
@@ -3137,7 +3211,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/densitylucky-292058.webp"
  },
  {
   "id": "argofowl-451709",
@@ -3171,7 +3246,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/argofowl-451709.webp"
  },
  {
   "id": "chddaniel-315179",
@@ -3205,7 +3281,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/chddaniel-315179.webp"
  },
  {
   "id": "jchammond-459288",
@@ -3247,7 +3324,8 @@
   "prompt": "build a really fun celebration kind of animation screen for the user",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/jchammond-459288.webp"
  },
  {
   "id": "pinsky-867969",
@@ -3281,7 +3359,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/pinsky-867969.webp"
  },
  {
   "id": "michal-gren-166906",
@@ -3322,7 +3401,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/michal-gren-166906.webp"
  },
  {
   "id": "ayushkumar82274-570631",
@@ -3356,7 +3436,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/ayushkumar82274-570631.webp"
  },
  {
   "id": "theadnaankhan-056318",
@@ -3407,7 +3488,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/theadnaankhan-056318.webp"
  },
  {
   "id": "kureakurea01-000928",
@@ -3453,7 +3535,8 @@
   "prompt": "A full game UI set for a shooting-game stage.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/kureakurea01-000928.webp"
  },
  {
   "id": "juanjosc-676667",
@@ -3494,6 +3577,7 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/ui/juanjosc-676667.webp"
  }
 ]

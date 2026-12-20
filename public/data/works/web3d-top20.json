@@ -15,7 +15,8 @@
         "url": "https://kvyverse.com/octahedral-tree-impostors"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": "thumbs/works/web3d-01.webp"
   },
   {
     "uid": "web3d-02",
@@ -28,7 +29,8 @@
     "stack": "Spline / Interactive 3D Design",
     "summary": "Creator enceladus_1710 shows a character animation short: the first custom model, Ekko, was built and rigged by seraphyaa, while motion detail and spline polish for Nefer and Yelan were done by ran_maeri.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-03",
@@ -46,7 +48,8 @@
         "url": "https://github.com/gokayfem/glsl-studies"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": ""
   },
   {
     "uid": "web3d-04",
@@ -59,7 +62,8 @@
     "stack": "3D Web / Frontier Graphics Interaction",
     "summary": "Aurex_Labs23 shows a phone scan of an entire house uploaded for a real-scene 3D walkthrough in the browser — no app install or VR headset, just click the link and move freely through rooms, light and shadow.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-05",
@@ -72,7 +76,8 @@
     "stack": "Three.js / Web3D",
     "summary": "PromptCat compares 3D web scenes written by Opus 5.6 in 37 minutes and GPT-6.2 Astra in 20 minutes, showing how the new model generation handles complex Three.js lighting and visual quality.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-06",
@@ -85,7 +90,8 @@
     "stack": "3D Web / Frontier Graphics Interaction",
     "summary": "The official Three.js account shared The Sin of Steel by super_bonochin, created with the Opus model for visuals and detailed sound design, without any AI video generation tools.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-07",
@@ -98,7 +104,8 @@
     "stack": "Three.js / Web3D",
     "summary": "Developer tigerjpeg turns Monet's 1899 water-lily pond bridge painting into an interactive 3D world in the browser with Antigravity and Gemini 4, using Three.js and GLSL to procedurally generate meshes, brushstrokes and sound.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-08",
@@ -111,7 +118,8 @@
     "stack": "AI 3D / On-device Generative AI",
     "summary": "faveeexd shares a side-by-side video of Snake games built by ChatGPT and Claude, comparing their code approach, game feel and visual flair.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-09",
@@ -124,7 +132,8 @@
     "stack": "Three.js / Web3D",
     "summary": "Developer vib3coded built a twin-sun canyon spaceship racer in pure Three.js with ChatGPT-6.2 Astra in 32 minutes — no Blender modelling, just fast browser flying.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-10",
@@ -150,7 +159,8 @@
         "url": "https://sandbox.openglobus.org/examples/mars/mars.html"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": "thumbs/works/web3d-10.webp"
   },
   {
     "uid": "web3d-11",
@@ -168,7 +178,8 @@
         "url": "https://github.com/greensock/GSAP"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": ""
   },
   {
     "uid": "web3d-12",
@@ -181,7 +192,8 @@
     "stack": "AI 3D / On-device Generative AI",
     "summary": "Developer srikanthvaluri tests three models on the same 3D mechanical-heart prompt: Fable 5.2 is clean and minimal, Opus 5.5 nails translucent glass and glowing vessels, and Gemini 4 Neon renders an exploded motherboard view.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-13",
@@ -194,7 +206,8 @@
     "stack": "WebGL & WebGPU / Shader Rendering",
     "summary": "Mix3Design shares a practical Blender node trick for emissive planes that block light: mix emission and transparency with a backface mask so the front glows while the back stays see-through.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-14",
@@ -207,7 +220,8 @@
     "stack": "AI 3D / On-device Generative AI",
     "summary": "Japanese creator oab10don gives raw hike footage from Ōnami Pond directly to Claude Fable 5.2, which arranges a smooth vertical hiking short with no traditional editing software.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-15",
@@ -225,7 +239,8 @@
         "url": "https://github.com/LottieFiles/motion-design-skill"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": ""
   },
   {
     "uid": "web3d-16",
@@ -238,7 +253,8 @@
     "stack": "Three.js / Web3D",
     "summary": "Bonsai shares a four-step debugging workflow for Claude Code building Three.js 3D games — combining Playwright screenshot checks with state reads — to catch clipping and character bugs despite the agent only seeing the canvas node.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-17",
@@ -251,7 +267,8 @@
     "stack": "AI 3D / On-device Generative AI",
     "summary": "Developer sonuv_dev built a single-file interactive ASCII art playground on pure 2D Canvas with Gemini 4 Neon, with six real-time visual modes, spring-cursor physics and katakana digital rain.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-18",
@@ -264,7 +281,8 @@
     "stack": "Three.js / Web3D",
     "summary": "Developer Xiao Mengmeng demos a live 3D scene built with ChatGPT-6.2 Sol and Astra on Three.js and WebGPU in the browser, focusing on real-time rendering performance and responsive interaction.",
     "links": [],
-    "hasPublic": false
+    "hasPublic": false,
+    "thumb": ""
   },
   {
     "uid": "web3d-19",
@@ -282,7 +300,8 @@
         "url": "https://github.com/google-gemini/demolab"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": ""
   },
   {
     "uid": "web3d-20",
@@ -300,6 +319,7 @@
         "url": "https://github.com/JDhruv14/line-art-animation"
       }
     ],
-    "hasPublic": true
+    "hasPublic": true,
+    "thumb": ""
   }
 ]

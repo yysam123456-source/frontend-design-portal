@@ -445,7 +445,7 @@ export default function WorkDetail({
               </section>
 
               <p className="text-[10.5px] leading-5 text-white/30">
-                This page is an index that links out; covers, videos and prompts remain the property of their original authors.
+                Preview images are cached locally for reliable browsing; works, videos, prompts and other media remain the property of their original authors.
                 {work.collection === 'astra' && ' Data from Awesome GPT-6.3 Astra (CC0 1.0).'}
               </p>
             </aside>

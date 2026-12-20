@@ -17,6 +17,12 @@ export const PAGE_SIZE = 48
 export const dataUrl = (path: string) =>
   `${(import.meta.env.BASE_URL || '/').replace(/\/+$/, '')}/data/${path.replace(/^\/+/, '')}`
 
+export const assetUrl = (path?: string) => {
+  if (!path) return undefined
+  if (/^(https?:)?\/\/|^data:/.test(path)) return path
+  return `${(import.meta.env.BASE_URL || '/').replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`
+}
+
 export interface CollectionMeta {
   id: string
   name: string
@@ -77,6 +83,7 @@ export interface RawAstra {
   views: number
   likes: number
   cover: string
+  thumb?: string
   mp4: string
   links: RawLink[]
   tools: string[]
@@ -101,6 +108,9 @@ export interface RawCurated {
   stack?: string
   tags?: string[]
   cover?: string
+  thumb?: string
+  preview?: string
+  poster?: string
   links: RawLink[]
   hasPublic: boolean
   editorPick?: boolean
@@ -130,6 +140,10 @@ export interface Work {
   views?: number
   likes?: number
   cover?: string
+  /** Animated preview (WebP) captured from the running work, when available */
+  preview?: string
+  /** Poster still for the animated preview */
+  poster?: string
   video?: string
   links: RawLink[]
   tools: string[]
@@ -264,7 +278,7 @@ export function fromAstra(
     posted: row.posted || undefined,
     views: row.views,
     likes: row.likes,
-    cover: row.cover || undefined,
+    cover: row.thumb !== undefined ? assetUrl(row.thumb) : assetUrl(row.cover),
     video: row.mp4 || undefined,
     links: row.links ?? [],
     tools: row.tools ?? [],
@@ -320,7 +334,9 @@ export function fromCurated(row: RawCurated, col: CollectionMeta): Work {
     author: row.author || row.team || col.source,
     handle: row.handle,
     likes: row.likes,
-    cover: row.cover,
+    cover: row.thumb !== undefined ? assetUrl(row.thumb) : assetUrl(row.cover),
+    preview: assetUrl(row.preview),
+    poster: assetUrl(row.poster),
     links: row.links,
     tools: [],
     authorSays: [],

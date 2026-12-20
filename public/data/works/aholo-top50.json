@@ -1,1094 +1,1144 @@
 [
-  {
-    "uid": "aholo-01",
-    "collection": "aholo",
-    "rank": 1,
-    "title": "InnoLumina · Liuyan Workshop — AI Glass-Art Customisation Platform",
-    "team": "Liuyan Workshop",
-    "members": [
-      "He Xiaojun",
-      "Zhang Menglin"
-    ],
-    "summary": "An AI customisation platform for glass-art objects built on Lux3D: describe it in text or upload a reference image to generate a 2D render, then a 3D digital model — closing the loop from idea to sample and lowering the design barrier of a traditional craft.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/William0116/innolumina-lux3d"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/william0116/innolumina-lux3d"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/34b2mQz6iqU"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-02",
-    "collection": "aholo",
-    "rank": 2,
-    "title": "Ominispace — Spatial Universe",
-    "team": "Shrimp & Crab Squad",
-    "members": [
-      "Chen Lu",
-      "Qu Yao",
-      "Qin Zhengyou"
-    ],
-    "summary": "An interactive 3D spatial simulation system combining architecture, AI and embodied intelligence to simulate humans and robots acting and triggering events in the same space, turning architecture from static drawings into an interactive, testable dynamic system.",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/chenlubenren/ominiverse"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/7nY52BT8ELM"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": true
-  },
-  {
-    "uid": "aholo-03",
-    "collection": "aholo",
-    "rank": 3,
-    "title": "Boss is Away",
-    "team": "Dreamworks Squad",
-    "members": [
-      "Xu Jiacheng",
-      "Zhang Xiaoren",
-      "Jiang Jiajia"
-    ],
-    "summary": "A first-person stress-relief web indie game about an employee taking revenge on the boss who withheld the year-end bonus: smash office items and grapple-fight the giant Boss Mr. Qian, then open the bonus chest and collect coins.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://game.suertexu.com/boss-is-away/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/SUertee/boss-is-away"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/AeqHtcqQOEm"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-04",
-    "collection": "aholo",
-    "rank": 4,
-    "title": "Video2SimReady — Automatic Video Reconstruction of Robot Simulation Scenes",
-    "team": "bichoncat",
-    "members": [
-      "Liu Yue",
-      "Fei Yue"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-05",
-    "collection": "aholo",
-    "rank": 5,
-    "title": "To Hell With Birds | Seek Birds in Reality, Build a Garden in Cyberspace",
-    "team": "A Bit of Ukraine Pickle",
-    "members": [
-      "Zhang Cheng"
-    ],
-    "summary": "A multi-platform sci-fi casual game of AR walking, bird collecting and island building. You wake in 2046 as a planet restorer: walk to mission trees on the real map, collect plants and birds in AR, trade steps for seeds and plant them on your 2046 island to heal the planet. Off-duty, walk the shore with your dog, ride the island-loop robot for another view of the aviary, or switch to dusk or night to see how familiar places change.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://developers.tripo3d.com/zh/showcase/go-birdverse"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/2ypwQP1zZDe"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-06",
-    "collection": "aholo",
-    "rank": 6,
-    "title": "Proving Ground",
-    "team": "Rohan Borade",
-    "members": [
-      "Rohan Borade"
-    ],
-    "summary": "Type one sentence or snap one photo and Aholo Lux3D turns it into a physical object, then watch a real robot cope with these new objects in a MuJoCo physics arena.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://proving-ground-snowy.vercel.app"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/RohanGlitched/proving-ground"
-      },
-      {
-        "label": "Social",
-        "url": "https://youtu.be/bBHqWoWENqU"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-07",
-    "collection": "aholo",
-    "rank": 7,
-    "title": "Doodle Sumo",
-    "team": "Forge",
-    "members": [
-      "Rajeev Bhandari"
-    ],
-    "summary": "A browser sumo mini-game built on Aholo Lux3D: hand-drawn doodles automatically become rigged, animated 3D fighting toys you push off the dohyo in a table-top arena, and the generated models can be exported for 3D printing.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://automationbot24x7.github.io/doodle-sumo/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/Automationbot24x7/doodle-sumo"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-08",
-    "collection": "aholo",
-    "rank": 8,
-    "title": "Look-Ahead: Wheeled-Legged Robot Navigation via Lux3D Local Spatial Hypotheses and Multi-World Physics Rehearsal",
-    "team": "Next Zenith",
-    "members": [
-      "Nie Ci",
-      "Xu Kunhao",
-      "Zhang Yuyang"
-    ],
-    "summary": "Next Zenith is a lunar wheeled-legged robot navigation scheme: low-angle sunlight at the lunar south pole leaves obstacles partly occluded, so direct planning collides and conservative rules stall. The system uses AI to generate multiple plausible obstacle shapes and validates route safety across all hypothesised scenes in physics simulation before detouring, while low obstacles are stepped over by switching to the wheeled-leg posture.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://codezzzsleep.github.io/next-zenith-beforestep/play.html"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/codezzzsleep/next-zenith-beforestep"
-      },
-      {
-        "label": "Video",
-        "url": "https://xhslink.cn/o/97RDGh0A5LX"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-09",
-    "collection": "aholo",
-    "rank": 9,
-    "title": "The Scavenger's Way Home",
-    "team": "Xueren",
-    "members": [
-      "Xiaomeng"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-10",
-    "collection": "aholo",
-    "rank": 10,
-    "title": "Peace of Mind Before Surgery: Snap an Ultrasound Report, Understand Your Operation in 3D",
-    "team": "Peace of Mind Before Surgery",
-    "members": [
-      "Wang Jianan"
-    ],
-    "summary": "Snap an ultrasound report and understand your operation in 3D. Patients upload a report; the page uses ModelScope Qwen3.5 to read gallstone count, size and gallbladder-wall thickness, then Aholo Lux3D generates a personal 3D liver-and-gallbladder model on the spot, shown side by side with a healthy gallbladder, with stones highlighted and clickable — aimed at easing pre-op anxiety for laparoscopic cholecystectomy patients. No report? Try the sample. For education only, not for diagnosis; the sample report is fictional.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/Andrew2100/shuqian-xinan"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-11",
-    "collection": "aholo",
-    "rank": 11,
-    "title": "Anything Fighter",
-    "team": "Gold Tek",
-    "members": [
-      "Eromonsele Michael"
-    ],
-    "summary": "A browser fighting mini-game built on the Aholo 3D AI suite: upload a photo of any object and it becomes a rigged, animated 3D fighter that battles in an AI-generated or room-scanned Gaussian-splat 3D scene, with a KO poster generator.",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/AshThunder/anything-fighter"
-      },
-      {
-        "label": "Social",
-        "url": "https://x.com/chrisgold__/status/2121967997531103493?a=89razEFfx7xHCK8tuWk&s=46"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-12",
-    "collection": "aholo",
-    "rank": 12,
-    "title": "Noah's Ark",
-    "team": "ALLOTHEN",
-    "members": [
-      "Zhou Chao",
-      "Wang Ruixuan",
-      "Du Shijia"
-    ],
-    "summary": "“Day Eight”: “The flood is coming — not of water, but of forgetting; bring everything you cannot let go onto the Ark.” A cinematic teaser from the Allothen team's side project.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/9vr5WUNnKBL"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-13",
-    "collection": "aholo",
-    "rank": 13,
-    "title": "A Wedding Invitation Turned Into a Romantic 3D World",
-    "team": "Sira",
-    "members": [
-      "Zhihui Zhang"
-    ],
-    "summary": "A wedding invitation turned into an interactive 3D island scene with Netastudio (calling Astra) and Aholo Lux3D.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/8IwGD4S1Odw"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-14",
-    "collection": "aholo",
-    "rank": 14,
-    "title": "I Was a Napkin Doodle｜A World Grown From One Doodle",
-    "team": "Napkin Studio",
-    "members": [
-      "Ye Wenzhe"
-    ],
-    "summary": "A 3D music short you can keep playing: watch a doodle monster stand up from a napkin, then step into its room. Drag in a chair or a desk lamp and make the furniture dance to the music while unlocking seven stems. Arrange three spaces freely, draw your own 3D paper cut-out, and finally stage a show in the room you built. The monster and furniture are generated with Aholo Lux3D, and the three spaces with Aholo.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/brainwz/napkin-doodle"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/73LuZQ7bdqb"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-15",
-    "collection": "aholo",
-    "rank": 15,
-    "title": "Windhaven Valley — An Interactive Four-Season Weather World",
-    "team": "Nengzuodao",
-    "members": [
-      "Zhu Yanhao"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-16",
-    "collection": "aholo",
-    "rank": 16,
-    "title": "Hinge Hunt",
-    "team": "Hinge hunt",
-    "members": [
-      "Temitayo Daniel"
-    ],
-    "summary": "A browser racing-and-assembly game built on Aholo Lux3D: players reassemble 3D physical parts that AI has split apart with articulated joints, race friends online, and even generate fake parts to prank opponents.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://hingehunt.timidan.xyz"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/Timidan/hinge-hunt"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-17",
-    "collection": "aholo",
-    "rank": 17,
-    "title": "Batch Generation of Robot Simulation Scenes",
-    "team": "Nanfang",
-    "members": [
-      "Du Guoqiang"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-18",
-    "collection": "aholo",
-    "rank": 18,
-    "title": "Bringing Real Objects Into Robot Simulation With Lux3D",
-    "team": "ManiForge",
-    "members": [
-      "Xing Jinghua",
-      "Liu Haosong"
-    ],
-    "summary": "Image2Grasp: a browser-side robot grasping project built on Aholo Lux3D image-to-3D, MuJoCo simulation and ACT imitation learning. Product photos alone become 3D object models; SO-101 arm teleoperation collects demonstrations to train a grasp policy using state observations only, with all inference and simulation running locally in the browser.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://www.modelscope.cn/studios/liulhs/image2grasp"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/liulhs/aholo-hackathon-team-maniforge-2026"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-19",
-    "collection": "aholo",
-    "rank": 19,
-    "title": "The Peach Blossom Spring",
-    "team": "Wanbai",
-    "members": [
-      "Li Jiaxin"
-    ],
-    "summary": "An interactive 3D miniature glass-bottle Chinese-style roaming piece based on The Peach Blossom Spring. Scene assets are generated with Aholo Lux3D, optimised in Blender and rendered in real time with three.js; the player is a fisherman rowing through the moon gate and waterways inside the bottle into a layered peach-blossom world with different day and night views. Runs offline.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/wumingzhibai/taohuayuan-v24"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/8hWe5swA33i"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-20",
-    "collection": "aholo",
-    "rank": 20,
-    "title": "Guess the Mesh",
-    "team": "Frank Zhu",
-    "members": [
-      "Frank Zhu"
-    ],
-    "summary": "3D Pictionary: one player types a prompt on the phone, Lux3D turns text into a real GLB sculpture, and the other guesses. Supports solo play, a daily puzzle and a multiplayer lobby.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://guess-the-mesh.onrender.com"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/Xuefeng-Zhu/guess-the-mesh"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-21",
-    "collection": "aholo",
-    "rank": 21,
-    "title": "The First Holographic Display of the AI Era",
-    "team": "w2a-CY",
-    "members": [
-      "CY"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-22",
-    "collection": "aholo",
-    "rank": 22,
-    "title": "Imprint of All Things｜Rubbing the Untouchable World Into a Book",
-    "team": "Panpan French Baguette",
-    "members": [
-      "He Liudong",
-      "Zhang Yitian",
-      "Yu Zicheng"
-    ],
-    "summary": "A set of stamps designed to help blind children explore the untouchable world: each knob is an object generated with Lux3D, so you feel the shape and guess first; the stamp face carries Braille and a relief outline, and flipping it over reveals the answer. One pass on copper foil makes a book page, letting visually impaired children sense through touch and rubbing what they cannot see.",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/zicheng-yu/wanwuyin"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/1VuESUIb4K9"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": true
-  },
-  {
-    "uid": "aholo-23",
-    "collection": "aholo",
-    "rank": 23,
-    "title": "The Phantom Thief Under the Moon (3D)",
-    "team": "SGY",
-    "members": [
-      "Sun Gangyi"
-    ],
-    "summary": "A browser 3D first-person stealth-puzzle game upgraded from The Phantom Thief Under the Moon. Sneak into Silver Bay Art Gallery 40 minutes before opening and steal the centrepiece “Eye of the Sky” by walking silently, luring guards, swapping items and crawling through vents. Use cards and a monocle, and reach four different newspaper endings based on choices around three letters.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/SGY23103/moonlit-thief"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/5iqPR3JY2E5"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-24",
-    "collection": "aholo",
-    "rank": 24,
-    "title": "The Found Island",
-    "team": "The Found Island",
-    "members": [
-      "Tang Dandan"
-    ],
-    "summary": "A life-simulation adventure: gather branches, chop trees, craft a stone axe, grow food, and sail out to fight monsters and unlock new islands.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/5Hq5wmtaEoI"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-25",
-    "collection": "aholo",
-    "rank": 25,
-    "title": "A View of Parallax",
-    "team": "A View of Parallax",
-    "members": [
-      "Wang Xiaoke",
-      "Ms. Cao"
-    ],
-    "summary": "Live-stream studios are hard to set up professionally: mood boards lack physical parameters and shoots get reworked on site. A View of Parallax is a lightweight 3D workbench that rebuilds a 3D venue from photos of an empty room, auto-plans set, camera positions and lighting by live-stream category, previews in real time and outputs a standardised production sheet.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/hronrad/parallax-studio"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/8puu58trUg7"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-26",
-    "collection": "aholo",
-    "rank": 26,
-    "title": "EGGBOY · Memory Post Office",
-    "team": "Recipients",
-    "members": [
-      "Shitou",
-      "Xiong Xingji"
-    ],
-    "summary": "A healing puzzle game: play a robot postman in Tide Town, tear letters into tools, use a pocket watch to rewind and co-operate with yourself, and even blow on a dev board to interact — playable with keyboard, mouse and microphone without hardware.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://forkseek.github.io/eggboy-still-delivering/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/forkseek/eggboy-still-delivering"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/5UfG0afzyzZ"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-27",
-    "collection": "aholo",
-    "rank": 27,
-    "title": "One More and I'll Go",
-    "team": "Coconut & Lemon",
-    "members": [
-      "Ruan Haoyuan",
-      "Yuan Yeye"
-    ],
-    "summary": "A 3D stealth game where you dodge a shopkeeper NPC that follows sound, bypasses or dismantles barricades, actively searches cabinets and keeps hunting at your last seen position after losing sight. Even after you learn its patterns it still catches you easily — the tense chase is the core fun.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/6OJhMpSFNBR"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-28",
-    "collection": "aholo",
-    "rank": 28,
-    "title": "Out of the Book｜Making Characters Leap Off the Page",
-    "team": "Wild Sister Killers",
-    "members": [
-      "Wu Shujun"
-    ],
-    "summary": "A living AI pop-up book: open the book and characters rise from the illustrations as their world unfolds; tap, long-press or draw a circle to interact. Characters are turned from a single illustration or photo into 3D with Lux3D, then folded back into the web pages.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://magiclibrary-xi.vercel.app/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/grinch930/chuce"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/9TvAUyTZBw9"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": true
-  },
-  {
-    "uid": "aholo-29",
-    "collection": "aholo",
-    "rank": 29,
-    "title": "Rummage",
-    "team": "Emma",
-    "members": [
-      "Maduakor Emmanuel"
-    ],
-    "summary": "A hide-and-seek game where every drawer, door and lid really opens, with 55 pieces of furniture all generated by AI and placed into the scene.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://rummage-game.vercel.app"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/emmaGH1/rummage"
-      },
-      {
-        "label": "Demo",
-        "url": "https://www.modelscope.ai/studios/heisemma/rummage"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-30",
-    "collection": "aholo",
-    "rank": 30,
-    "title": "The Occult House",
-    "team": "Spiral",
-    "members": [
-      "Tunmise Alabi",
-      "Lapite Olamilekan"
-    ],
-    "summary": "A first-person haunted museum in the browser: trapped overnight in an old house full of cursed objects, you must pass a trial in each room. Every trial earns a key that unlocks the next room — collect six keys and bring them to the front door to leave.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://occult-house-nine.vercel.app"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/helenn-szn/occult-house"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-31",
-    "collection": "aholo",
-    "rank": 31,
-    "title": "Director's CUT",
-    "team": "DirectorsCUT",
-    "members": [
-      "Jiajia Jiang"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-32",
-    "collection": "aholo",
-    "rank": 32,
-    "title": "Chimera",
-    "team": "Tensegrity",
-    "members": [
-      "German Mayo"
-    ],
-    "summary": "A shooter-survival game: a young inventor and her ship Chimera crash on a desert planet ruled by ageing machines. The ship is broken; the parts she needs are somewhere — in the sand, in wrecks, or where she shouldn't go. Grab your blaster, call your robot dog, launch your camera drone and step outside.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://tensegrity.itch.io/chimera"
-      },
-      {
-        "label": "Social",
-        "url": "https://x.com/gerchumen/status/2123206897742573840?a=sWojb1_ZqaB1xs0QJvs&s=20"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-33",
-    "collection": "aholo",
-    "rank": 33,
-    "title": "Deep in the Longtang — An Interactive Shanghainese Learning Game in a 1994 Shikumen Home",
-    "team": "Roll a Six First",
-    "members": [
-      "Zhou Junru"
-    ],
-    "summary": "An interactive Shanghainese exploration game set in a 1994 Shanghai shikumen house: you are the grandchildren who cannot speak the dialect, back at Grandma's home — tap an old object to hear a phrase in Shanghainese.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://nongtang.rullerzhou.com"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/rullerzhou-afk/nongtang-shenchu"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-34",
-    "collection": "aholo",
-    "rank": 34,
-    "title": "You Call That Passing? Absurd QA Lab",
-    "team": "Emerge",
-    "members": [
-      "Xia Zhenxiang"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-35",
-    "collection": "aholo",
-    "rank": 35,
-    "title": "Even Hell Has to Clock Out — A Playable, Showable, Collectible Original Game Made With Lux3D",
-    "team": "Yellow Croaker Blender",
-    "members": [
-      "Huanghuayu"
-    ],
-    "summary": "A single-player 3D platformer: at 17:59 the lift doors open onto a lava underworld where urgent documents fly out of the printer and approval stamps slam onto the only bridge. Choose between three colleagues — Pot-Bro (bouncing wok), Chair-Bro (belly-sliding on the wok) and Xiao Mo (decoy that draws fire) — each with a different playstyle.",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/huangxin-design/after-hours-hell-godot"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/ATy6wnr5QkF"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-36",
-    "collection": "aholo",
-    "rank": 36,
-    "title": "HideGen",
-    "team": "District 3 Bros",
-    "members": [
-      "Li Baoyan",
-      "Wu Zhuoyu",
-      "Shao Jincheng"
-    ],
-    "summary": "A multiplayer generative hide-and-seek game! Hiders define whatever object they want to become in a single sentence. Maps are never fixed — small details change every round to confuse the hunter. Invite friends to a room with up to one hunter and three hiders.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "http://ferriswill.cn:8088/"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/9rufw7Hz8fB"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-37",
-    "collection": "aholo",
-    "rank": 37,
-    "title": "Dreaming Into Bianjing",
-    "team": "Derekwai",
-    "members": [
-      "Derekwai"
-    ],
-    "summary": "A full 3D ink-wash roam through Along the River During the Qingming Festival: misty countryside, Bian River grain boats, Rainbow Bridge, camel caravan and city gate, riverside storyteller, Sun Yang restaurant — 25 3D objects all generated with Lux3D, freely explorable in the browser with Three.js.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://comp.huayanai.online/aholo/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/hyai-dev/bianjing-qingming"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/8atqafZkk1a"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-38",
-    "collection": "aholo",
-    "rank": 38,
-    "title": "RETRO FLIP",
-    "team": "wakkingames",
-    "members": [
-      "Koyo Wakimoto"
-    ],
-    "summary": "RETRO FLIP is a retro handheld shop simulator made with Aholo3D. Buy, test, repair and flip retro consoles — the consoles, CRT TVs, shelves and the player's rivals all use Aholo3D technology (image-to-3D, segmentation, rigging).",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://retroflip3d.wakkingames.com"
-      },
-      {
-        "label": "Social",
-        "url": "https://x.com/wakkin_bitcoin/status/2123344899336700324?a=CNNueoPEwgNJyOy4Mag&s=20"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-39",
-    "collection": "aholo",
-    "rank": 39,
-    "title": "The Nightmare of Responsibility",
-    "team": "Dreamindulting",
-    "members": [
-      "Badr Zejli",
-      "Moayad Mohammed Fagihi"
-    ],
-    "summary": "A short thriller narrative game: you wake on day 18 with one goal — get dressed and walk out the door. In the black-and-white nightmare of your bedroom, every tiny action becomes a story beat. Things keep spiralling out of control, drenched in tension, dread and unease. Relive the day's fears again and again in baffling, gruelling confrontations; fail and the day restarts, but what you learned stays.",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/zajalist/the-nightmare-of-responsibility"
-      },
-      {
-        "label": "Social",
-        "url": "https://www.youtube.com/watch?v=Vf0zHCt2ZtE"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-40",
-    "collection": "aholo",
-    "rank": 40,
-    "title": "Butter Side Up",
-    "team": "xPossible Studio",
-    "members": [
-      "ai jian"
-    ],
-    "summary": "A 3D mini-game where you help the toaster launch toast across a sunlit kitchen. You flip the toast mid-air and the game judges exactly two things: what it lands on, and whether the buttered side faces up. Science says it always lands butter-down — break the rule with breakfast.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://ai-jian.github.io/butter-side-up/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/ai-jian/butter-side-up"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-41",
-    "collection": "aholo",
-    "rank": 41,
-    "title": "Does Buddha Play Tennis? (now: Please Receive, Benefactor; formerly: My Buddha Holds a Racket)",
-    "team": "One Shot Lab",
-    "members": [
-      "Ms. Zhang"
-    ],
-    "summary": "A classical-painting-style 3D tennis puzzle adventure adapted from My Buddha Holds a Racket: aim with the mouse and swing with space to strike the ball and trigger lotus, stone bell, mountain pattern and moon gate mechanisms in sequence through the Grotto Court, Cloud Path Terrace and Moon Terrace, finally turning the spirit ball into the moon as the 3D world folds into an original ink landscape scroll.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://zenballgame.jessyjang.com/"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/JessyJang1/zenballgame-submission"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/3sH6ii4yxXb"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": true
-  },
-  {
-    "uid": "aholo-42",
-    "collection": "aholo",
-    "rank": 42,
-    "title": "Waterline: see a disaster reach your own",
-    "team": "Waterline",
-    "members": [
-      "Chukwuma Miracle"
-    ],
-    "summary": "A flood-impact simulator: pick a place and a storm (today's forecast / real flood replay / JRC river model / custom scenario) in a photoreal 3D city and watch floodwater climb real terrain hour by hour as buildings, roads, schools and clinics light up with the water level; Lux3D places cars, doors and people at true scale and guides you to high ground.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://waterline-ndor.onrender.com"
-      },
-      {
-        "label": "Code",
-        "url": "https://github.com/onlyoneAlexia/waterline"
-      },
-      {
-        "label": "Social",
-        "url": "https://x.com/onlyonealexia/status/2123375175970521315?a=qBDFW-JnKiopV6-DxS8&s=46"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-43",
-    "collection": "aholo",
-    "rank": 43,
-    "title": "Dream of the Red Chamber on Paper",
-    "team": "L4notfound",
-    "members": [
-      "Li Jiamengyuan"
-    ],
-    "summary": "Themed on Baoyu's dream tour of the Land of Illusion, expanding the twelve maidens' verdict poems into twelve interactive pop-up e-books: the front shows a moment of their everyday life, and turning it around reveals their elusive fates. Guided by the NPC Fairy Disenchantment, players watch and interact as Baoyu.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/6dC3q1Zpk26"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-44",
-    "collection": "aholo",
-    "rank": 44,
-    "title": "New Progress in Excavating 21st-Century Settlement Sites",
-    "team": "Ameri's Sprint Hut",
-    "members": [
-      "Ameri"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-45",
-    "collection": "aholo",
-    "rank": 45,
-    "title": "Zero Domain — Gesture-Controlled Star Wars Game Design",
-    "team": "59888",
-    "members": [
-      "Pang Jiahao",
-      "Tang Junlong"
-    ],
-    "summary": "An indie space-battle game controlled purely by webcam hand gestures: AI vision replaces keyboard, mouse and VR, making hand pose the only command for your starship.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/2LeCyGRDiUr"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-46",
-    "collection": "aholo",
-    "rank": 46,
-    "title": "Lights on a Snowy Night: Heart-Connected Metaverse Hatsumode",
-    "team": "D1V LAB",
-    "members": [
-      "Diven"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-47",
-    "collection": "aholo",
-    "rank": 47,
-    "title": "A Pig at Gold Medal Farm",
-    "team": "Useless Use",
-    "members": [
-      "Chen Zhaoxuan"
-    ],
-    "summary": "A low-poly farm adventure where you play a little pig exploring Gold Medal Farm, with interactive spots such as the old mountain goat, a penalty-kick arena, tilled fields and feeding troughs — easy and relaxing.",
-    "links": [
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/AOgdeeg0Mrh"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-48",
-    "collection": "aholo",
-    "rank": 48,
-    "title": "Between the Curtains｜A Fantasy Interactive Narrative",
-    "team": "Keyi AIGC",
-    "members": [
-      "Wang Keyi"
-    ],
-    "summary": "A fantasy interactive piece leaning toward narrative, dedicated to a friend who left years ago. Wake in a bedroom washed in blue light, charge, pat and name a glowing orb, push the door into a corridor to collect glowing glass beads, encounter an underwater ring-toss machine, dice and a flip phone along the way, and reach the starlit finale.",
-    "links": [
-      {
-        "label": "Demo",
-        "url": "https://modelscope.cn/studios/tuanzi11/between-the-curtains"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/3CN5JTbWoHp"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-49",
-    "collection": "aholo",
-    "rank": 49,
-    "title": "Goal Moment 3D 2.0 — World-Model-Driven 3D Star Cards and Figurine Workshop",
-    "team": "Barca Bayern United",
-    "members": [
-      "Chai Xiaoxiang",
-      "Yang Keming"
-    ],
-    "summary": "No public material found online; project description unavailable.",
-    "links": [],
-    "hasPublic": false,
-    "editorPick": false
-  },
-  {
-    "uid": "aholo-50",
-    "collection": "aholo",
-    "rank": 50,
-    "title": "Otherworld: Origin Beacon — A Multiplayer Competitive Game With Real-Time 3D Generation in the Core Loop",
-    "team": "NewNiuNew!",
-    "members": [
-      "ChanSiChan",
-      "Xu Gehao",
-      "Liu Shujie"
-    ],
-    "summary": "A UE5.8 multiplayer competitive game that puts real-time 3D generation into its core loop: four-player squads fight for the Dimensional Beacon at the centre of a floating city, sketch doodles by hand on the Dimensional Forge and electrify them into 3D weapons, and play LAN matches between two machines by entering a room code.",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/Chan10years/Lux3d-Hackathon"
-      },
-      {
-        "label": "Social",
-        "url": "https://xhslink.cn/o/3U7CjboqFUY"
-      }
-    ],
-    "hasPublic": true,
-    "editorPick": false
-  }
+ {
+  "uid": "aholo-01",
+  "collection": "aholo",
+  "rank": 1,
+  "title": "InnoLumina · Liuyan Workshop — AI Glass-Art Customisation Platform",
+  "team": "Liuyan Workshop",
+  "members": [
+   "He Xiaojun",
+   "Zhang Menglin"
+  ],
+  "summary": "An AI customisation platform for glass-art objects built on Lux3D: describe it in text or upload a reference image to generate a 2D render, then a 3D digital model — closing the loop from idea to sample and lowering the design barrier of a traditional craft.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/William0116/innolumina-lux3d"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/william0116/innolumina-lux3d"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/34b2mQz6iqU"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-02",
+  "collection": "aholo",
+  "rank": 2,
+  "title": "Ominispace — Spatial Universe",
+  "team": "Shrimp & Crab Squad",
+  "members": [
+   "Chen Lu",
+   "Qu Yao",
+   "Qin Zhengyou"
+  ],
+  "summary": "An interactive 3D spatial simulation system combining architecture, AI and embodied intelligence to simulate humans and robots acting and triggering events in the same space, turning architecture from static drawings into an interactive, testable dynamic system.",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/chenlubenren/ominiverse"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/7nY52BT8ELM"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-03",
+  "collection": "aholo",
+  "rank": 3,
+  "title": "Boss is Away",
+  "team": "Dreamworks Squad",
+  "members": [
+   "Xu Jiacheng",
+   "Zhang Xiaoren",
+   "Jiang Jiajia"
+  ],
+  "summary": "A first-person stress-relief web indie game about an employee taking revenge on the boss who withheld the year-end bonus: smash office items and grapple-fight the giant Boss Mr. Qian, then open the bonus chest and collect coins.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://game.suertexu.com/boss-is-away/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/SUertee/boss-is-away"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/AeqHtcqQOEm"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-04",
+  "collection": "aholo",
+  "rank": 4,
+  "title": "Video2SimReady — Automatic Video Reconstruction of Robot Simulation Scenes",
+  "team": "bichoncat",
+  "members": [
+   "Liu Yue",
+   "Fei Yue"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-05",
+  "collection": "aholo",
+  "rank": 5,
+  "title": "To Hell With Birds | Seek Birds in Reality, Build a Garden in Cyberspace",
+  "team": "A Bit of Ukraine Pickle",
+  "members": [
+   "Zhang Cheng"
+  ],
+  "summary": "A multi-platform sci-fi casual game of AR walking, bird collecting and island building. You wake in 2046 as a planet restorer: walk to mission trees on the real map, collect plants and birds in AR, trade steps for seeds and plant them on your 2046 island to heal the planet. Off-duty, walk the shore with your dog, ride the island-loop robot for another view of the aviary, or switch to dusk or night to see how familiar places change.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://developers.tripo3d.com/zh/showcase/go-birdverse"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/2ypwQP1zZDe"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-06",
+  "collection": "aholo",
+  "rank": 6,
+  "title": "Proving Ground",
+  "team": "Rohan Borade",
+  "members": [
+   "Rohan Borade"
+  ],
+  "summary": "Type one sentence or snap one photo and Aholo Lux3D turns it into a physical object, then watch a real robot cope with these new objects in a MuJoCo physics arena.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://proving-ground-snowy.vercel.app"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/RohanGlitched/proving-ground"
+   },
+   {
+    "label": "Social",
+    "url": "https://youtu.be/bBHqWoWENqU"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-07",
+  "collection": "aholo",
+  "rank": 7,
+  "title": "Doodle Sumo",
+  "team": "Forge",
+  "members": [
+   "Rajeev Bhandari"
+  ],
+  "summary": "A browser sumo mini-game built on Aholo Lux3D: hand-drawn doodles automatically become rigged, animated 3D fighting toys you push off the dohyo in a table-top arena, and the generated models can be exported for 3D printing.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://automationbot24x7.github.io/doodle-sumo/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/Automationbot24x7/doodle-sumo"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-08",
+  "collection": "aholo",
+  "rank": 8,
+  "title": "Look-Ahead: Wheeled-Legged Robot Navigation via Lux3D Local Spatial Hypotheses and Multi-World Physics Rehearsal",
+  "team": "Next Zenith",
+  "members": [
+   "Nie Ci",
+   "Xu Kunhao",
+   "Zhang Yuyang"
+  ],
+  "summary": "Next Zenith is a lunar wheeled-legged robot navigation scheme: low-angle sunlight at the lunar south pole leaves obstacles partly occluded, so direct planning collides and conservative rules stall. The system uses AI to generate multiple plausible obstacle shapes and validates route safety across all hypothesised scenes in physics simulation before detouring, while low obstacles are stepped over by switching to the wheeled-leg posture.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://codezzzsleep.github.io/next-zenith-beforestep/play.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/codezzzsleep/next-zenith-beforestep"
+   },
+   {
+    "label": "Video",
+    "url": "https://xhslink.cn/o/97RDGh0A5LX"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-09",
+  "collection": "aholo",
+  "rank": 9,
+  "title": "The Scavenger's Way Home",
+  "team": "Xueren",
+  "members": [
+   "Xiaomeng"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-10",
+  "collection": "aholo",
+  "rank": 10,
+  "title": "Peace of Mind Before Surgery: Snap an Ultrasound Report, Understand Your Operation in 3D",
+  "team": "Peace of Mind Before Surgery",
+  "members": [
+   "Wang Jianan"
+  ],
+  "summary": "Snap an ultrasound report and understand your operation in 3D. Patients upload a report; the page uses ModelScope Qwen3.5 to read gallstone count, size and gallbladder-wall thickness, then Aholo Lux3D generates a personal 3D liver-and-gallbladder model on the spot, shown side by side with a healthy gallbladder, with stones highlighted and clickable — aimed at easing pre-op anxiety for laparoscopic cholecystectomy patients. No report? Try the sample. For education only, not for diagnosis; the sample report is fictional.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/Andrew2100/shuqian-xinan"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-11",
+  "collection": "aholo",
+  "rank": 11,
+  "title": "Anything Fighter",
+  "team": "Gold Tek",
+  "members": [
+   "Eromonsele Michael"
+  ],
+  "summary": "A browser fighting mini-game built on the Aholo 3D AI suite: upload a photo of any object and it becomes a rigged, animated 3D fighter that battles in an AI-generated or room-scanned Gaussian-splat 3D scene, with a KO poster generator.",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/AshThunder/anything-fighter"
+   },
+   {
+    "label": "Social",
+    "url": "https://x.com/chrisgold__/status/2121967997531103493?a=89razEFfx7xHCK8tuWk&s=46"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-12",
+  "collection": "aholo",
+  "rank": 12,
+  "title": "Noah's Ark",
+  "team": "ALLOTHEN",
+  "members": [
+   "Zhou Chao",
+   "Wang Ruixuan",
+   "Du Shijia"
+  ],
+  "summary": "“Day Eight”: “The flood is coming — not of water, but of forgetting; bring everything you cannot let go onto the Ark.” A cinematic teaser from the Allothen team's side project.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/9vr5WUNnKBL"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-13",
+  "collection": "aholo",
+  "rank": 13,
+  "title": "A Wedding Invitation Turned Into a Romantic 3D World",
+  "team": "Sira",
+  "members": [
+   "Zhihui Zhang"
+  ],
+  "summary": "A wedding invitation turned into an interactive 3D island scene with Netastudio (calling Astra) and Aholo Lux3D.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/8IwGD4S1Odw"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-14",
+  "collection": "aholo",
+  "rank": 14,
+  "title": "I Was a Napkin Doodle｜A World Grown From One Doodle",
+  "team": "Napkin Studio",
+  "members": [
+   "Ye Wenzhe"
+  ],
+  "summary": "A 3D music short you can keep playing: watch a doodle monster stand up from a napkin, then step into its room. Drag in a chair or a desk lamp and make the furniture dance to the music while unlocking seven stems. Arrange three spaces freely, draw your own 3D paper cut-out, and finally stage a show in the room you built. The monster and furniture are generated with Aholo Lux3D, and the three spaces with Aholo.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/brainwz/napkin-doodle"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/73LuZQ7bdqb"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-15",
+  "collection": "aholo",
+  "rank": 15,
+  "title": "Windhaven Valley — An Interactive Four-Season Weather World",
+  "team": "Nengzuodao",
+  "members": [
+   "Zhu Yanhao"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-16",
+  "collection": "aholo",
+  "rank": 16,
+  "title": "Hinge Hunt",
+  "team": "Hinge hunt",
+  "members": [
+   "Temitayo Daniel"
+  ],
+  "summary": "A browser racing-and-assembly game built on Aholo Lux3D: players reassemble 3D physical parts that AI has split apart with articulated joints, race friends online, and even generate fake parts to prank opponents.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://hingehunt.timidan.xyz"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/Timidan/hinge-hunt"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": "thumbs/works/aholo-16.webp"
+ },
+ {
+  "uid": "aholo-17",
+  "collection": "aholo",
+  "rank": 17,
+  "title": "Batch Generation of Robot Simulation Scenes",
+  "team": "Nanfang",
+  "members": [
+   "Du Guoqiang"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-18",
+  "collection": "aholo",
+  "rank": 18,
+  "title": "Bringing Real Objects Into Robot Simulation With Lux3D",
+  "team": "ManiForge",
+  "members": [
+   "Xing Jinghua",
+   "Liu Haosong"
+  ],
+  "summary": "Image2Grasp: a browser-side robot grasping project built on Aholo Lux3D image-to-3D, MuJoCo simulation and ACT imitation learning. Product photos alone become 3D object models; SO-101 arm teleoperation collects demonstrations to train a grasp policy using state observations only, with all inference and simulation running locally in the browser.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://www.modelscope.cn/studios/liulhs/image2grasp"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/liulhs/aholo-hackathon-team-maniforge-2026"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-19",
+  "collection": "aholo",
+  "rank": 19,
+  "title": "The Peach Blossom Spring",
+  "team": "Wanbai",
+  "members": [
+   "Li Jiaxin"
+  ],
+  "summary": "An interactive 3D miniature glass-bottle Chinese-style roaming piece based on The Peach Blossom Spring. Scene assets are generated with Aholo Lux3D, optimised in Blender and rendered in real time with three.js; the player is a fisherman rowing through the moon gate and waterways inside the bottle into a layered peach-blossom world with different day and night views. Runs offline.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/wumingzhibai/taohuayuan-v24"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/8hWe5swA33i"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-20",
+  "collection": "aholo",
+  "rank": 20,
+  "title": "Guess the Mesh",
+  "team": "Frank Zhu",
+  "members": [
+   "Frank Zhu"
+  ],
+  "summary": "3D Pictionary: one player types a prompt on the phone, Lux3D turns text into a real GLB sculpture, and the other guesses. Supports solo play, a daily puzzle and a multiplayer lobby.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://guess-the-mesh.onrender.com"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/Xuefeng-Zhu/guess-the-mesh"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-21",
+  "collection": "aholo",
+  "rank": 21,
+  "title": "The First Holographic Display of the AI Era",
+  "team": "w2a-CY",
+  "members": [
+   "CY"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-22",
+  "collection": "aholo",
+  "rank": 22,
+  "title": "Imprint of All Things｜Rubbing the Untouchable World Into a Book",
+  "team": "Panpan French Baguette",
+  "members": [
+   "He Liudong",
+   "Zhang Yitian",
+   "Yu Zicheng"
+  ],
+  "summary": "A set of stamps designed to help blind children explore the untouchable world: each knob is an object generated with Lux3D, so you feel the shape and guess first; the stamp face carries Braille and a relief outline, and flipping it over reveals the answer. One pass on copper foil makes a book page, letting visually impaired children sense through touch and rubbing what they cannot see.",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/zicheng-yu/wanwuyin"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/1VuESUIb4K9"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-23",
+  "collection": "aholo",
+  "rank": 23,
+  "title": "The Phantom Thief Under the Moon (3D)",
+  "team": "SGY",
+  "members": [
+   "Sun Gangyi"
+  ],
+  "summary": "A browser 3D first-person stealth-puzzle game upgraded from The Phantom Thief Under the Moon. Sneak into Silver Bay Art Gallery 40 minutes before opening and steal the centrepiece “Eye of the Sky” by walking silently, luring guards, swapping items and crawling through vents. Use cards and a monocle, and reach four different newspaper endings based on choices around three letters.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/SGY23103/moonlit-thief"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/5iqPR3JY2E5"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-24",
+  "collection": "aholo",
+  "rank": 24,
+  "title": "The Found Island",
+  "team": "The Found Island",
+  "members": [
+   "Tang Dandan"
+  ],
+  "summary": "A life-simulation adventure: gather branches, chop trees, craft a stone axe, grow food, and sail out to fight monsters and unlock new islands.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/5Hq5wmtaEoI"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-25",
+  "collection": "aholo",
+  "rank": 25,
+  "title": "A View of Parallax",
+  "team": "A View of Parallax",
+  "members": [
+   "Wang Xiaoke",
+   "Ms. Cao"
+  ],
+  "summary": "Live-stream studios are hard to set up professionally: mood boards lack physical parameters and shoots get reworked on site. A View of Parallax is a lightweight 3D workbench that rebuilds a 3D venue from photos of an empty room, auto-plans set, camera positions and lighting by live-stream category, previews in real time and outputs a standardised production sheet.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/hronrad/parallax-studio"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/8puu58trUg7"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-26",
+  "collection": "aholo",
+  "rank": 26,
+  "title": "EGGBOY · Memory Post Office",
+  "team": "Recipients",
+  "members": [
+   "Shitou",
+   "Xiong Xingji"
+  ],
+  "summary": "A healing puzzle game: play a robot postman in Tide Town, tear letters into tools, use a pocket watch to rewind and co-operate with yourself, and even blow on a dev board to interact — playable with keyboard, mouse and microphone without hardware.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://forkseek.github.io/eggboy-still-delivering/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/forkseek/eggboy-still-delivering"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/5UfG0afzyzZ"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-27",
+  "collection": "aholo",
+  "rank": 27,
+  "title": "One More and I'll Go",
+  "team": "Coconut & Lemon",
+  "members": [
+   "Ruan Haoyuan",
+   "Yuan Yeye"
+  ],
+  "summary": "A 3D stealth game where you dodge a shopkeeper NPC that follows sound, bypasses or dismantles barricades, actively searches cabinets and keeps hunting at your last seen position after losing sight. Even after you learn its patterns it still catches you easily — the tense chase is the core fun.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/6OJhMpSFNBR"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-28",
+  "collection": "aholo",
+  "rank": 28,
+  "title": "Out of the Book｜Making Characters Leap Off the Page",
+  "team": "Wild Sister Killers",
+  "members": [
+   "Wu Shujun"
+  ],
+  "summary": "A living AI pop-up book: open the book and characters rise from the illustrations as their world unfolds; tap, long-press or draw a circle to interact. Characters are turned from a single illustration or photo into 3D with Lux3D, then folded back into the web pages.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://magiclibrary-xi.vercel.app/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/grinch930/chuce"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/9TvAUyTZBw9"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-29",
+  "collection": "aholo",
+  "rank": 29,
+  "title": "Rummage",
+  "team": "Emma",
+  "members": [
+   "Maduakor Emmanuel"
+  ],
+  "summary": "A hide-and-seek game where every drawer, door and lid really opens, with 55 pieces of furniture all generated by AI and placed into the scene.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://rummage-game.vercel.app"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/emmaGH1/rummage"
+   },
+   {
+    "label": "Demo",
+    "url": "https://www.modelscope.ai/studios/heisemma/rummage"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-30",
+  "collection": "aholo",
+  "rank": 30,
+  "title": "The Occult House",
+  "team": "Spiral",
+  "members": [
+   "Tunmise Alabi",
+   "Lapite Olamilekan"
+  ],
+  "summary": "A first-person haunted museum in the browser: trapped overnight in an old house full of cursed objects, you must pass a trial in each room. Every trial earns a key that unlocks the next room — collect six keys and bring them to the front door to leave.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://occult-house-nine.vercel.app"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/helenn-szn/occult-house"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-31",
+  "collection": "aholo",
+  "rank": 31,
+  "title": "Director's CUT",
+  "team": "DirectorsCUT",
+  "members": [
+   "Jiajia Jiang"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-32",
+  "collection": "aholo",
+  "rank": 32,
+  "title": "Chimera",
+  "team": "Tensegrity",
+  "members": [
+   "German Mayo"
+  ],
+  "summary": "A shooter-survival game: a young inventor and her ship Chimera crash on a desert planet ruled by ageing machines. The ship is broken; the parts she needs are somewhere — in the sand, in wrecks, or where she shouldn't go. Grab your blaster, call your robot dog, launch your camera drone and step outside.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://tensegrity.itch.io/chimera"
+   },
+   {
+    "label": "Social",
+    "url": "https://x.com/gerchumen/status/2123206897742573840?a=sWojb1_ZqaB1xs0QJvs&s=20"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-33",
+  "collection": "aholo",
+  "rank": 33,
+  "title": "Deep in the Longtang — An Interactive Shanghainese Learning Game in a 1994 Shikumen Home",
+  "team": "Roll a Six First",
+  "members": [
+   "Zhou Junru"
+  ],
+  "summary": "An interactive Shanghainese exploration game set in a 1994 Shanghai shikumen house: you are the grandchildren who cannot speak the dialect, back at Grandma's home — tap an old object to hear a phrase in Shanghainese.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://nongtang.rullerzhou.com"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/rullerzhou-afk/nongtang-shenchu"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-34",
+  "collection": "aholo",
+  "rank": 34,
+  "title": "You Call That Passing? Absurd QA Lab",
+  "team": "Emerge",
+  "members": [
+   "Xia Zhenxiang"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-35",
+  "collection": "aholo",
+  "rank": 35,
+  "title": "Even Hell Has to Clock Out — A Playable, Showable, Collectible Original Game Made With Lux3D",
+  "team": "Yellow Croaker Blender",
+  "members": [
+   "Huanghuayu"
+  ],
+  "summary": "A single-player 3D platformer: at 17:59 the lift doors open onto a lava underworld where urgent documents fly out of the printer and approval stamps slam onto the only bridge. Choose between three colleagues — Pot-Bro (bouncing wok), Chair-Bro (belly-sliding on the wok) and Xiao Mo (decoy that draws fire) — each with a different playstyle.",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/huangxin-design/after-hours-hell-godot"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/ATy6wnr5QkF"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-36",
+  "collection": "aholo",
+  "rank": 36,
+  "title": "HideGen",
+  "team": "District 3 Bros",
+  "members": [
+   "Li Baoyan",
+   "Wu Zhuoyu",
+   "Shao Jincheng"
+  ],
+  "summary": "A multiplayer generative hide-and-seek game! Hiders define whatever object they want to become in a single sentence. Maps are never fixed — small details change every round to confuse the hunter. Invite friends to a room with up to one hunter and three hiders.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "http://ferriswill.cn:8088/"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/9rufw7Hz8fB"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-37",
+  "collection": "aholo",
+  "rank": 37,
+  "title": "Dreaming Into Bianjing",
+  "team": "Derekwai",
+  "members": [
+   "Derekwai"
+  ],
+  "summary": "A full 3D ink-wash roam through Along the River During the Qingming Festival: misty countryside, Bian River grain boats, Rainbow Bridge, camel caravan and city gate, riverside storyteller, Sun Yang restaurant — 25 3D objects all generated with Lux3D, freely explorable in the browser with Three.js.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://comp.huayanai.online/aholo/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/hyai-dev/bianjing-qingming"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/8atqafZkk1a"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-38",
+  "collection": "aholo",
+  "rank": 38,
+  "title": "RETRO FLIP",
+  "team": "wakkingames",
+  "members": [
+   "Koyo Wakimoto"
+  ],
+  "summary": "RETRO FLIP is a retro handheld shop simulator made with Aholo3D. Buy, test, repair and flip retro consoles — the consoles, CRT TVs, shelves and the player's rivals all use Aholo3D technology (image-to-3D, segmentation, rigging).",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://retroflip3d.wakkingames.com"
+   },
+   {
+    "label": "Social",
+    "url": "https://x.com/wakkin_bitcoin/status/2123344899336700324?a=CNNueoPEwgNJyOy4Mag&s=20"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-39",
+  "collection": "aholo",
+  "rank": 39,
+  "title": "The Nightmare of Responsibility",
+  "team": "Dreamindulting",
+  "members": [
+   "Badr Zejli",
+   "Moayad Mohammed Fagihi"
+  ],
+  "summary": "A short thriller narrative game: you wake on day 18 with one goal — get dressed and walk out the door. In the black-and-white nightmare of your bedroom, every tiny action becomes a story beat. Things keep spiralling out of control, drenched in tension, dread and unease. Relive the day's fears again and again in baffling, gruelling confrontations; fail and the day restarts, but what you learned stays.",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/zajalist/the-nightmare-of-responsibility"
+   },
+   {
+    "label": "Social",
+    "url": "https://www.youtube.com/watch?v=Vf0zHCt2ZtE"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-40",
+  "collection": "aholo",
+  "rank": 40,
+  "title": "Butter Side Up",
+  "team": "xPossible Studio",
+  "members": [
+   "ai jian"
+  ],
+  "summary": "A 3D mini-game where you help the toaster launch toast across a sunlit kitchen. You flip the toast mid-air and the game judges exactly two things: what it lands on, and whether the buttered side faces up. Science says it always lands butter-down — break the rule with breakfast.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://ai-jian.github.io/butter-side-up/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ai-jian/butter-side-up"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-41",
+  "collection": "aholo",
+  "rank": 41,
+  "title": "Does Buddha Play Tennis? (now: Please Receive, Benefactor; formerly: My Buddha Holds a Racket)",
+  "team": "One Shot Lab",
+  "members": [
+   "Ms. Zhang"
+  ],
+  "summary": "A classical-painting-style 3D tennis puzzle adventure adapted from My Buddha Holds a Racket: aim with the mouse and swing with space to strike the ball and trigger lotus, stone bell, mountain pattern and moon gate mechanisms in sequence through the Grotto Court, Cloud Path Terrace and Moon Terrace, finally turning the spirit ball into the moon as the 3D world folds into an original ink landscape scroll.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://zenballgame.jessyjang.com/"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/JessyJang1/zenballgame-submission"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/3sH6ii4yxXb"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-42",
+  "collection": "aholo",
+  "rank": 42,
+  "title": "Waterline: see a disaster reach your own",
+  "team": "Waterline",
+  "members": [
+   "Chukwuma Miracle"
+  ],
+  "summary": "A flood-impact simulator: pick a place and a storm (today's forecast / real flood replay / JRC river model / custom scenario) in a photoreal 3D city and watch floodwater climb real terrain hour by hour as buildings, roads, schools and clinics light up with the water level; Lux3D places cars, doors and people at true scale and guides you to high ground.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://waterline-ndor.onrender.com"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/onlyoneAlexia/waterline"
+   },
+   {
+    "label": "Social",
+    "url": "https://x.com/onlyonealexia/status/2123375175970521315?a=qBDFW-JnKiopV6-DxS8&s=46"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-43",
+  "collection": "aholo",
+  "rank": 43,
+  "title": "Dream of the Red Chamber on Paper",
+  "team": "L4notfound",
+  "members": [
+   "Li Jiamengyuan"
+  ],
+  "summary": "Themed on Baoyu's dream tour of the Land of Illusion, expanding the twelve maidens' verdict poems into twelve interactive pop-up e-books: the front shows a moment of their everyday life, and turning it around reveals their elusive fates. Guided by the NPC Fairy Disenchantment, players watch and interact as Baoyu.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/6dC3q1Zpk26"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-44",
+  "collection": "aholo",
+  "rank": 44,
+  "title": "New Progress in Excavating 21st-Century Settlement Sites",
+  "team": "Ameri's Sprint Hut",
+  "members": [
+   "Ameri"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-45",
+  "collection": "aholo",
+  "rank": 45,
+  "title": "Zero Domain — Gesture-Controlled Star Wars Game Design",
+  "team": "59888",
+  "members": [
+   "Pang Jiahao",
+   "Tang Junlong"
+  ],
+  "summary": "An indie space-battle game controlled purely by webcam hand gestures: AI vision replaces keyboard, mouse and VR, making hand pose the only command for your starship.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/2LeCyGRDiUr"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-46",
+  "collection": "aholo",
+  "rank": 46,
+  "title": "Lights on a Snowy Night: Heart-Connected Metaverse Hatsumode",
+  "team": "D1V LAB",
+  "members": [
+   "Diven"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-47",
+  "collection": "aholo",
+  "rank": 47,
+  "title": "A Pig at Gold Medal Farm",
+  "team": "Useless Use",
+  "members": [
+   "Chen Zhaoxuan"
+  ],
+  "summary": "A low-poly farm adventure where you play a little pig exploring Gold Medal Farm, with interactive spots such as the old mountain goat, a penalty-kick arena, tilled fields and feeding troughs — easy and relaxing.",
+  "links": [
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/AOgdeeg0Mrh"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-48",
+  "collection": "aholo",
+  "rank": 48,
+  "title": "Between the Curtains｜A Fantasy Interactive Narrative",
+  "team": "Keyi AIGC",
+  "members": [
+   "Wang Keyi"
+  ],
+  "summary": "A fantasy interactive piece leaning toward narrative, dedicated to a friend who left years ago. Wake in a bedroom washed in blue light, charge, pat and name a glowing orb, push the door into a corridor to collect glowing glass beads, encounter an underwater ring-toss machine, dice and a flip phone along the way, and reach the starlit finale.",
+  "links": [
+   {
+    "label": "Demo",
+    "url": "https://modelscope.cn/studios/tuanzi11/between-the-curtains"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/3CN5JTbWoHp"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-49",
+  "collection": "aholo",
+  "rank": 49,
+  "title": "Goal Moment 3D 2.0 — World-Model-Driven 3D Star Cards and Figurine Workshop",
+  "team": "Barca Bayern United",
+  "members": [
+   "Chai Xiaoxiang",
+   "Yang Keming"
+  ],
+  "summary": "No public material found online; project description unavailable.",
+  "links": [],
+  "hasPublic": false,
+  "editorPick": false,
+  "thumb": ""
+ },
+ {
+  "uid": "aholo-50",
+  "collection": "aholo",
+  "rank": 50,
+  "title": "Otherworld: Origin Beacon — A Multiplayer Competitive Game With Real-Time 3D Generation in the Core Loop",
+  "team": "NewNiuNew!",
+  "members": [
+   "ChanSiChan",
+   "Xu Gehao",
+   "Liu Shujie"
+  ],
+  "summary": "A UE5.8 multiplayer competitive game that puts real-time 3D generation into its core loop: four-player squads fight for the Dimensional Beacon at the centre of a floating city, sketch doodles by hand on the Dimensional Forge and electrify them into 3D weapons, and play LAN matches between two machines by entering a room code.",
+  "links": [
+   {
+    "label": "Code",
+    "url": "https://github.com/Chan10years/Lux3d-Hackathon"
+   },
+   {
+    "label": "Social",
+    "url": "https://xhslink.cn/o/3U7CjboqFUY"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false,
+  "thumb": ""
+ }
 ]

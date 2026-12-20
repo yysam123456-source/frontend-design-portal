@@ -200,6 +200,9 @@ for (const [id, cfg] of Object.entries(CURATED)) {
 }
 
 const colMeta = Object.fromEntries(worksIndex.collections.map((c) => [c.id, c]))
+/** Locally cached thumbnails win over remote originals; absolute URL for meta/JSON-LD */
+const absAsset = (p) => (p ? (/^https?:\/\//.test(p) || p.startsWith('/') ? p : `${SITE}/${p.replace(/^\/+/, '')}`) : '')
+const coverOf = (row) => (row.thumb !== undefined ? absAsset(row.thumb) : absAsset(row.cover ?? ''))
 
 // unified normalized view
 function normAstra(row) {
@@ -223,7 +226,7 @@ function normAstra(row) {
     posted: row.posted ?? '',
     views: row.views ?? 0,
     likes: row.likes ?? 0,
-    cover: row.cover ?? '',
+    cover: coverOf(row),
     stacks: (row.stack ?? []).map((s) => stackLabels.get(s) ?? s),
     tools: row.tools ?? [],
     forms: (row.shares ?? []).map((s) => s[0].toUpperCase() + s.slice(1)),
@@ -258,7 +261,7 @@ function normCurated(row, colId) {
     posted: '',
     views: null,
     likes: row.likes ?? null,
-    cover: row.cover || '',
+    cover: coverOf(row),
     stacks: row.tags ?? (row.stack ? [row.stack] : []),
     tools: [],
     forms,
@@ -510,7 +513,7 @@ const sitemapEntries = []
 <section class="hero">
   <div class="eyebrow">COLLECTION · CC0 1.0 · ${astraMeta.total.toLocaleString('en-US')} WORKS</div>
   <h1>Awesome GPT-6.3 Astra — Works Index</h1>
-  <p class="lede">2,896 works posted on X with GPT-6.3 Astra: 3D, audio/video, games, UI, agents, model comparisons and more. 378 of them ship a public demo, code repository, prompt or recipe — those have dedicated pages here. Data snapshot: ${esc(astraMeta.statsAt.slice(0, 10))} (upstream commit ${esc(astraMeta.commit.slice(0, 7))}). Licensed CC0 1.0; covers and videos stay on X's CDN.</p>
+  <p class="lede">2,896 works posted on X with GPT-6.3 Astra: 3D, audio/video, games, UI, agents, model comparisons and more. 378 of them ship a public demo, code repository, prompt or recipe — those have dedicated pages here. Data snapshot: ${esc(astraMeta.statsAt.slice(0, 10))} (upstream commit ${esc(astraMeta.commit.slice(0, 7))}). Licensed CC0 1.0; preview thumbnails are cached locally and original covers and videos stay on X.</p>
   <div class="wk-links"><a class="btn btn-primary" href="${galleryHref('astra:gpt-6-3-astra-launch-film')}">Open the gallery →</a><a class="btn" href="${esc(astraMeta.sourceUrl)}" target="_blank" rel="noopener noreferrer">Upstream repository ↗</a></div>
 </section>
 <section class="section"><h2>Categories (${astraMeta.categories.length})</h2><div class="wk-grid">${catCards}</div></section>

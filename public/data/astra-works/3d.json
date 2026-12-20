@@ -46,7 +46,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/xikhar-960467.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/xikhar-960467.webp"
  },
  {
   "id": "dimillian-361417",
@@ -88,7 +89,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/dimillian-361417.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dimillian-361417.webp"
  },
  {
   "id": "norio-871262",
@@ -138,7 +140,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/norio-871262.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/norio-871262.webp"
  },
  {
   "id": "sutro-baths-blender-6-3",
@@ -191,7 +194,8 @@
    "zh": "The author's X bio: “making models @openai”.",
    "en": "The author's X bio: “making models @openai”."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sutro-baths-blender-6-3.webp"
  },
  {
   "id": "adrianabelarde-414464",
@@ -233,7 +237,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/adrianabelarde-414464.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/adrianabelarde-414464.webp"
  },
  {
   "id": "studio-yebisu-597259",
@@ -289,7 +294,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/studio-yebisu-597259.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/studio-yebisu-597259.webp"
  },
  {
   "id": "khazix0918-996911",
@@ -331,7 +337,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/khazix0918-996911.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/khazix0918-996911.webp"
  },
  {
   "id": "krishnerkar-347304",
@@ -385,7 +392,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/krishnerkar-347304.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/krishnerkar-347304.webp"
  },
  {
   "id": "timtsuiai-221248",
@@ -426,7 +434,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/timtsuiai-221248.webp"
  },
  {
   "id": "realfrankwilder-252957",
@@ -471,7 +480,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/realfrankwilder-252957.webp"
  },
  {
   "id": "korodesign-348974",
@@ -522,7 +532,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/korodesign-348974.webp"
  },
  {
   "id": "randallsimx-139771",
@@ -571,7 +582,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/randallsimx-139771.webp"
  },
  {
   "id": "ann-nnng-504109",
@@ -616,7 +628,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ann-nnng-504109.webp"
  },
  {
   "id": "dav-aric-588854",
@@ -669,7 +682,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dav-aric-588854.webp"
  },
  {
   "id": "op7418-436112",
@@ -710,7 +724,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/op7418-436112.webp"
  },
  {
   "id": "0xcortexl-176239",
@@ -762,7 +777,8 @@
    "zh": "Shared by @0xCortexl; someone else made it.",
    "en": "Shared by @0xCortexl; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xcortexl-176239.webp"
  },
  {
   "id": "odinlovis-125216",
@@ -819,7 +835,8 @@
   "prompt": "turn research papers on how clouds scatter light into a WebGL library you can fly through.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/odinlovis-125216.webp"
  },
  {
   "id": "creatine-cycle-849321",
@@ -859,7 +876,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/creatine-cycle-849321.webp"
  },
  {
   "id": "chrisgpt-653095",
@@ -912,7 +930,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chrisgpt-653095.webp"
  },
  {
   "id": "luminabench-533381",
@@ -946,7 +965,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/luminabench-533381.webp"
  },
  {
   "id": "pradeepxkapoor-401645",
@@ -995,7 +1015,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pradeepxkapoor-401645.webp"
  },
  {
   "id": "nawafai-922799",
@@ -1046,7 +1067,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nawafai-922799.webp"
  },
  {
   "id": "prasenx-052441",
@@ -1099,7 +1121,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/prasenx-052441.webp"
  },
  {
   "id": "jaydendavisnc-618921",
@@ -1133,7 +1156,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jaydendavisnc-618921.webp"
  },
  {
   "id": "norio-956167",
@@ -1178,7 +1202,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/norio-956167.webp"
  },
  {
   "id": "chetanankola-847505",
@@ -1225,7 +1250,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chetanankola-847505.webp"
  },
  {
   "id": "oiioii-ai-053253",
@@ -1266,7 +1292,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/oiioii-ai-053253.webp"
  },
  {
   "id": "paris-metro-simulator",
@@ -1320,7 +1347,8 @@
    "zh": "The author's X bio: “Developer Experience, Codex @OpenAI”.",
    "en": "The author's X bio: “Developer Experience, Codex @OpenAI”."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/paris-metro-simulator.webp"
  },
  {
   "id": "chatgpt-liberty-967496",
@@ -1354,7 +1382,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chatgpt-liberty-967496.webp"
  },
  {
   "id": "higgsfield-ai-537058",
@@ -1399,7 +1428,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-537058.webp"
  },
  {
   "id": "creatine-cycle-786878",
@@ -1439,7 +1469,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/creatine-cycle-786878.webp"
  },
  {
   "id": "pter-669562",
@@ -1480,7 +1511,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pter-669562.webp"
  },
  {
   "id": "octoberry-734966",
@@ -1525,7 +1557,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/octoberry-734966.webp"
  },
  {
   "id": "norio-016086",
@@ -1575,7 +1608,8 @@
   "prompt": "Using Three.js, with HDR-capable global illumination (indirect light and bounce light)…",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/norio-016086.webp"
  },
  {
   "id": "chandraiyengar9-454296",
@@ -1620,7 +1654,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chandraiyengar9-454296.webp"
  },
  {
   "id": "bei351009016-586004",
@@ -1675,7 +1710,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/bei351009016-586004.webp"
  },
  {
   "id": "higgsfield-ai-879553",
@@ -1724,7 +1760,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-879553.webp"
  },
  {
   "id": "delroy715-625329",
@@ -1780,7 +1817,8 @@
   "prompt": "I'm a history student fascinated by how the Old Summer Palace looked before it was destroyed. Use Astra 6.3's abilities to generate a video of it.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/delroy715-625329.webp"
  },
  {
   "id": "ryolu-083708",
@@ -1829,7 +1867,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ryolu-083708.webp"
  },
  {
   "id": "khazix0918-662964",
@@ -1874,7 +1913,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/khazix0918-662964.webp"
  },
  {
   "id": "tewy-153961",
@@ -1915,7 +1955,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tewy-153961.webp"
  },
  {
   "id": "bhavani-00007-252528",
@@ -1960,7 +2001,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/bhavani-00007-252528.webp"
  },
  {
   "id": "tillythecoder-818506",
@@ -1994,7 +2036,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tillythecoder-818506.webp"
  },
  {
   "id": "onemu-lab-204864",
@@ -2036,7 +2079,8 @@
   "prompt": "Create the world of Star Wars.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/onemu-lab-204864.webp"
  },
  {
   "id": "lucian-03-832693",
@@ -2095,7 +2139,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lucian-03-832693.webp"
  },
  {
   "id": "mizugame-22-888407",
@@ -2144,7 +2189,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mizugame-22-888407.webp"
  },
  {
   "id": "thtbee-051797",
@@ -2193,7 +2239,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thtbee-051797.webp"
  },
  {
   "id": "nemumusitocha-445485",
@@ -2234,7 +2281,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nemumusitocha-445485.webp"
  },
  {
   "id": "bosunatiklama-283053",
@@ -2275,7 +2323,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/bosunatiklama-283053.webp"
  },
  {
   "id": "dummerspast39-563053",
@@ -2316,7 +2365,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dummerspast39-563053.webp"
  },
  {
   "id": "lumitri-x-352199",
@@ -2369,7 +2419,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": ""
  },
  {
   "id": "0xcortexl-655173",
@@ -2417,7 +2468,8 @@
    "zh": "Shared by @0xCortexl; someone else made it.",
    "en": "Shared by @0xCortexl; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xcortexl-655173.webp"
  },
  {
   "id": "samrags-692490",
@@ -2462,7 +2514,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/samrags-692490.webp"
  },
  {
   "id": "alin-zone-419696",
@@ -2507,7 +2560,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alin-zone-419696.webp"
  },
  {
   "id": "pragyamisra-592683",
@@ -2557,7 +2611,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pragyamisra-592683.webp"
  },
  {
   "id": "kaushalapexa-911166",
@@ -2603,7 +2658,8 @@
   "prompt": "Turn it into a cinematic walkthrough with smooth camera movements.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kaushalapexa-911166.webp"
  },
  {
   "id": "senyorfont-415921",
@@ -2648,7 +2704,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/senyorfont-415921.webp"
  },
  {
   "id": "fuckscales-840745",
@@ -2703,7 +2760,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/fuckscales-840745.webp"
  },
  {
   "id": "prasenx-498354",
@@ -2756,7 +2814,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/prasenx-498354.webp"
  },
  {
   "id": "az1992albert-557471",
@@ -2797,7 +2856,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/az1992albert-557471.webp"
  },
  {
   "id": "lanshu-085869",
@@ -2838,7 +2898,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lanshu-085869.webp"
  },
  {
   "id": "finiyang-133750",
@@ -2874,7 +2935,8 @@
   "note": null,
   "vs": [
    "Gemini 4"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/finiyang-133750.webp"
  },
  {
   "id": "dereknee-175783",
@@ -2947,7 +3009,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dereknee-175783.webp"
  },
  {
   "id": "aimevzulari-188855",
@@ -3000,7 +3063,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aimevzulari-188855.webp"
  },
  {
   "id": "stargridcompass-403707",
@@ -3041,7 +3105,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/stargridcompass-403707.webp"
  },
  {
   "id": "ronrauwerda-354869",
@@ -3082,7 +3147,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ronrauwerda-354869.webp"
  },
  {
   "id": "akionionio-392026",
@@ -3127,7 +3193,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/akionionio-392026.webp"
  },
  {
   "id": "kanaworks-ai-917060",
@@ -3176,7 +3243,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kanaworks-ai-917060.webp"
  },
  {
   "id": "higgsfield-ai-919880",
@@ -3228,7 +3296,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-919880.webp"
  },
  {
   "id": "hemi3ai-370462",
@@ -3281,7 +3350,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hemi3ai-370462.webp"
  },
  {
   "id": "ivanfioravanti-591154",
@@ -3327,7 +3397,8 @@
   "prompt": "make the most realistic water scene it could, in WebGPU, with a floating camera.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ivanfioravanti-591154.webp"
  },
  {
   "id": "studio-yebisu-522832",
@@ -3385,7 +3456,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/studio-yebisu-522832.webp"
  },
  {
   "id": "spac89-330979",
@@ -3434,7 +3506,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/spac89-330979.webp"
  },
  {
   "id": "notjazii-460956",
@@ -3479,7 +3552,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/notjazii-460956.webp"
  },
  {
   "id": "robindenmark-306429",
@@ -3532,7 +3606,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/robindenmark-306429.webp"
  },
  {
   "id": "liuhua-400302",
@@ -3566,7 +3641,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/liuhua-400302.webp"
  },
  {
   "id": "hajimetwi3-844483",
@@ -3615,7 +3691,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hajimetwi3-844483.webp"
  },
  {
   "id": "higgsfield-ai-700403",
@@ -3657,7 +3734,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-700403.webp"
  },
  {
   "id": "higgsfield-ai-560344",
@@ -3708,7 +3786,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-560344.webp"
  },
  {
   "id": "martin-casado-778818",
@@ -3754,7 +3833,8 @@
   "prompt": "Just using public search reconstruct Serenity from Firefly",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/martin-casado-778818.webp"
  },
  {
   "id": "stefan-3d-ai-698654",
@@ -3813,7 +3893,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/stefan-3d-ai-698654.webp"
  },
  {
   "id": "laopai1990-183579",
@@ -3854,7 +3935,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/laopai1990-183579.webp"
  },
  {
   "id": "hectorvfx-807451",
@@ -3907,7 +3989,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hectorvfx-807451.webp"
  },
  {
   "id": "sankakuten91256-455063",
@@ -3958,7 +4041,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sankakuten91256-455063.webp"
  },
  {
   "id": "doublenickk-193652",
@@ -4006,7 +4090,8 @@
    "zh": "Shared by @doublenickk; someone else made it.",
    "en": "Shared by @doublenickk; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/doublenickk-193652.webp"
  },
  {
   "id": "argofowl-919803",
@@ -4051,7 +4136,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/argofowl-919803.webp"
  },
  {
   "id": "mulight-537478",
@@ -4107,7 +4193,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mulight-537478.webp"
  },
  {
   "id": "nachat-dayo-300210",
@@ -4152,7 +4239,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nachat-dayo-300210.webp"
  },
  {
   "id": "hamidoai1-147030",
@@ -4193,7 +4281,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hamidoai1-147030.webp"
  },
  {
   "id": "vib3coded-295856",
@@ -4238,7 +4327,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vib3coded-295856.webp"
  },
  {
   "id": "lanzhiai-340971",
@@ -4285,7 +4375,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lanzhiai-340971.webp"
  },
  {
   "id": "n1njacodex-582452",
@@ -4340,7 +4431,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/n1njacodex-582452.webp"
  },
  {
   "id": "dimillian-813405",
@@ -4374,7 +4466,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dimillian-813405.webp"
  },
  {
   "id": "teddyaisi-653569",
@@ -4425,7 +4518,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/teddyaisi-653569.webp"
  },
  {
   "id": "ebzzhu66666-850521",
@@ -4478,7 +4572,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ebzzhu66666-850521.webp"
  },
  {
   "id": "zane-os-416823",
@@ -4522,7 +4617,8 @@
    "zh": "Shared by @zane_os; someone else made it.",
    "en": "Shared by @zane_os; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zane-os-416823.webp"
  },
  {
   "id": "hiyouwhatsapp-679082",
@@ -4567,7 +4663,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hiyouwhatsapp-679082.webp"
  },
  {
   "id": "chrisgpt-964531",
@@ -4612,7 +4709,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chrisgpt-964531.webp"
  },
  {
   "id": "chrisgpt-046484",
@@ -4657,7 +4755,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chrisgpt-046484.webp"
  },
  {
   "id": "ufo2002616-723617",
@@ -4693,7 +4792,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/ufo2002616-723617.webp"
  },
  {
   "id": "ufo2002616-677547",
@@ -4729,7 +4829,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/ufo2002616-677547.webp"
  },
  {
   "id": "studio-yebisu-966642",
@@ -4769,7 +4870,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/studio-yebisu-966642.webp"
  },
  {
   "id": "rewind02-877584",
@@ -4809,7 +4911,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rewind02-877584.webp"
  },
  {
   "id": "gavinpurcell-409349",
@@ -4854,7 +4957,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gavinpurcell-409349.webp"
  },
  {
   "id": "ayu-ai-0912-430004",
@@ -4895,7 +4999,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ayu-ai-0912-430004.webp"
  },
  {
   "id": "thtbee-949632",
@@ -4940,7 +5045,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thtbee-949632.webp"
  },
  {
   "id": "tripoai-132984",
@@ -4991,7 +5097,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tripoai-132984.webp"
  },
  {
   "id": "paukraft-262241",
@@ -5038,7 +5145,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/paukraft-262241.webp"
  },
  {
   "id": "vib3coded-906856",
@@ -5079,7 +5187,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vib3coded-906856.webp"
  },
  {
   "id": "mustafaergisi-492186",
@@ -5120,7 +5229,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mustafaergisi-492186.webp"
  },
  {
   "id": "dr-singularity-716048",
@@ -5165,7 +5275,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dr-singularity-716048.webp"
  },
  {
   "id": "op7418-841943",
@@ -5206,7 +5317,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/op7418-841943.webp"
  },
  {
   "id": "stevenqian-992693",
@@ -5259,7 +5371,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/stevenqian-992693.webp"
  },
  {
   "id": "veniceai-384133",
@@ -5300,7 +5413,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/veniceai-384133.webp"
  },
  {
   "id": "gould0100-875682",
@@ -5353,7 +5467,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gould0100-875682.webp"
  },
  {
   "id": "envoldev-032735",
@@ -5401,7 +5516,8 @@
   "vs": [
    "Claude Fable",
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/envoldev-032735.webp"
  },
  {
   "id": "lanshu-017433",
@@ -5450,7 +5566,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lanshu-017433.webp"
  },
  {
   "id": "veniceai-145282",
@@ -5495,7 +5612,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/veniceai-145282.webp"
  },
  {
   "id": "pourteaux-180040",
@@ -5540,7 +5658,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pourteaux-180040.webp"
  },
  {
   "id": "pettuswx-528944",
@@ -5581,7 +5700,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pettuswx-528944.webp"
  },
  {
   "id": "zuhayeer-448635",
@@ -5626,7 +5746,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zuhayeer-448635.webp"
  },
  {
   "id": "charliejhills-217715",
@@ -5671,7 +5792,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/charliejhills-217715.webp"
  },
  {
   "id": "andrewginns-763656",
@@ -5720,7 +5842,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/andrewginns-763656.webp"
  },
  {
   "id": "kanaworks-ai-772865",
@@ -5775,7 +5898,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kanaworks-ai-772865.webp"
  },
  {
   "id": "leodev-075333",
@@ -5828,7 +5952,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leodev-075333.webp"
  },
  {
   "id": "marcileneo61550-145356",
@@ -5881,7 +6006,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/marcileneo61550-145356.webp"
  },
  {
   "id": "veniceai-150443",
@@ -5926,7 +6052,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/veniceai-150443.webp"
  },
  {
   "id": "haleeeemahh-179233",
@@ -5967,7 +6094,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/haleeeemahh-179233.webp"
  },
  {
   "id": "estebandiba-178256",
@@ -6016,7 +6144,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/estebandiba-178256.webp"
  },
  {
   "id": "kanaworks-ai-565228",
@@ -6069,7 +6198,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kanaworks-ai-565228.webp"
  },
  {
   "id": "notjazii-787129",
@@ -6118,7 +6248,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/notjazii-787129.webp"
  },
  {
   "id": "alxdos-412811",
@@ -6163,7 +6294,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alxdos-412811.webp"
  },
  {
   "id": "mattstr10050461-008753",
@@ -6210,7 +6342,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mattstr10050461-008753.webp"
  },
  {
   "id": "jetbrains-334235",
@@ -6264,7 +6397,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jetbrains-334235.webp"
  },
  {
   "id": "tedspare-050444",
@@ -6298,7 +6432,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tedspare-050444.webp"
  },
  {
   "id": "wanxubo-786894",
@@ -6332,7 +6467,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": ""
  },
  {
   "id": "densitylucky-818924",
@@ -6366,7 +6502,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-818924.webp"
  },
  {
   "id": "higgsfield-ai-700214",
@@ -6411,7 +6548,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-700214.webp"
  },
  {
   "id": "norio-520539",
@@ -6456,7 +6594,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/norio-520539.webp"
  },
  {
   "id": "aigeboku-611876",
@@ -6505,7 +6644,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aigeboku-611876.webp"
  },
  {
   "id": "layton-gott-786527",
@@ -6550,7 +6690,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/layton-gott-786527.webp"
  },
  {
   "id": "since1795-994023",
@@ -6598,7 +6739,8 @@
    "zh": "Shared by @since1795; someone else made it.",
    "en": "Shared by @since1795; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/since1795-994023.webp"
  },
  {
   "id": "adilinthewild-717117",
@@ -6649,7 +6791,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/adilinthewild-717117.webp"
  },
  {
   "id": "notjazii-443802",
@@ -6703,7 +6846,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": ""
  },
  {
   "id": "realestatetrent-132587",
@@ -6737,7 +6881,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/realestatetrent-132587.webp"
  },
  {
   "id": "maxifirtman-799453",
@@ -6778,7 +6923,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/maxifirtman-799453.webp"
  },
  {
   "id": "skcatstudio-832020",
@@ -6825,7 +6971,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/skcatstudio-832020.webp"
  },
  {
   "id": "minoaimino-544374",
@@ -6867,7 +7014,8 @@
   "prompt": "Build a Japanese town I can walk through.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/minoaimino-544374.webp"
  },
  {
   "id": "higgsfield-ai-076718",
@@ -6912,7 +7060,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-076718.webp"
  },
  {
   "id": "hemi3ai-573418",
@@ -6967,7 +7116,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hemi3ai-573418.webp"
  },
  {
   "id": "zstmfhy-254348",
@@ -7020,7 +7170,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zstmfhy-254348.webp"
  },
  {
   "id": "notjazii-399324",
@@ -7061,7 +7212,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/notjazii-399324.webp"
  },
  {
   "id": "hajimetwi3-981154",
@@ -7114,7 +7266,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hajimetwi3-981154.webp"
  },
  {
   "id": "rewind02-531664",
@@ -7172,7 +7325,8 @@
   "prompt": "inspect the whole body from different angles, zoom into each part and list anything odd",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rewind02-531664.webp"
  },
  {
   "id": "izharhussan53-786950",
@@ -7213,7 +7367,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/izharhussan53-786950.webp"
  },
  {
   "id": "vib3coded-514657",
@@ -7254,7 +7409,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vib3coded-514657.webp"
  },
  {
   "id": "reinhart0413-842029",
@@ -7297,7 +7453,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/reinhart0413-842029.webp"
  },
  {
   "id": "noirconseil-600903",
@@ -7340,7 +7497,8 @@
   "note": null,
   "vs": [
    "Claude Fable"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/noirconseil-600903.webp"
  },
  {
   "id": "danikkk-wqs-127208",
@@ -7393,7 +7551,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/danikkk-wqs-127208.webp"
  },
  {
   "id": "masahirochaen-025589",
@@ -7447,7 +7606,8 @@
   "prompt": "\"Reproduce it.\" \"Keep refining it until it looks photorealistic.\"",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/masahirochaen-025589.webp"
  },
  {
   "id": "rezait00-792514",
@@ -7494,7 +7654,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rezait00-792514.webp"
  },
  {
   "id": "gadi-neelesh-917237",
@@ -7528,7 +7689,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gadi-neelesh-917237.webp"
  },
  {
   "id": "mmaxfan-227372",
@@ -7578,7 +7740,8 @@
    "zh": "Shared by @MMaxFan; someone else made it.",
    "en": "Shared by @MMaxFan; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mmaxfan-227372.webp"
  },
  {
   "id": "universeice-662109",
@@ -7627,7 +7790,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/universeice-662109.webp"
  },
  {
   "id": "ohmahahm-597351",
@@ -7680,7 +7844,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ohmahahm-597351.webp"
  },
  {
   "id": "eianlu-633532",
@@ -7735,7 +7900,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/eianlu-633532.webp"
  },
  {
   "id": "eliott-mogenet-310793",
@@ -7780,7 +7946,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/eliott-mogenet-310793.webp"
  },
  {
   "id": "j4kcdq-026558",
@@ -7814,7 +7981,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/j4kcdq-026558.webp"
  },
  {
   "id": "ai-masaou-828499",
@@ -7864,7 +8032,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ai-masaou-828499.webp"
  },
  {
   "id": "theozguratillay-288838",
@@ -7913,7 +8082,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/theozguratillay-288838.webp"
  },
  {
   "id": "liuhua-663524",
@@ -7953,7 +8123,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/liuhua-663524.webp"
  },
  {
   "id": "maidaboii-532981",
@@ -7987,7 +8158,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/maidaboii-532981.webp"
  },
  {
   "id": "yildizdikme-057476",
@@ -8032,7 +8204,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/yildizdikme-057476.webp"
  },
  {
   "id": "lifeofc-724851",
@@ -8081,7 +8254,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lifeofc-724851.webp"
  },
  {
   "id": "alfincodes-102496",
@@ -8130,7 +8304,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alfincodes-102496.webp"
  },
  {
   "id": "kevin-t-ngo-820360",
@@ -8182,7 +8357,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kevin-t-ngo-820360.webp"
  },
  {
   "id": "blendibyl-062794",
@@ -8223,7 +8399,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/blendibyl-062794.webp"
  },
  {
   "id": "lucian-03-730286",
@@ -8277,7 +8454,8 @@
   "prompt": "Three.js로 네가 가장 자신 있는 걸 만들어봐.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lucian-03-730286.webp"
  },
  {
   "id": "nicekate8888-793036",
@@ -8330,7 +8508,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nicekate8888-793036.webp"
  },
  {
   "id": "jurilog-075595",
@@ -8385,7 +8564,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jurilog-075595.webp"
  },
  {
   "id": "zhusenze-xyz-858802",
@@ -8444,7 +8624,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zhusenze-xyz-858802.webp"
  },
  {
   "id": "trentct-420682",
@@ -8498,7 +8679,8 @@
   "prompt": "Free the image from its video-game look and push it toward real photography. Work out for yourself how to make the scene more real.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/trentct-420682.webp"
  },
  {
   "id": "leviwoyun-994372",
@@ -8547,7 +8729,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leviwoyun-994372.webp"
  },
  {
   "id": "neetman3-045983",
@@ -8581,7 +8764,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/neetman3-045983.webp"
  },
  {
   "id": "alin-zone-718207",
@@ -8626,7 +8810,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alin-zone-718207.webp"
  },
  {
   "id": "pr0mptcat-431079",
@@ -8677,7 +8862,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pr0mptcat-431079.webp"
  },
  {
   "id": "ufo2002616-261344",
@@ -8718,7 +8904,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ufo2002616-261344.webp"
  },
  {
   "id": "thegreatest-sv-404408",
@@ -8772,7 +8959,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thegreatest-sv-404408.webp"
  },
  {
   "id": "krishnabuildsai-636147",
@@ -8817,7 +9005,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/krishnabuildsai-636147.webp"
  },
  {
   "id": "mvkaran-312826",
@@ -8866,7 +9055,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mvkaran-312826.webp"
  },
  {
   "id": "thtbee-016084",
@@ -8911,7 +9101,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thtbee-016084.webp"
  },
  {
   "id": "maxt3chno-635400",
@@ -8963,7 +9154,8 @@
   "vs": [
    "Opus 5.5",
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/maxt3chno-635400.webp"
  },
  {
   "id": "mdm420xx-024116",
@@ -8997,7 +9189,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mdm420xx-024116.webp"
  },
  {
   "id": "lucian-03-494890",
@@ -9051,7 +9244,8 @@
   "prompt": "three.js로 진짜 실사 맥북 M6 Pro 광고처럼,\n맥북이 닫혀 있다가 펼쳐지고 부팅되고 실행되는\n3D 모션그래픽 HTML로",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lucian-03-494890.webp"
  },
  {
   "id": "papertoplay-598800",
@@ -9085,7 +9279,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/papertoplay-598800.webp"
  },
  {
   "id": "mylesbaim-751797",
@@ -9126,7 +9321,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mylesbaim-751797.webp"
  },
  {
   "id": "akshikaw-886272",
@@ -9160,7 +9356,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/akshikaw-886272.webp"
  },
  {
   "id": "artisan-honest-070787",
@@ -9194,7 +9391,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/artisan-honest-070787.webp"
  },
  {
   "id": "nft-chen-144816",
@@ -9228,7 +9426,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nft-chen-144816.webp"
  },
  {
   "id": "fabriciocarraro-054874",
@@ -9281,7 +9480,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/fabriciocarraro-054874.webp"
  },
  {
   "id": "doomdave-424718",
@@ -9331,7 +9531,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/doomdave-424718.webp"
  },
  {
   "id": "dorianxxbt-524170",
@@ -9380,7 +9581,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dorianxxbt-524170.webp"
  },
  {
   "id": "mvkaran-871139",
@@ -9425,7 +9627,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mvkaran-871139.webp"
  },
  {
   "id": "abyzonn-536831",
@@ -9462,7 +9665,8 @@
    "zh": "Shared by @Abyzonn; someone else made it.",
    "en": "Shared by @Abyzonn; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/abyzonn-536831.webp"
  },
  {
   "id": "mentor-239493",
@@ -9502,7 +9706,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mentor-239493.webp"
  },
  {
   "id": "lemomo-ai-948433",
@@ -9555,7 +9760,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lemomo-ai-948433.webp"
  },
  {
   "id": "zyphorrl-921551",
@@ -9589,7 +9795,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zyphorrl-921551.webp"
  },
  {
   "id": "qingzhoucloud-852788",
@@ -9623,7 +9830,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-852788.webp"
  },
  {
   "id": "zrymiller-663107",
@@ -9672,7 +9880,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zrymiller-663107.webp"
  },
  {
   "id": "haileyailabs-505923",
@@ -9713,7 +9922,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/haileyailabs-505923.webp"
  },
  {
   "id": "lucian-03-819034",
@@ -9766,7 +9976,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lucian-03-819034.webp"
  },
  {
   "id": "afrop-afr-229668",
@@ -9816,7 +10027,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/afrop-afr-229668.webp"
  },
  {
   "id": "hemi3ai-058565",
@@ -9865,7 +10077,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hemi3ai-058565.webp"
  },
  {
   "id": "jyouryuusui-638695",
@@ -9911,7 +10124,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jyouryuusui-638695.webp"
  },
  {
   "id": "liyue-ai-921218",
@@ -9945,7 +10159,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/liyue-ai-921218.webp"
  },
  {
   "id": "rezait00-700094",
@@ -9986,7 +10201,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rezait00-700094.webp"
  },
  {
   "id": "earl-med-tw-989453",
@@ -10027,7 +10243,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/earl-med-tw-989453.webp"
  },
  {
   "id": "sahilpanhotra-117595",
@@ -10068,7 +10285,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sahilpanhotra-117595.webp"
  },
  {
   "id": "joemianosf-365339",
@@ -10109,7 +10327,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/joemianosf-365339.webp"
  },
  {
   "id": "adilinthewild-401053",
@@ -10154,7 +10373,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/adilinthewild-401053.webp"
  },
  {
   "id": "painn-x-289810",
@@ -10195,7 +10415,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/painn-x-289810.webp"
  },
  {
   "id": "n1njacodex-290747",
@@ -10236,7 +10457,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/n1njacodex-290747.webp"
  },
  {
   "id": "nayuengin-100494",
@@ -10281,7 +10503,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nayuengin-100494.webp"
  },
  {
   "id": "finiyang-940443",
@@ -10322,7 +10545,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-940443.webp"
  },
  {
   "id": "npceo-225234",
@@ -10356,7 +10580,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/npceo-225234.webp"
  },
  {
   "id": "tomiyasu16-745268",
@@ -10402,7 +10627,8 @@
   "prompt": "Realistically recreate the Battle of Sekigahara in 3D.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tomiyasu16-745268.webp"
  },
  {
   "id": "ohmahahm-224214",
@@ -10436,7 +10662,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ohmahahm-224214.webp"
  },
  {
   "id": "zavrenn-521898",
@@ -10491,7 +10718,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zavrenn-521898.webp"
  },
  {
   "id": "higgsfield-ai-610236",
@@ -10531,7 +10759,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/higgsfield-ai-610236.webp"
  },
  {
   "id": "sahilpanhotra-925516",
@@ -10565,7 +10794,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sahilpanhotra-925516.webp"
  },
  {
   "id": "superalesha-573447",
@@ -10620,7 +10850,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/superalesha-573447.webp"
  },
  {
   "id": "jackson77li-674217",
@@ -10669,7 +10900,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jackson77li-674217.webp"
  },
  {
   "id": "andreysuperior-036866",
@@ -10714,7 +10946,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/andreysuperior-036866.webp"
  },
  {
   "id": "amypretzel-427815",
@@ -10755,7 +10988,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/amypretzel-427815.webp"
  },
  {
   "id": "dave392750-368783",
@@ -10806,7 +11040,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dave392750-368783.webp"
  },
  {
   "id": "vib3coded-072526",
@@ -10847,7 +11082,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vib3coded-072526.webp"
  },
  {
   "id": "alina-aalx-406069",
@@ -10892,7 +11128,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alina-aalx-406069.webp"
  },
  {
   "id": "michaelzsguo-587722",
@@ -10951,7 +11188,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/michaelzsguo-587722.webp"
  },
  {
   "id": "leodev-421025",
@@ -11000,7 +11238,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leodev-421025.webp"
  },
  {
   "id": "justin1219666-491426",
@@ -11045,7 +11284,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/justin1219666-491426.webp"
  },
  {
   "id": "hajimetwi3-964619",
@@ -11101,7 +11341,8 @@
   "prompt": "Make something that conveys the awe of it to the fullest!!",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hajimetwi3-964619.webp"
  },
  {
   "id": "himupreti-526423",
@@ -11150,7 +11391,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/himupreti-526423.webp"
  },
  {
   "id": "hajimetwi3-308997",
@@ -11207,7 +11449,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hajimetwi3-308997.webp"
  },
  {
   "id": "harshithlucky3-338879",
@@ -11248,7 +11491,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/harshithlucky3-338879.webp"
  },
  {
   "id": "linlin454136-939077",
@@ -11303,7 +11547,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/linlin454136-939077.webp"
  },
  {
   "id": "nft-chen-811787",
@@ -11337,7 +11582,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nft-chen-811787.webp"
  },
  {
   "id": "n1njacodex-174136",
@@ -11378,7 +11624,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/n1njacodex-174136.webp"
  },
  {
   "id": "ezheng66099-158174",
@@ -11435,7 +11682,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ezheng66099-158174.webp"
  },
  {
   "id": "safinazelhadry-638582",
@@ -11480,7 +11728,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/safinazelhadry-638582.webp"
  },
  {
   "id": "maxt3chno-433486",
@@ -11522,7 +11771,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/maxt3chno-433486.webp"
  },
  {
   "id": "zdz4vr-301715",
@@ -11563,7 +11813,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zdz4vr-301715.webp"
  },
  {
   "id": "skynet-tiantian-044427",
@@ -11617,7 +11868,8 @@
   "prompt": "Simulate drone aerial footage of the Great Wall after snowfall using Blender — shock me and leave me speechless.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/skynet-tiantian-044427.webp"
  },
  {
   "id": "argofowl-246978",
@@ -11658,7 +11910,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/argofowl-246978.webp"
  },
  {
   "id": "aprilzz423-354217",
@@ -11709,7 +11962,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aprilzz423-354217.webp"
  },
  {
   "id": "anikacodes-682072",
@@ -11749,7 +12003,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/anikacodes-682072.webp"
  },
  {
   "id": "virgilerietsch-967729",
@@ -11800,7 +12055,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/virgilerietsch-967729.webp"
  },
  {
   "id": "xrxlukepark-784640",
@@ -11847,7 +12103,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/xrxlukepark-784640.webp"
  },
  {
   "id": "thexsami-245705",
@@ -11905,7 +12162,8 @@
   "prompt": "show me what love looks like without words",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thexsami-245705.webp"
  },
  {
   "id": "victornunez-109859",
@@ -11952,7 +12210,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/victornunez-109859.webp"
  },
  {
   "id": "tabrodi-833108",
@@ -11986,7 +12245,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tabrodi-833108.webp"
  },
  {
   "id": "lionman888888-499639",
@@ -12043,7 +12303,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lionman888888-499639.webp"
  },
  {
   "id": "anikacodes-753782",
@@ -12094,7 +12355,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/anikacodes-753782.webp"
  },
  {
   "id": "0xjokker-778121",
@@ -12139,7 +12401,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xjokker-778121.webp"
  },
  {
   "id": "0xorionvega-408827",
@@ -12175,7 +12438,8 @@
   "note": null,
   "vs": [
    "Opus 5.6"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/0xorionvega-408827.webp"
  },
  {
   "id": "dwhitedesign-700018",
@@ -12216,7 +12480,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dwhitedesign-700018.webp"
  },
  {
   "id": "pixverse-555994",
@@ -12262,7 +12527,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pixverse-555994.webp"
  },
  {
   "id": "princess414141-238722",
@@ -12296,7 +12562,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/princess414141-238722.webp"
  },
  {
   "id": "sakatayasha-120295",
@@ -12345,7 +12612,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sakatayasha-120295.webp"
  },
  {
   "id": "finiyang-016167",
@@ -12392,7 +12660,8 @@
   "note": null,
   "vs": [
    "Claude Fable"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/finiyang-016167.webp"
  },
  {
   "id": "thebuggeddev-682219",
@@ -12433,7 +12702,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thebuggeddev-682219.webp"
  },
  {
   "id": "qingzhoucloud-717438",
@@ -12486,7 +12756,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-717438.webp"
  },
  {
   "id": "sahilpanhotra-051558",
@@ -12531,7 +12802,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sahilpanhotra-051558.webp"
  },
  {
   "id": "half-of-snow-811761",
@@ -12578,7 +12850,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/half-of-snow-811761.webp"
  },
  {
   "id": "rainandust-835011",
@@ -12627,7 +12900,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rainandust-835011.webp"
  },
  {
   "id": "cfenghub-362688",
@@ -12676,7 +12950,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cfenghub-362688.webp"
  },
  {
   "id": "smalkalbani-933078",
@@ -12717,7 +12992,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/smalkalbani-933078.webp"
  },
  {
   "id": "kanaworks-ai-950264",
@@ -12762,7 +13038,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kanaworks-ai-950264.webp"
  },
  {
   "id": "irs-mcvr-754171",
@@ -12802,7 +13079,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/irs-mcvr-754171.webp"
  },
  {
   "id": "cfenghub-919373",
@@ -12854,7 +13132,8 @@
    "zh": "Shared by @cfenghub; someone else made it.",
    "en": "Shared by @cfenghub; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cfenghub-919373.webp"
  },
  {
   "id": "leviwoyun-836545",
@@ -12903,7 +13182,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leviwoyun-836545.webp"
  },
  {
   "id": "shenfanlaogou-771177",
@@ -12948,7 +13228,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/shenfanlaogou-771177.webp"
  },
  {
   "id": "keviduk-215265",
@@ -12988,7 +13269,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/keviduk-215265.webp"
  },
  {
   "id": "cfenghub-082536",
@@ -13040,7 +13322,8 @@
    "zh": "Shared by @cfenghub; someone else made it.",
    "en": "Shared by @cfenghub; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cfenghub-082536.webp"
  },
  {
   "id": "hm0429-842362",
@@ -13074,7 +13357,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hm0429-842362.webp"
  },
  {
   "id": "densitylucky-340545",
@@ -13119,7 +13403,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-340545.webp"
  },
  {
   "id": "andreysuperior-905929",
@@ -13168,7 +13453,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/andreysuperior-905929.webp"
  },
  {
   "id": "mulight-195180",
@@ -13219,7 +13505,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mulight-195180.webp"
  },
  {
   "id": "tetumemo-036717",
@@ -13271,7 +13558,8 @@
    "zh": "Shared by @tetumemo; someone else made it.",
    "en": "Shared by @tetumemo; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tetumemo-036717.webp"
  },
  {
   "id": "nalltama-289774",
@@ -13316,7 +13604,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nalltama-289774.webp"
  },
  {
   "id": "neil-xbt-907196",
@@ -13360,7 +13649,8 @@
    "zh": "Shared by @neil_xbt; someone else made it.",
    "en": "Shared by @neil_xbt; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/neil-xbt-907196.webp"
  },
  {
   "id": "zdz4vr-826188",
@@ -13394,7 +13684,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zdz4vr-826188.webp"
  },
  {
   "id": "vivienyxxx-970236",
@@ -13439,7 +13730,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vivienyxxx-970236.webp"
  },
  {
   "id": "finiyang-276391",
@@ -13484,7 +13776,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-276391.webp"
  },
  {
   "id": "kunal-twts-711037",
@@ -13520,7 +13813,8 @@
   "prompt": "The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kunal-twts-711037.webp"
  },
  {
   "id": "haileyailabs-713222",
@@ -13561,7 +13855,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/haileyailabs-713222.webp"
  },
  {
   "id": "hajimetwi3-399138",
@@ -13617,7 +13912,8 @@
   "prompt": "I want to see an AAA-grade campfire!!",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hajimetwi3-399138.webp"
  },
  {
   "id": "taiyo-ai-gakuse-853617",
@@ -13659,7 +13955,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/taiyo-ai-gakuse-853617.webp"
  },
  {
   "id": "mylesbaim-173449",
@@ -13704,7 +14001,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mylesbaim-173449.webp"
  },
  {
   "id": "ivanainai-751965",
@@ -13749,7 +14047,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ivanainai-751965.webp"
  },
  {
   "id": "arsh-goyal-333536",
@@ -13790,7 +14089,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/arsh-goyal-333536.webp"
  },
  {
   "id": "gorden-sun-788889",
@@ -13835,7 +14135,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gorden-sun-788889.webp"
  },
  {
   "id": "xbh-artist-332345",
@@ -13880,7 +14181,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/xbh-artist-332345.webp"
  },
  {
   "id": "deepusleepy-095971",
@@ -13933,7 +14235,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/deepusleepy-095971.webp"
  },
  {
   "id": "anikacodes-812082",
@@ -13978,7 +14281,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/anikacodes-812082.webp"
  },
  {
   "id": "cryy666666-609716",
@@ -14027,7 +14331,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cryy666666-609716.webp"
  },
  {
   "id": "qingzhoucloud-959651",
@@ -14072,7 +14377,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-959651.webp"
  },
  {
   "id": "yxzrainy-485062",
@@ -14106,7 +14412,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/yxzrainy-485062.webp"
  },
  {
   "id": "imagineart-x-536404",
@@ -14159,7 +14466,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/imagineart-x-536404.webp"
  },
  {
   "id": "jurilog-775965",
@@ -14204,7 +14512,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jurilog-775965.webp"
  },
  {
   "id": "jessie19-0509-905263",
@@ -14245,7 +14554,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jessie19-0509-905263.webp"
  },
  {
   "id": "ctgptlb-117844",
@@ -14286,7 +14596,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ctgptlb-117844.webp"
  },
  {
   "id": "cagkankantarci-670977",
@@ -14336,7 +14647,8 @@
   "prompt": "Boğaz'da vapur kaptanıyım, martılar peşimde, yolcular simit atıyor.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cagkankantarci-670977.webp"
  },
  {
   "id": "jurilog-999698",
@@ -14381,7 +14693,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jurilog-999698.webp"
  },
  {
   "id": "0xfflock-496796",
@@ -14426,7 +14739,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xfflock-496796.webp"
  },
  {
   "id": "pulkit-kudiwal-103109",
@@ -14471,7 +14785,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pulkit-kudiwal-103109.webp"
  },
  {
   "id": "guochen622-946761",
@@ -14520,7 +14835,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/guochen622-946761.webp"
  },
  {
   "id": "psythor-517224",
@@ -14567,7 +14883,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/psythor-517224.webp"
  },
  {
   "id": "gogofly23-462602",
@@ -14607,7 +14924,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gogofly23-462602.webp"
  },
  {
   "id": "oragnes-054247",
@@ -14656,7 +14974,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/oragnes-054247.webp"
  },
  {
   "id": "piano-lullaby-278398",
@@ -14713,7 +15032,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/piano-lullaby-278398.webp"
  },
  {
   "id": "hamidoai1-637474",
@@ -14750,7 +15070,8 @@
    "zh": "Shared by @HamidoAI1; someone else made it.",
    "en": "Shared by @HamidoAI1; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hamidoai1-637474.webp"
  },
  {
   "id": "positronx-618058",
@@ -14804,7 +15125,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/positronx-618058.webp"
  },
  {
   "id": "qinghuanchi-333047",
@@ -14849,7 +15171,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qinghuanchi-333047.webp"
  },
  {
   "id": "justfly110-164413",
@@ -14883,7 +15206,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/justfly110-164413.webp"
  },
  {
   "id": "itsmeajaykv-456556",
@@ -14932,7 +15256,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/itsmeajaykv-456556.webp"
  },
  {
   "id": "fmartigarro-544707",
@@ -14966,7 +15291,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/fmartigarro-544707.webp"
  },
  {
   "id": "createdbyjannn-352253",
@@ -15007,7 +15333,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/createdbyjannn-352253.webp"
  },
  {
   "id": "densitylucky-144383",
@@ -15056,7 +15383,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-144383.webp"
  },
  {
   "id": "imagineart-x-183072",
@@ -15097,7 +15425,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/imagineart-x-183072.webp"
  },
  {
   "id": "mrtacticalx-657193",
@@ -15146,7 +15475,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mrtacticalx-657193.webp"
  },
  {
   "id": "hqmank-230196",
@@ -15187,7 +15517,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hqmank-230196.webp"
  },
  {
   "id": "cats-juice-275027",
@@ -15242,7 +15573,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cats-juice-275027.webp"
  },
  {
   "id": "shashin-bhaskar-669851",
@@ -15287,7 +15619,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/shashin-bhaskar-669851.webp"
  },
  {
   "id": "0x-vetra-995250",
@@ -15332,7 +15665,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0x-vetra-995250.webp"
  },
  {
   "id": "deon-talk-516138",
@@ -15366,7 +15700,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/deon-talk-516138.webp"
  },
  {
   "id": "helei32-852411",
@@ -15411,7 +15746,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/helei32-852411.webp"
  },
  {
   "id": "axultan-669087",
@@ -15456,7 +15792,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/axultan-669087.webp"
  },
  {
   "id": "stargridcompass-628964",
@@ -15501,7 +15838,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/stargridcompass-628964.webp"
  },
  {
   "id": "cfenghub-159426",
@@ -15555,7 +15893,8 @@
    "zh": "Shared by @cfenghub; someone else made it.",
    "en": "Shared by @cfenghub; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cfenghub-159426.webp"
  },
  {
   "id": "hayashimon1-728953",
@@ -15604,7 +15943,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hayashimon1-728953.webp"
  },
  {
   "id": "zhang-baoqing-022765",
@@ -15653,7 +15993,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zhang-baoqing-022765.webp"
  },
  {
   "id": "lanzhiai-800188",
@@ -15710,7 +16051,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lanzhiai-800188.webp"
  },
  {
   "id": "kunal-twts-119409",
@@ -15744,7 +16086,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kunal-twts-119409.webp"
  },
  {
   "id": "kanaworks-ai-252534",
@@ -15793,7 +16136,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kanaworks-ai-252534.webp"
  },
  {
   "id": "ihamadfahad7-724619",
@@ -15845,7 +16189,8 @@
    "zh": "Shared by @iHamadFahad7; someone else made it.",
    "en": "Shared by @iHamadFahad7; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ihamadfahad7-724619.webp"
  },
  {
   "id": "ai-screening-789149",
@@ -15890,7 +16235,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ai-screening-789149.webp"
  },
  {
   "id": "0xpeepai-983758",
@@ -15924,7 +16270,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xpeepai-983758.webp"
  },
  {
   "id": "ljl06019-268328",
@@ -15977,7 +16324,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ljl06019-268328.webp"
  },
  {
   "id": "timjayas-104667",
@@ -16030,7 +16378,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/timjayas-104667.webp"
  },
  {
   "id": "zyphorrl-460834",
@@ -16075,7 +16424,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/zyphorrl-460834.webp"
  },
  {
   "id": "aiwithadb-589829",
@@ -16131,7 +16481,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aiwithadb-589829.webp"
  },
  {
   "id": "likka-ailive-705620",
@@ -16185,7 +16536,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/likka-ailive-705620.webp"
  },
  {
   "id": "codebynz-559268",
@@ -16234,7 +16586,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/codebynz-559268.webp"
  },
  {
   "id": "finiyang-086792",
@@ -16275,7 +16628,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-086792.webp"
  },
  {
   "id": "mtrx-225414",
@@ -16316,7 +16670,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mtrx-225414.webp"
  },
  {
   "id": "windcoming2026-251811",
@@ -16353,7 +16708,8 @@
    "zh": "Shared by @windcoming2026; someone else made it.",
    "en": "Shared by @windcoming2026; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/windcoming2026-251811.webp"
  },
  {
   "id": "finiyang-612838",
@@ -16398,7 +16754,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-612838.webp"
  },
  {
   "id": "chongdashu-093243",
@@ -16444,7 +16801,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chongdashu-093243.webp"
  },
  {
   "id": "finiyang-701886",
@@ -16493,7 +16851,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-701886.webp"
  },
  {
   "id": "qingzhoucloud-124474",
@@ -16527,7 +16886,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-124474.webp"
  },
  {
   "id": "hadzicluke33128-914894",
@@ -16561,7 +16921,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hadzicluke33128-914894.webp"
  },
  {
   "id": "julianwhatif-751784",
@@ -16610,7 +16971,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/julianwhatif-751784.webp"
  },
  {
   "id": "shiqway92-799752",
@@ -16651,7 +17013,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/shiqway92-799752.webp"
  },
  {
   "id": "sayhi2ai-jp-640984",
@@ -16692,7 +17055,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sayhi2ai-jp-640984.webp"
  },
  {
   "id": "kanaworks-ai-794954",
@@ -16747,7 +17111,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kanaworks-ai-794954.webp"
  },
  {
   "id": "leo114119-483874",
@@ -16781,7 +17146,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leo114119-483874.webp"
  },
  {
   "id": "xiangning0-105538",
@@ -16830,7 +17196,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/xiangning0-105538.webp"
  },
  {
   "id": "jaydendavisnc-306186",
@@ -16870,7 +17237,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jaydendavisnc-306186.webp"
  },
  {
   "id": "0xkense1-916282",
@@ -16978,7 +17346,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xkense1-916282.webp"
  },
  {
   "id": "haileyailabs-176226",
@@ -17023,7 +17392,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/haileyailabs-176226.webp"
  },
  {
   "id": "positronx-003776",
@@ -17072,7 +17442,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/positronx-003776.webp"
  },
  {
   "id": "tqmiracle18260-495196",
@@ -17129,7 +17500,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tqmiracle18260-495196.webp"
  },
  {
   "id": "pokebenchtv-453164",
@@ -17178,7 +17550,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pokebenchtv-453164.webp"
  },
  {
   "id": "geekydamian-362867",
@@ -17229,7 +17602,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/geekydamian-362867.webp"
  },
  {
   "id": "mulight-485470",
@@ -17278,7 +17652,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mulight-485470.webp"
  },
  {
   "id": "jomolos-514346",
@@ -17320,7 +17695,8 @@
    "zh": "Shared by @Jomolos; someone else made it.",
    "en": "Shared by @Jomolos; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jomolos-514346.webp"
  },
  {
   "id": "ikkou-652537",
@@ -17377,7 +17753,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ikkou-652537.webp"
  },
  {
   "id": "renoiseai-603648",
@@ -17431,7 +17808,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/renoiseai-603648.webp"
  },
  {
   "id": "takamasa045-562347",
@@ -17472,7 +17850,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/takamasa045-562347.webp"
  },
  {
   "id": "reinhart0413-980415",
@@ -17532,7 +17911,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/reinhart0413-980415.webp"
  },
  {
   "id": "timtsuiai-168188",
@@ -17577,7 +17957,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/timtsuiai-168188.webp"
  },
  {
   "id": "qingzhoucloud-618792",
@@ -17611,7 +17992,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-618792.webp"
  },
  {
   "id": "geekcatx-774539",
@@ -17662,7 +18044,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/geekcatx-774539.webp"
  },
  {
   "id": "tandavas-512934",
@@ -17703,7 +18086,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tandavas-512934.webp"
  },
  {
   "id": "gamemangaanime-800768",
@@ -17752,7 +18136,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gamemangaanime-800768.webp"
  },
  {
   "id": "abhshkdz-664658",
@@ -17797,7 +18182,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/abhshkdz-664658.webp"
  },
  {
   "id": "enesozcanileai-206089",
@@ -17843,7 +18229,8 @@
   "prompt": "İçinde WASD ile gezilen 3B ev modelle",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/enesozcanileai-206089.webp"
  },
  {
   "id": "krishnerkar-405155",
@@ -17888,7 +18275,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/krishnerkar-405155.webp"
  },
  {
   "id": "maymunakli-488561",
@@ -17930,7 +18318,8 @@
   "prompt": "Fırlatınca üstündeki pudra şekeri dökülen lokum tabağı yap",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/maymunakli-488561.webp"
  },
  {
   "id": "soraaoi138882-353933",
@@ -17979,7 +18368,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/soraaoi138882-353933.webp"
  },
  {
   "id": "seti553191-539340",
@@ -18026,7 +18416,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/seti553191-539340.webp"
  },
  {
   "id": "mernit-669635",
@@ -18075,7 +18466,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mernit-669635.webp"
  },
  {
   "id": "imjustnewatai-807980",
@@ -18124,7 +18516,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/imjustnewatai-807980.webp"
  },
  {
   "id": "finiyang-443132",
@@ -18158,7 +18551,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-443132.webp"
  },
  {
   "id": "alexmichael-451596",
@@ -18203,7 +18597,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alexmichael-451596.webp"
  },
  {
   "id": "owmio39659-827677",
@@ -18244,7 +18639,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/owmio39659-827677.webp"
  },
  {
   "id": "3emeoeil-743696",
@@ -18292,7 +18688,8 @@
    "zh": "Shared by @_3emeOeil; someone else made it.",
    "en": "Shared by @_3emeOeil; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/3emeoeil-743696.webp"
  },
  {
   "id": "chlovelyn-396305",
@@ -18340,7 +18737,8 @@
    "zh": "Shared by @chlovelyn; someone else made it.",
    "en": "Shared by @chlovelyn; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chlovelyn-396305.webp"
  },
  {
   "id": "happy20250912-260725",
@@ -18393,7 +18791,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/happy20250912-260725.webp"
  },
  {
   "id": "pissang1-558561",
@@ -18444,7 +18843,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/pissang1-558561.webp"
  },
  {
   "id": "umorakk-424454",
@@ -18489,7 +18889,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/umorakk-424454.webp"
  },
  {
   "id": "crlaze-651453",
@@ -18523,7 +18924,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/crlaze-651453.webp"
  },
  {
   "id": "alexmichael-357008",
@@ -18557,7 +18959,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alexmichael-357008.webp"
  },
  {
   "id": "ayu-ai-0912-583051",
@@ -18607,7 +19010,8 @@
   "prompt": "Dive from space down to Earth in Three.js, then orbit Tokyo Skytree at night as a drone.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ayu-ai-0912-583051.webp"
  },
  {
   "id": "jdpolymath-246894",
@@ -18641,7 +19045,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jdpolymath-246894.webp"
  },
  {
   "id": "densitylucky-497964",
@@ -18686,7 +19091,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-497964.webp"
  },
  {
   "id": "skynet-tiantian-556907",
@@ -18733,7 +19139,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/skynet-tiantian-556907.webp"
  },
  {
   "id": "jackson77li-864478",
@@ -18778,7 +19185,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jackson77li-864478.webp"
  },
  {
   "id": "vincentcqjt-414726",
@@ -18829,7 +19237,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vincentcqjt-414726.webp"
  },
  {
   "id": "mxllkm-099696",
@@ -18870,7 +19279,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mxllkm-099696.webp"
  },
  {
   "id": "mxllkm-961028",
@@ -18915,7 +19325,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mxllkm-961028.webp"
  },
  {
   "id": "eriktaveras-813397",
@@ -18964,7 +19375,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/eriktaveras-813397.webp"
  },
  {
   "id": "5050kmr-369999",
@@ -19005,7 +19417,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/5050kmr-369999.webp"
  },
  {
   "id": "niramayo2096-155881",
@@ -19050,7 +19463,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/niramayo2096-155881.webp"
  },
  {
   "id": "hamidoai1-170959",
@@ -19091,7 +19505,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hamidoai1-170959.webp"
  },
  {
   "id": "monogoibaa-636575",
@@ -19133,7 +19548,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/monogoibaa-636575.webp"
  },
  {
   "id": "simhskal-831377",
@@ -19178,7 +19594,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/simhskal-831377.webp"
  },
  {
   "id": "hakmgpt-138159",
@@ -19212,7 +19629,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hakmgpt-138159.webp"
  },
  {
   "id": "midori-tatsuta-305510",
@@ -19257,7 +19675,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/midori-tatsuta-305510.webp"
  },
  {
   "id": "drahfa-545440",
@@ -19297,7 +19716,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/drahfa-545440.webp"
  },
  {
   "id": "finiyang-493245",
@@ -19346,7 +19766,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/finiyang-493245.webp"
  },
  {
   "id": "0xdeliriumm-689845",
@@ -19391,7 +19812,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xdeliriumm-689845.webp"
  },
  {
   "id": "leo114119-328210",
@@ -19436,7 +19858,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leo114119-328210.webp"
  },
  {
   "id": "qingzhoucloud-613701",
@@ -19470,7 +19893,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-613701.webp"
  },
  {
   "id": "samgreyai-013166",
@@ -19526,7 +19950,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/samgreyai-013166.webp"
  },
  {
   "id": "bei351009016-080442",
@@ -19563,7 +19988,8 @@
    "zh": "Shared by @bei351009016; someone else made it.",
    "en": "Shared by @bei351009016; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/bei351009016-080442.webp"
  },
  {
   "id": "rwik-rana-311108",
@@ -19606,7 +20032,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rwik-rana-311108.webp"
  },
  {
   "id": "densitylucky-458023",
@@ -19647,7 +20074,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-458023.webp"
  },
  {
   "id": "suncoil-842774",
@@ -19692,7 +20120,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/suncoil-842774.webp"
  },
  {
   "id": "unclejoe-666-631915",
@@ -19726,7 +20155,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/unclejoe-666-631915.webp"
  },
  {
   "id": "nociw333-584416",
@@ -19766,7 +20196,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nociw333-584416.webp"
  },
  {
   "id": "lkzxst-243897",
@@ -19817,7 +20248,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lkzxst-243897.webp"
  },
  {
   "id": "mseymari-340236",
@@ -19871,7 +20303,8 @@
    "zh": "Shared by @mseymari_; someone else made it.",
    "en": "Shared by @mseymari_; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mseymari-340236.webp"
  },
  {
   "id": "alex-vainshtein-914703",
@@ -19916,7 +20349,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alex-vainshtein-914703.webp"
  },
  {
   "id": "nicdunz-466308",
@@ -19950,7 +20384,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nicdunz-466308.webp"
  },
  {
   "id": "sansynx-632118",
@@ -19996,7 +20431,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sansynx-632118.webp"
  },
  {
   "id": "cosheesh-289379",
@@ -20030,7 +20466,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cosheesh-289379.webp"
  },
  {
   "id": "takamasa045-125814",
@@ -20085,7 +20522,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/takamasa045-125814.webp"
  },
  {
   "id": "dhawalupd-892671",
@@ -20136,7 +20574,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dhawalupd-892671.webp"
  },
  {
   "id": "untethered-x-966205",
@@ -20187,7 +20626,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/untethered-x-966205.webp"
  },
  {
   "id": "vc-kxs-128494",
@@ -20243,7 +20683,8 @@
    "zh": "Shared by @VC_kxs; someone else made it.",
    "en": "Shared by @VC_kxs; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vc-kxs-128494.webp"
  },
  {
   "id": "techikansh-219704",
@@ -20277,7 +20718,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/techikansh-219704.webp"
  },
  {
   "id": "ai-caixia-020797",
@@ -20329,7 +20771,8 @@
    "zh": "Shared by @ai_caixia; someone else made it.",
    "en": "Shared by @ai_caixia; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ai-caixia-020797.webp"
  },
  {
   "id": "youcanplay10876-297414",
@@ -20380,7 +20823,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/youcanplay10876-297414.webp"
  },
  {
   "id": "charlotteqozf-416732",
@@ -20429,7 +20873,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/charlotteqozf-416732.webp"
  },
  {
   "id": "qingzhoucloud-006749",
@@ -20463,7 +20908,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/qingzhoucloud-006749.webp"
  },
  {
   "id": "sammy-capital-992640",
@@ -20545,7 +20991,8 @@
   "prompt": "Build an Amalfi cliffside villa with a terrace and pool in Blender, from Python only. No downloaded models, no image textures",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sammy-capital-992640.webp"
  },
  {
   "id": "raihankhan-rk-794264",
@@ -20586,7 +21033,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/raihankhan-rk-794264.webp"
  },
  {
   "id": "skynet-tiantian-649720",
@@ -20639,7 +21087,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/skynet-tiantian-649720.webp"
  },
  {
   "id": "aiiswonder-860883",
@@ -20699,7 +21148,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aiiswonder-860883.webp"
  },
  {
   "id": "danielzambrini-221781",
@@ -20744,7 +21194,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/danielzambrini-221781.webp"
  },
  {
   "id": "aurora0x3f-259238",
@@ -20778,7 +21229,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aurora0x3f-259238.webp"
  },
  {
   "id": "xiaox12xiao-662338",
@@ -20812,7 +21264,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/xiaox12xiao-662338.webp"
  },
  {
   "id": "cellinlab-830686",
@@ -20859,7 +21312,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/cellinlab-830686.webp"
  },
  {
   "id": "vikramaditya-v1-500024",
@@ -20904,7 +21358,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vikramaditya-v1-500024.webp"
  },
  {
   "id": "mrtacticalx-053841",
@@ -20953,7 +21408,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/mrtacticalx-053841.webp"
  },
  {
   "id": "nociw333-489313",
@@ -20993,7 +21449,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/nociw333-489313.webp"
  },
  {
   "id": "sidodtv-230307",
@@ -21034,7 +21491,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sidodtv-230307.webp"
  },
  {
   "id": "kuritian24-079364",
@@ -21083,7 +21541,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kuritian24-079364.webp"
  },
  {
   "id": "vibe-walking-147604",
@@ -21130,7 +21589,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vibe-walking-147604.webp"
  },
  {
   "id": "fangfu0830-759643",
@@ -21179,7 +21639,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/fangfu0830-759643.webp"
  },
  {
   "id": "shanghaidaily-151526",
@@ -21231,7 +21692,8 @@
    "zh": "Shared by @shanghaidaily; someone else made it.",
    "en": "Shared by @shanghaidaily; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/shanghaidaily-151526.webp"
  },
  {
   "id": "leaf-sanren-741321",
@@ -21276,7 +21738,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leaf-sanren-741321.webp"
  },
  {
   "id": "topviewaihq-938741",
@@ -21321,7 +21784,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/topviewaihq-938741.webp"
  },
  {
   "id": "ayami-marketing-743031",
@@ -21355,7 +21819,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ayami-marketing-743031.webp"
  },
  {
   "id": "maymunakli-907091",
@@ -21395,7 +21860,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/maymunakli-907091.webp"
  },
  {
   "id": "rohitspeakshere-229617",
@@ -21436,7 +21902,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/rohitspeakshere-229617.webp"
  },
  {
   "id": "srikanthvaluri-128887",
@@ -21485,7 +21952,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/srikanthvaluri-128887.webp"
  },
  {
   "id": "xanderlluca-086069",
@@ -21531,7 +21999,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/xanderlluca-086069.webp"
  },
  {
   "id": "kekiustop-672571",
@@ -21565,7 +22034,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kekiustop-672571.webp"
  },
  {
   "id": "koko-frontdev-769766",
@@ -21614,7 +22084,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/koko-frontdev-769766.webp"
  },
  {
   "id": "kong-hank-068201",
@@ -21668,7 +22139,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kong-hank-068201.webp"
  },
  {
   "id": "itsfazley-622473",
@@ -21721,7 +22193,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/itsfazley-622473.webp"
  },
  {
   "id": "densitylucky-816958",
@@ -21774,7 +22247,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-816958.webp"
  },
  {
   "id": "stevibe-780599",
@@ -21815,7 +22289,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/stevibe-780599.webp"
  },
  {
   "id": "surfmind-524955",
@@ -21849,7 +22324,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/surfmind-524955.webp"
  },
  {
   "id": "kshvbgde-746330",
@@ -21890,7 +22366,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kshvbgde-746330.webp"
  },
  {
   "id": "haileyailabs-208170",
@@ -21924,7 +22401,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/haileyailabs-208170.webp"
  },
  {
   "id": "ai-screening-004649",
@@ -21969,7 +22447,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ai-screening-004649.webp"
  },
  {
   "id": "29meat-ai-685698",
@@ -22025,7 +22504,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/29meat-ai-685698.webp"
  },
  {
   "id": "hisayuki-035519",
@@ -22074,7 +22554,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hisayuki-035519.webp"
  },
  {
   "id": "chrysanthemumxx-641233",
@@ -22127,7 +22608,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/chrysanthemumxx-641233.webp"
  },
  {
   "id": "niramayo2096-168796",
@@ -22167,7 +22649,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/niramayo2096-168796.webp"
  },
  {
   "id": "densitylucky-190801",
@@ -22212,7 +22695,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-190801.webp"
  },
  {
   "id": "jackson77li-887742",
@@ -22261,7 +22745,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jackson77li-887742.webp"
  },
  {
   "id": "yy7613-540823",
@@ -22310,7 +22795,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/yy7613-540823.webp"
  },
  {
   "id": "hamidoai1-916714",
@@ -22344,7 +22830,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/hamidoai1-916714.webp"
  },
  {
   "id": "gyutei-4koma-506922",
@@ -22393,7 +22880,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gyutei-4koma-506922.webp"
  },
  {
   "id": "moonlitfoxlab-615760",
@@ -22443,7 +22931,8 @@
   "prompt": "Recreate Milan Cathedral.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/moonlitfoxlab-615760.webp"
  },
  {
   "id": "foxnet2000-088569",
@@ -22492,7 +22981,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/foxnet2000-088569.webp"
  },
  {
   "id": "lumenxbt-355551",
@@ -22532,7 +23022,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lumenxbt-355551.webp"
  },
  {
   "id": "yungcontent-402005",
@@ -22572,7 +23063,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/yungcontent-402005.webp"
  },
  {
   "id": "furoku-570876",
@@ -22614,7 +23106,8 @@
   "prompt": "Make a 3D dress-up doll.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/furoku-570876.webp"
  },
  {
   "id": "gavinpurcell-911318",
@@ -22663,7 +23156,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gavinpurcell-911318.webp"
  },
  {
   "id": "jackson77li-167201",
@@ -22697,7 +23191,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jackson77li-167201.webp"
  },
  {
   "id": "blueskylh1-765156",
@@ -22738,7 +23233,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/blueskylh1-765156.webp"
  },
  {
   "id": "bogeforai-251031",
@@ -22783,7 +23279,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/bogeforai-251031.webp"
  },
  {
   "id": "vonzoxo-939623",
@@ -22828,7 +23325,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vonzoxo-939623.webp"
  },
  {
   "id": "snooptyx-522339",
@@ -22881,7 +23379,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/snooptyx-522339.webp"
  },
  {
   "id": "densitylucky-884856",
@@ -22930,7 +23429,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-884856.webp"
  },
  {
   "id": "startvoyager-637638",
@@ -22984,7 +23484,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/startvoyager-637638.webp"
  },
  {
   "id": "robinebers-726327",
@@ -23020,7 +23521,8 @@
   "prompt": "i want you to build a true-to-life Dubai walkthrough, quite realistic. with the most up-to-date information stores. i want to be able to walk around",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/robinebers-726327.webp"
  },
  {
   "id": "jun1228909-878417",
@@ -23074,7 +23576,8 @@
   "prompt": "Use Blender to build a faithful model of Mont-Saint-Michel.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jun1228909-878417.webp"
  },
  {
   "id": "saudisavvy-329375",
@@ -23108,7 +23611,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/saudisavvy-329375.webp"
  },
  {
   "id": "i-nyan-do-it-335229",
@@ -23161,7 +23665,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/i-nyan-do-it-335229.webp"
  },
  {
   "id": "alexmichael-660493",
@@ -23206,7 +23711,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/alexmichael-660493.webp"
  },
  {
   "id": "lepadphone-067623",
@@ -23264,7 +23770,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lepadphone-067623.webp"
  },
  {
   "id": "aakkshhayy-872485",
@@ -23309,7 +23816,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aakkshhayy-872485.webp"
  },
  {
   "id": "srikanthvaluri-326831",
@@ -23343,7 +23851,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/srikanthvaluri-326831.webp"
  },
  {
   "id": "densitylucky-229932",
@@ -23392,7 +23901,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-229932.webp"
  },
  {
   "id": "leodev-969975",
@@ -23441,7 +23951,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leodev-969975.webp"
  },
  {
   "id": "densitylucky-825226",
@@ -23490,7 +24001,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/densitylucky-825226.webp"
  },
  {
   "id": "0xkenny1st-197081",
@@ -23533,7 +24045,8 @@
    "zh": "Shared by @0xKenny1st; someone else made it.",
    "en": "Shared by @0xKenny1st; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/0xkenny1st-197081.webp"
  },
  {
   "id": "toyotamasan-903516",
@@ -23574,7 +24087,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/toyotamasan-903516.webp"
  },
  {
   "id": "stargridcompass-378971",
@@ -23608,7 +24122,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/stargridcompass-378971.webp"
  },
  {
   "id": "vaibhav-gareja-903035",
@@ -23648,7 +24163,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vaibhav-gareja-903035.webp"
  },
  {
   "id": "jasonmichalas-849223",
@@ -23697,7 +24213,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jasonmichalas-849223.webp"
  },
  {
   "id": "fangfu0830-819320",
@@ -23742,7 +24259,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/fangfu0830-819320.webp"
  },
  {
   "id": "lomdaso-049720",
@@ -23776,7 +24294,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lomdaso-049720.webp"
  },
  {
   "id": "calvin0220song-051096",
@@ -23825,7 +24344,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/calvin0220song-051096.webp"
  },
  {
   "id": "jrpj2010-319926",
@@ -23874,7 +24394,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/jrpj2010-319926.webp"
  },
  {
   "id": "tonykipkemboi-752408",
@@ -23923,7 +24444,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tonykipkemboi-752408.webp"
  },
  {
   "id": "realfedeuru-187254",
@@ -23968,7 +24490,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/realfedeuru-187254.webp"
  },
  {
   "id": "ivan-makarov-568557",
@@ -24021,7 +24544,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ivan-makarov-568557.webp"
  },
  {
   "id": "dadtheebuilder-433462",
@@ -24063,7 +24587,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/dadtheebuilder-433462.webp"
  },
  {
   "id": "madmadhere-344086",
@@ -24108,7 +24633,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/madmadhere-344086.webp"
  },
  {
   "id": "startvoyager-796111",
@@ -24154,7 +24680,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/startvoyager-796111.webp"
  },
  {
   "id": "coreh-790278",
@@ -24199,7 +24726,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/coreh-790278.webp"
  },
  {
   "id": "ayushkumar82274-262598",
@@ -24233,7 +24761,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/ayushkumar82274-262598.webp"
  },
  {
   "id": "daniel-bernath-341108",
@@ -24284,7 +24813,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/daniel-bernath-341108.webp"
  },
  {
   "id": "madmadhere-554591",
@@ -24324,7 +24854,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/madmadhere-554591.webp"
  },
  {
   "id": "goan999999-770047",
@@ -24369,7 +24900,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/goan999999-770047.webp"
  },
  {
   "id": "darthjml-530443",
@@ -24414,7 +24946,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/darthjml-530443.webp"
  },
  {
   "id": "aleiahlock-201632",
@@ -24470,7 +25003,8 @@
    "zh": "Shared by @AleiahLock; someone else made it.",
    "en": "Shared by @AleiahLock; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aleiahlock-201632.webp"
  },
  {
   "id": "michaelzsguo-778138",
@@ -24511,7 +25045,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/michaelzsguo-778138.webp"
  },
  {
   "id": "quimedesu-914358",
@@ -24564,7 +25099,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/quimedesu-914358.webp"
  },
  {
   "id": "tim-lb-995225",
@@ -24604,7 +25140,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/tim-lb-995225.webp"
  },
  {
   "id": "themianoo-183012",
@@ -24650,7 +25187,8 @@
   "prompt": "Awe me with 3D and animation, without image generation.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/themianoo-183012.webp"
  },
  {
   "id": "doma-s-soba4koj-877372",
@@ -24698,7 +25236,8 @@
    "zh": "Shared by @doma_s_soba4koj; someone else made it.",
    "en": "Shared by @doma_s_soba4koj; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/doma-s-soba4koj-877372.webp"
  },
  {
   "id": "amjustadam-898496",
@@ -24743,7 +25282,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/amjustadam-898496.webp"
  },
  {
   "id": "kisalay-721565",
@@ -24792,7 +25332,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kisalay-721565.webp"
  },
  {
   "id": "lawery-rolin-080636",
@@ -24837,7 +25378,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lawery-rolin-080636.webp"
  },
  {
   "id": "toyotamasan-659198",
@@ -24878,7 +25420,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/toyotamasan-659198.webp"
  },
  {
   "id": "sjparthi93-872391",
@@ -24914,7 +25457,8 @@
   "prompt": "Build a cinematic, photorealistic 3D diorama of an automated car factory at night",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/sjparthi93-872391.webp"
  },
  {
   "id": "leooneik-100922",
@@ -24957,7 +25501,8 @@
    "zh": "Shared by @LEOONEIK; someone else made it.",
    "en": "Shared by @LEOONEIK; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/leooneik-100922.webp"
  },
  {
   "id": "gus-aragon-567830",
@@ -25002,7 +25547,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/gus-aragon-567830.webp"
  },
  {
   "id": "edourdoo-539781",
@@ -25047,7 +25593,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/edourdoo-539781.webp"
  },
  {
   "id": "kohaku-nft-435230",
@@ -25098,7 +25645,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/kohaku-nft-435230.webp"
  },
  {
   "id": "lencx-383358",
@@ -25147,7 +25695,8 @@
   "note": null,
   "vs": [
    "GPT-6 Astra"
-  ]
+  ],
+  "thumb": "thumbs/astra/3d/lencx-383358.webp"
  },
  {
   "id": "excellent998-766952",
@@ -25202,7 +25751,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/excellent998-766952.webp"
  },
  {
   "id": "aurai-aiart-420671",
@@ -25251,7 +25801,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/aurai-aiart-420671.webp"
  },
  {
   "id": "thinkszyg-662058",
@@ -25304,7 +25855,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/thinkszyg-662058.webp"
  },
  {
   "id": "lhahaw-826647",
@@ -25353,7 +25905,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/lhahaw-826647.webp"
  },
  {
   "id": "baran-robin-902196",
@@ -25394,7 +25947,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/baran-robin-902196.webp"
  },
  {
   "id": "vochsel-326555",
@@ -25452,7 +26006,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/vochsel-326555.webp"
  },
  {
   "id": "yupengfei990919-467775",
@@ -25493,7 +26048,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/yupengfei990919-467775.webp"
  },
  {
   "id": "bubblebrain-409370",
@@ -25527,6 +26083,7 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/3d/bubblebrain-409370.webp"
  }
 ]

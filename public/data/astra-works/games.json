@@ -56,7 +56,8 @@
    "zh": "The author's X bio lists an investment in Spawn, where the game is hosted.",
    "en": "The author's X bio lists an investment in Spawn, where the game is hosted."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aftershock-destruction-game.webp"
  },
  {
   "id": "linea-gt-racing-game",
@@ -105,7 +106,8 @@
    "zh": "Posted five minutes after the release, so it was built with access before launch.",
    "en": "Posted five minutes after the release, so it was built with access before launch."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/linea-gt-racing-game.webp"
  },
  {
   "id": "tokengremlin-784256",
@@ -168,7 +170,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tokengremlin-784256.webp"
  },
  {
   "id": "frenchrapus-947186",
@@ -212,7 +215,8 @@
    "zh": "Shared by @FrenchRapUS; someone else made it.",
    "en": "Shared by @FrenchRapUS; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/frenchrapus-947186.webp"
  },
  {
   "id": "slopwater-underwater-game",
@@ -263,7 +267,8 @@
    "zh": "Posted 24 minutes after the release, so it was built with access before launch.",
    "en": "Posted 24 minutes after the release, so it was built with access before launch."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/slopwater-underwater-game.webp"
  },
  {
   "id": "grrted-855561",
@@ -297,7 +302,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/grrted-855561.webp"
  },
  {
   "id": "akakuma0219-945746",
@@ -350,7 +356,8 @@
   "prompt": "Make a game where pirate ships exchange cannon fire.",
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/akakuma0219-945746.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/akakuma0219-945746.webp"
  },
  {
   "id": "tokengremlin-112460",
@@ -410,7 +417,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-112460.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tokengremlin-112460.webp"
  },
  {
   "id": "mindblown-ai-113499",
@@ -463,7 +471,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mindblown-ai-113499.webp"
  },
  {
   "id": "aieaiillust-229429",
@@ -504,7 +513,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aieaiillust-229429.webp"
  },
  {
   "id": "maxblade-567106",
@@ -553,7 +563,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/maxblade-567106.webp"
  },
  {
   "id": "pabloarroyoia-768891",
@@ -597,7 +608,8 @@
    "zh": "Shared by @PabloArroyoIA; someone else made it.",
    "en": "Shared by @PabloArroyoIA; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/pabloarroyoia-768891.webp"
  },
  {
   "id": "neoriders-096740",
@@ -642,7 +654,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/neoriders-096740.webp"
  },
  {
   "id": "bosunatiklama-879528",
@@ -686,7 +699,8 @@
    "zh": "Shared by @bosunatiklama; someone else made it.",
    "en": "Shared by @bosunatiklama; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/bosunatiklama-879528.webp"
  },
  {
   "id": "cagyjan1-688254",
@@ -743,7 +757,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cagyjan1-688254.webp"
  },
  {
   "id": "tokengremlin-446770",
@@ -799,7 +814,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-446770.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tokengremlin-446770.webp"
  },
  {
   "id": "thelazyluigi-252294",
@@ -844,7 +860,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/thelazyluigi-252294.webp"
  },
  {
   "id": "gtsplayground-302489",
@@ -885,7 +902,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/gtsplayground-302489.webp"
  },
  {
   "id": "emre1130-507604",
@@ -925,7 +943,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/emre1130-507604.webp"
  },
  {
   "id": "simonxxoo-751977",
@@ -966,7 +985,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/simonxxoo-751977.webp"
  },
  {
   "id": "gilt-tide-open-world-game",
@@ -1018,7 +1038,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/gilt-tide-open-world-game.webp"
  },
  {
   "id": "mattshumer-501333",
@@ -1059,7 +1080,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mattshumer-501333.webp"
  },
  {
   "id": "angaisb-463558",
@@ -1100,7 +1122,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/angaisb-463558.webp"
  },
  {
   "id": "rezait00-663501",
@@ -1142,7 +1165,8 @@
   "prompt": "MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/rezait00-663501.webp"
  },
  {
   "id": "sugurukun-ai-204072",
@@ -1198,7 +1222,8 @@
   "prompt": "Take 6 hours and make it as good as possible.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sugurukun-ai-204072.webp"
  },
  {
   "id": "blendibyl-402954",
@@ -1245,7 +1270,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/blendibyl-402954.webp"
  },
  {
   "id": "daradoescode-962518",
@@ -1290,7 +1316,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/daradoescode-962518.webp"
  },
  {
   "id": "sadalbert10-354793",
@@ -1339,7 +1366,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sadalbert10-354793.webp"
  },
  {
   "id": "jl19831113-674588",
@@ -1373,7 +1401,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-674588.webp"
  },
  {
   "id": "looper-in-time-914763",
@@ -1424,7 +1453,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/looper-in-time-914763.webp"
  },
  {
   "id": "tokengremlin-576035",
@@ -1466,7 +1496,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-576035.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tokengremlin-576035.webp"
  },
  {
   "id": "alin-zone-247986",
@@ -1507,7 +1538,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alin-zone-247986.webp"
  },
  {
   "id": "krislachance-408709",
@@ -1541,7 +1573,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/krislachance-408709.webp"
  },
  {
   "id": "elsiomx-957134",
@@ -1603,7 +1636,8 @@
    "zh": "Shared by @ElsiomX; someone else made it.",
    "en": "Shared by @ElsiomX; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/elsiomx-957134.webp"
  },
  {
   "id": "bella-artur-306414",
@@ -1650,7 +1684,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/bella-artur-306414.webp"
  },
  {
   "id": "jaredpalmer-959773",
@@ -1693,7 +1728,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jaredpalmer-959773.webp"
  },
  {
   "id": "creative-wotaku-920803",
@@ -1738,7 +1774,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/creative-wotaku-920803.webp"
  },
  {
   "id": "jakeronthia-242694",
@@ -1791,7 +1828,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jakeronthia-242694.webp"
  },
  {
   "id": "op7418-888751",
@@ -1838,7 +1876,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/op7418-888751.webp"
  },
  {
   "id": "kodavid-653397",
@@ -1879,7 +1918,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kodavid-653397.webp"
  },
  {
   "id": "kouroid-941244",
@@ -1920,7 +1960,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kouroid-941244.webp"
  },
  {
   "id": "alexcooldev-087001",
@@ -1969,7 +2010,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alexcooldev-087001.webp"
  },
  {
   "id": "abhagsain-581024",
@@ -2029,7 +2071,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/abhagsain-581024.webp"
  },
  {
   "id": "bijanbowen-152097",
@@ -2074,7 +2117,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/bijanbowen-152097.webp"
  },
  {
   "id": "dimillian-297508",
@@ -2108,7 +2152,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/dimillian-297508.webp"
  },
  {
   "id": "jl19831113-496239",
@@ -2142,7 +2187,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-496239.webp"
  },
  {
   "id": "bijanbowen-763219",
@@ -2183,7 +2229,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/bijanbowen-763219.webp"
  },
  {
   "id": "viktorkav-285560",
@@ -2234,7 +2281,8 @@
   "note": null,
   "vs": [
    "Claude Fable 5.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/games/viktorkav-285560.webp"
  },
  {
   "id": "jl19831113-016954",
@@ -2268,7 +2316,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-016954.webp"
  },
  {
   "id": "0xtanlang-527332",
@@ -2313,7 +2362,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xtanlang-527332.webp"
  },
  {
   "id": "playastrocade-206491",
@@ -2360,7 +2410,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/playastrocade-206491.webp"
  },
  {
   "id": "jl19831113-631521",
@@ -2394,7 +2445,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-631521.webp"
  },
  {
   "id": "emrekocbiyik-550396",
@@ -2435,7 +2487,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/emrekocbiyik-550396.webp"
  },
  {
   "id": "yorkeccak-370508",
@@ -2471,7 +2524,8 @@
   "prompt": "make me a browser game i will go viral on X for",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/yorkeccak-370508.webp"
  },
  {
   "id": "ann-nnng-148184",
@@ -2522,7 +2576,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ann-nnng-148184.webp"
  },
  {
   "id": "membergodflip-763393",
@@ -2567,7 +2622,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/membergodflip-763393.webp"
  },
  {
   "id": "playastrocade-717930",
@@ -2608,7 +2664,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/playastrocade-717930.webp"
  },
  {
   "id": "kimmonismus-182490",
@@ -2659,7 +2716,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kimmonismus-182490.webp"
  },
  {
   "id": "intheworldofai-920218",
@@ -2704,7 +2762,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/intheworldofai-920218.webp"
  },
  {
   "id": "jamesmalsawm-619006",
@@ -2753,7 +2812,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jamesmalsawm-619006.webp"
  },
  {
   "id": "lorenics-ceo-205671",
@@ -2787,7 +2847,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/lorenics-ceo-205671.webp"
  },
  {
   "id": "distinctlee-730654",
@@ -2832,7 +2893,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/distinctlee-730654.webp"
  },
  {
   "id": "flavioad-881722",
@@ -2868,7 +2930,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/games/flavioad-881722.webp"
  },
  {
   "id": "chrisgpt-109037",
@@ -2917,7 +2980,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/chrisgpt-109037.webp"
  },
  {
   "id": "jl19831113-565487",
@@ -2951,7 +3015,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-565487.webp"
  },
  {
   "id": "jl19831113-834275",
@@ -2985,7 +3050,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-834275.webp"
  },
  {
   "id": "alightinastorm-583020",
@@ -3019,7 +3085,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alightinastorm-583020.webp"
  },
  {
   "id": "maxifirtman-655506",
@@ -3066,7 +3133,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/maxifirtman-655506.webp"
  },
  {
   "id": "aimuhendisim-677740",
@@ -3114,7 +3182,8 @@
    "zh": "Shared by @AImuhendisim; someone else made it.",
    "en": "Shared by @AImuhendisim; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aimuhendisim-677740.webp"
  },
  {
   "id": "kairovth-449140",
@@ -3155,7 +3224,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kairovth-449140.webp"
  },
  {
   "id": "hakmgpt-838740",
@@ -3196,7 +3266,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/hakmgpt-838740.webp"
  },
  {
   "id": "dynamicwangs-448477",
@@ -3241,7 +3312,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/dynamicwangs-448477.webp"
  },
  {
   "id": "yan-xbt-843214",
@@ -3303,7 +3375,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/yan-xbt-843214.webp"
  },
  {
   "id": "rezait00-104007",
@@ -3356,7 +3429,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/rezait00-104007.webp"
  },
  {
   "id": "xingbugengming-690014",
@@ -3407,7 +3481,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/xingbugengming-690014.webp"
  },
  {
   "id": "finiyang-643910",
@@ -3441,7 +3516,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/finiyang-643910.webp"
  },
  {
   "id": "deryatr-528269",
@@ -3475,7 +3551,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/deryatr-528269.webp"
  },
  {
   "id": "ithielix-032673",
@@ -3516,7 +3593,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ithielix-032673.webp"
  },
  {
   "id": "deryatr-500790",
@@ -3550,7 +3628,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/deryatr-500790.webp"
  },
  {
   "id": "wilhelmsenchris-590394",
@@ -3593,7 +3672,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/wilhelmsenchris-590394.webp"
  },
  {
   "id": "frewis-416987",
@@ -3642,7 +3722,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/frewis-416987.webp"
  },
  {
   "id": "vraserx-455851",
@@ -3683,7 +3764,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vraserx-455851.webp"
  },
  {
   "id": "deryatr-567002",
@@ -3717,7 +3799,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/deryatr-567002.webp"
  },
  {
   "id": "kzr-230725",
@@ -3770,7 +3853,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kzr-230725.webp"
  },
  {
   "id": "yfeng2022-479267",
@@ -3815,7 +3899,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/yfeng2022-479267.webp"
  },
  {
   "id": "lucian-03-426604",
@@ -3869,7 +3954,8 @@
   "prompt": "Three.js로 네가 가장 자신 있는 게임 하나 제대로 만들어줘. 단일 html으로. 너의 모든 능력을 전부 사용해서.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/lucian-03-426604.webp"
  },
  {
   "id": "deryatr-580220",
@@ -3910,7 +3996,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/deryatr-580220.webp"
  },
  {
   "id": "mmaxfan-753642",
@@ -3959,7 +4046,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mmaxfan-753642.webp"
  },
  {
   "id": "shub0414-571562",
@@ -4012,7 +4100,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/shub0414-571562.webp"
  },
  {
   "id": "rubzem-343465",
@@ -4059,7 +4148,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/rubzem-343465.webp"
  },
  {
   "id": "ryma-jp-812953",
@@ -4099,7 +4189,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ryma-jp-812953.webp"
  },
  {
   "id": "prtkydv-072141",
@@ -4145,7 +4236,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/prtkydv-072141.webp"
  },
  {
   "id": "heis-jamie-533373",
@@ -4193,7 +4285,8 @@
    "zh": "Shared by @heis_jamie; someone else made it.",
    "en": "Shared by @heis_jamie; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/heis-jamie-533373.webp"
  },
  {
   "id": "adamholtererer-021889",
@@ -4227,7 +4320,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/adamholtererer-021889.webp"
  },
  {
   "id": "chrishkai-619864",
@@ -4261,7 +4355,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/chrishkai-619864.webp"
  },
  {
   "id": "vib3coded-150079",
@@ -4306,7 +4401,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vib3coded-150079.webp"
  },
  {
   "id": "masahirochaen-042049",
@@ -4361,7 +4457,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/masahirochaen-042049.webp"
  },
  {
   "id": "aiminithoughts-972223",
@@ -4395,7 +4492,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aiminithoughts-972223.webp"
  },
  {
   "id": "zuohai-965632",
@@ -4445,7 +4543,8 @@
    "zh": "Shared by @zuohai; someone else made it.",
    "en": "Shared by @zuohai; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/zuohai-965632.webp"
  },
  {
   "id": "tokengremlin-476096",
@@ -4490,7 +4589,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tokengremlin-476096.webp"
  },
  {
   "id": "tjaichamp-771217",
@@ -4535,7 +4635,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tjaichamp-771217.webp"
  },
  {
   "id": "p-rabtsevich-694730",
@@ -4584,7 +4685,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/p-rabtsevich-694730.webp"
  },
  {
   "id": "imjustnewatai-737316",
@@ -4625,7 +4727,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/imjustnewatai-737316.webp"
  },
  {
   "id": "neoldu-052742",
@@ -4673,7 +4776,8 @@
    "zh": "Shared by @neoldu; someone else made it.",
    "en": "Shared by @neoldu; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/neoldu-052742.webp"
  },
  {
   "id": "mr-salio-814251",
@@ -4718,7 +4822,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mr-salio-814251.webp"
  },
  {
   "id": "vib3coded-261602",
@@ -4759,7 +4864,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vib3coded-261602.webp"
  },
  {
   "id": "fekdaoui-361045",
@@ -4800,7 +4906,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/fekdaoui-361045.webp"
  },
  {
   "id": "deryatr-916872",
@@ -4834,7 +4941,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/deryatr-916872.webp"
  },
  {
   "id": "maymunakli-691853",
@@ -4879,7 +4987,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/maymunakli-691853.webp"
  },
  {
   "id": "jl19831113-639098",
@@ -4913,7 +5022,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-639098.webp"
  },
  {
   "id": "intheworldofai-193714",
@@ -4958,7 +5068,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/intheworldofai-193714.webp"
  },
  {
   "id": "looper-in-time-621077",
@@ -5010,7 +5121,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/looper-in-time-621077.webp"
  },
  {
   "id": "angaisb-156424",
@@ -5057,7 +5169,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/angaisb-156424.webp"
  },
  {
   "id": "looper-in-time-750960",
@@ -5111,7 +5224,8 @@
   "prompt": "create an satisfying game with 3d grapghic and three.js riding a car in a farm with lots of sundflower",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/looper-in-time-750960.webp"
  },
  {
   "id": "n1njacodex-588796",
@@ -5166,7 +5280,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/n1njacodex-588796.webp"
  },
  {
   "id": "majidmanzarpour-221781",
@@ -5211,7 +5326,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/majidmanzarpour-221781.webp"
  },
  {
   "id": "hakimieiqbal-134906",
@@ -5263,7 +5379,8 @@
    "zh": "Shared by @hakimieiqbal; someone else made it.",
    "en": "Shared by @hakimieiqbal; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/hakimieiqbal-134906.webp"
  },
  {
   "id": "rpnickson-970072",
@@ -5304,7 +5421,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/rpnickson-970072.webp"
  },
  {
   "id": "k2sbhai-618251",
@@ -5338,7 +5456,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/k2sbhai-618251.webp"
  },
  {
   "id": "jl19831113-540677",
@@ -5372,7 +5491,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-540677.webp"
  },
  {
   "id": "blcnyy-518091",
@@ -5413,7 +5533,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/blcnyy-518091.webp"
  },
  {
   "id": "vib3coded-016863",
@@ -5454,7 +5575,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vib3coded-016863.webp"
  },
  {
   "id": "mylifcc-601930",
@@ -5495,7 +5617,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mylifcc-601930.webp"
  },
  {
   "id": "jl19831113-108153",
@@ -5529,7 +5652,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-108153.webp"
  },
  {
   "id": "innopro-596310",
@@ -5578,7 +5702,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/innopro-596310.webp"
  },
  {
   "id": "kiyoshi-shin-489812",
@@ -5629,7 +5754,8 @@
   "note": null,
   "vs": [
    "Gemini 4 Neon"
-  ]
+  ],
+  "thumb": "thumbs/astra/games/kiyoshi-shin-489812.webp"
  },
  {
   "id": "orlandopedro-643396",
@@ -5670,7 +5796,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/orlandopedro-643396.webp"
  },
  {
   "id": "0xnormal-493849",
@@ -5711,7 +5838,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xnormal-493849.webp"
  },
  {
   "id": "baraito-565859",
@@ -5752,7 +5880,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/baraito-565859.webp"
  },
  {
   "id": "magdiel-rb-431280",
@@ -5799,7 +5928,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/magdiel-rb-431280.webp"
  },
  {
   "id": "oguzsai-477135",
@@ -5833,7 +5963,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/oguzsai-477135.webp"
  },
  {
   "id": "aurexlabss-499865",
@@ -5867,7 +5998,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aurexlabss-499865.webp"
  },
  {
   "id": "alwayspriyesh-640587",
@@ -5916,7 +6048,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alwayspriyesh-640587.webp"
  },
  {
   "id": "fal-309803",
@@ -5974,7 +6107,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/fal-309803.webp"
  },
  {
   "id": "aiiii498-353818",
@@ -6025,7 +6159,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aiiii498-353818.webp"
  },
  {
   "id": "ishansharma7390-236578",
@@ -6066,7 +6201,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ishansharma7390-236578.webp"
  },
  {
   "id": "lengs4189-358447",
@@ -6125,7 +6261,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/lengs4189-358447.webp"
  },
  {
   "id": "leo114119-437207",
@@ -6166,7 +6303,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-437207.webp"
  },
  {
   "id": "op7418-680877",
@@ -6200,7 +6338,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/op7418-680877.webp"
  },
  {
   "id": "skinscom-518906",
@@ -6241,7 +6380,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/skinscom-518906.webp"
  },
  {
   "id": "orange-cat-299-030249",
@@ -6275,7 +6415,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/orange-cat-299-030249.webp"
  },
  {
   "id": "senneko1320-803617",
@@ -6316,7 +6457,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/senneko1320-803617.webp"
  },
  {
   "id": "nicekate8888-778900",
@@ -6367,7 +6509,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/nicekate8888-778900.webp"
  },
  {
   "id": "macarray-496167",
@@ -6401,7 +6544,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/macarray-496167.webp"
  },
  {
   "id": "vadim-kesha1-907163",
@@ -6453,7 +6597,8 @@
    "zh": "Shared by @vadim_kesha1; someone else made it.",
    "en": "Shared by @vadim_kesha1; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vadim-kesha1-907163.webp"
  },
  {
   "id": "j4kcdq-885274",
@@ -6502,7 +6647,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/j4kcdq-885274.webp"
  },
  {
   "id": "buildwahab-375315",
@@ -6536,7 +6682,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/buildwahab-375315.webp"
  },
  {
   "id": "k2sbhai-796487",
@@ -6585,7 +6732,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/k2sbhai-796487.webp"
  },
  {
   "id": "ashizawakamome-419215",
@@ -6634,7 +6782,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ashizawakamome-419215.webp"
  },
  {
   "id": "kikanbou-dob-616699",
@@ -6681,7 +6830,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kikanbou-dob-616699.webp"
  },
  {
   "id": "swqtjn-039314",
@@ -6715,7 +6865,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/swqtjn-039314.webp"
  },
  {
   "id": "0xrishi-507293",
@@ -6770,7 +6921,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xrishi-507293.webp"
  },
  {
   "id": "jigyodebug-975433",
@@ -6817,7 +6969,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jigyodebug-975433.webp"
  },
  {
   "id": "mr-salio-866987",
@@ -6858,7 +7011,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mr-salio-866987.webp"
  },
  {
   "id": "jl19831113-096556",
@@ -6892,7 +7046,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-096556.webp"
  },
  {
   "id": "juanjosc-077358",
@@ -6946,7 +7101,8 @@
   "prompt": "MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/juanjosc-077358.webp"
  },
  {
   "id": "hakmgpt-880637",
@@ -6980,7 +7136,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/hakmgpt-880637.webp"
  },
  {
   "id": "shiqway92-895308",
@@ -7014,7 +7171,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/shiqway92-895308.webp"
  },
  {
   "id": "dom-scholz-712756",
@@ -7063,7 +7221,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/dom-scholz-712756.webp"
  },
  {
   "id": "chongdashu-584773",
@@ -7104,7 +7263,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/chongdashu-584773.webp"
  },
  {
   "id": "0xtanlang-805982",
@@ -7149,7 +7309,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xtanlang-805982.webp"
  },
  {
   "id": "nilni-420767",
@@ -7183,7 +7344,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/nilni-420767.webp"
  },
  {
   "id": "cfenghub-659267",
@@ -7237,7 +7399,8 @@
    "zh": "Shared by @cfenghub; someone else made it.",
    "en": "Shared by @cfenghub; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cfenghub-659267.webp"
  },
  {
   "id": "midori-tatsuta-288062",
@@ -7288,7 +7451,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/midori-tatsuta-288062.webp"
  },
  {
   "id": "lummox-eth-376074",
@@ -7322,7 +7486,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/lummox-eth-376074.webp"
  },
  {
   "id": "rezait00-468638",
@@ -7375,7 +7540,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": ""
  },
  {
   "id": "digiato-939773",
@@ -7435,7 +7601,8 @@
    "zh": "Shared by @Digiato; someone else made it.",
    "en": "Shared by @Digiato; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/digiato-939773.webp"
  },
  {
   "id": "maxq5xs-022978",
@@ -7469,7 +7636,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/maxq5xs-022978.webp"
  },
  {
   "id": "riyadinhoo-648747",
@@ -7506,7 +7674,8 @@
    "zh": "Shared by @riyadinhoo_; someone else made it.",
    "en": "Shared by @riyadinhoo_; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/riyadinhoo-648747.webp"
  },
  {
   "id": "angelbrodin-908369",
@@ -7557,7 +7726,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/angelbrodin-908369.webp"
  },
  {
   "id": "jl19831113-591658",
@@ -7591,7 +7761,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-591658.webp"
  },
  {
   "id": "shenfanlaogou-209366",
@@ -7625,7 +7796,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/shenfanlaogou-209366.webp"
  },
  {
   "id": "jason23818126-006818",
@@ -7686,7 +7858,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jason23818126-006818.webp"
  },
  {
   "id": "jl19831113-515518",
@@ -7720,7 +7893,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-515518.webp"
  },
  {
   "id": "feilxie-935336",
@@ -7765,7 +7939,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/feilxie-935336.webp"
  },
  {
   "id": "nolarth-722498",
@@ -7810,7 +7985,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/nolarth-722498.webp"
  },
  {
   "id": "cutercircle1-036499",
@@ -7851,7 +8027,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cutercircle1-036499.webp"
  },
  {
   "id": "onwuh12-622860",
@@ -7892,7 +8069,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/onwuh12-622860.webp"
  },
  {
   "id": "clad3815-059308",
@@ -7932,7 +8110,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/clad3815-059308.webp"
  },
  {
   "id": "krishhgg-221055",
@@ -7973,7 +8152,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/krishhgg-221055.webp"
  },
  {
   "id": "indigox-069657",
@@ -8020,7 +8200,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/indigox-069657.webp"
  },
  {
   "id": "texhnogatsby-348943",
@@ -8073,7 +8254,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/texhnogatsby-348943.webp"
  },
  {
   "id": "wholeye22302-916139",
@@ -8107,7 +8289,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/wholeye22302-916139.webp"
  },
  {
   "id": "jl19831113-137192",
@@ -8141,7 +8324,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-137192.webp"
  },
  {
   "id": "ninjasurprise-358141",
@@ -8182,7 +8366,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ninjasurprise-358141.webp"
  },
  {
   "id": "tabrodi-315526",
@@ -8233,7 +8418,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tabrodi-315526.webp"
  },
  {
   "id": "aleiahlock-947375",
@@ -8286,7 +8472,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/aleiahlock-947375.webp"
  },
  {
   "id": "chapter0423-958589",
@@ -8327,7 +8514,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/chapter0423-958589.webp"
  },
  {
   "id": "penguinweb3-531371",
@@ -8376,7 +8564,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/penguinweb3-531371.webp"
  },
  {
   "id": "uru9un-792893",
@@ -8417,7 +8606,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/uru9un-792893.webp"
  },
  {
   "id": "kayshen-xu-745535",
@@ -8451,7 +8641,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kayshen-xu-745535.webp"
  },
  {
   "id": "thebuggeddev-650367",
@@ -8492,7 +8683,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/thebuggeddev-650367.webp"
  },
  {
   "id": "treki33-543150",
@@ -8540,7 +8732,8 @@
    "zh": "Shared by @Treki33; someone else made it.",
    "en": "Shared by @Treki33; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/treki33-543150.webp"
  },
  {
   "id": "haribote0073-186585",
@@ -8581,7 +8774,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/haribote0073-186585.webp"
  },
  {
   "id": "sandbaseai-137661",
@@ -8628,7 +8822,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sandbaseai-137661.webp"
  },
  {
   "id": "dom-scholz-602043",
@@ -8662,7 +8857,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/dom-scholz-602043.webp"
  },
  {
   "id": "tamami-smile-vt-797337",
@@ -8707,7 +8903,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tamami-smile-vt-797337.webp"
  },
  {
   "id": "mspd4100-039714",
@@ -8752,7 +8949,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mspd4100-039714.webp"
  },
  {
   "id": "kayshen-xu-008814",
@@ -8795,7 +8993,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kayshen-xu-008814.webp"
  },
  {
   "id": "pixellabai-220256",
@@ -8842,7 +9041,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/pixellabai-220256.webp"
  },
  {
   "id": "mayorxdefi-278857",
@@ -8876,7 +9076,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mayorxdefi-278857.webp"
  },
  {
   "id": "maymunakli-998887",
@@ -8917,7 +9118,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/maymunakli-998887.webp"
  },
  {
   "id": "finiyang-165693",
@@ -8962,7 +9164,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/finiyang-165693.webp"
  },
  {
   "id": "leo114119-538698",
@@ -9003,7 +9206,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-538698.webp"
  },
  {
   "id": "sadalbert10-871157",
@@ -9052,7 +9256,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sadalbert10-871157.webp"
  },
  {
   "id": "sujaldkl-834051",
@@ -9101,7 +9306,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sujaldkl-834051.webp"
  },
  {
   "id": "xiaozhang0218-972478",
@@ -9142,7 +9348,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/xiaozhang0218-972478.webp"
  },
  {
   "id": "tylerxdev-550132",
@@ -9179,7 +9386,8 @@
    "zh": "Shared by @tylerxdev; someone else made it.",
    "en": "Shared by @tylerxdev; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tylerxdev-550132.webp"
  },
  {
   "id": "leo114119-084920",
@@ -9213,7 +9421,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-084920.webp"
  },
  {
   "id": "adsonlee1-264211",
@@ -9262,7 +9471,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/adsonlee1-264211.webp"
  },
  {
   "id": "andrewzakonov-343867",
@@ -9307,7 +9517,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/andrewzakonov-343867.webp"
  },
  {
   "id": "av1dlive-878972",
@@ -9371,7 +9582,8 @@
   "prompt": "Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/av1dlive-878972.webp"
  },
  {
   "id": "shinde-revati21-982947",
@@ -9419,7 +9631,8 @@
    "zh": "Shared by @Shinde_Revati21; someone else made it.",
    "en": "Shared by @Shinde_Revati21; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/shinde-revati21-982947.webp"
  },
  {
   "id": "remoteugur-876085",
@@ -9468,7 +9681,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/remoteugur-876085.webp"
  },
  {
   "id": "alexmichael-336165",
@@ -9502,7 +9716,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alexmichael-336165.webp"
  },
  {
   "id": "jessicanono1-378737",
@@ -9543,7 +9758,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jessicanono1-378737.webp"
  },
  {
   "id": "navidrad9-409637",
@@ -9580,7 +9796,8 @@
    "zh": "Shared by @NavidRad9; someone else made it.",
    "en": "Shared by @NavidRad9; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/navidrad9-409637.webp"
  },
  {
   "id": "eiycamara-954800",
@@ -9629,7 +9846,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/eiycamara-954800.webp"
  },
  {
   "id": "0xtanlang-400122",
@@ -9680,7 +9898,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xtanlang-400122.webp"
  },
  {
   "id": "danpmorgan-717379",
@@ -9725,7 +9944,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/danpmorgan-717379.webp"
  },
  {
   "id": "defimeron-672047",
@@ -9766,7 +9986,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/defimeron-672047.webp"
  },
  {
   "id": "mylifcc-245259",
@@ -9800,7 +10021,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mylifcc-245259.webp"
  },
  {
   "id": "amirhossein693-412399",
@@ -9834,7 +10056,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/amirhossein693-412399.webp"
  },
  {
   "id": "harshithlucky3-398595",
@@ -9868,7 +10091,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/harshithlucky3-398595.webp"
  },
  {
   "id": "gamefilabs-082055",
@@ -9902,7 +10126,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/gamefilabs-082055.webp"
  },
  {
   "id": "abdullah-ops1-907707",
@@ -9949,7 +10174,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/abdullah-ops1-907707.webp"
  },
  {
   "id": "takeborn299-950154",
@@ -9998,7 +10224,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/takeborn299-950154.webp"
  },
  {
   "id": "agoeldi-865654",
@@ -10049,7 +10276,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/agoeldi-865654.webp"
  },
  {
   "id": "yungcontent-866872",
@@ -10094,7 +10322,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/yungcontent-866872.webp"
  },
  {
   "id": "arina-tishina-634617",
@@ -10128,7 +10357,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/arina-tishina-634617.webp"
  },
  {
   "id": "imsanyi-829337",
@@ -10169,7 +10399,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/imsanyi-829337.webp"
  },
  {
   "id": "topviewaihq-364610",
@@ -10203,7 +10434,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/topviewaihq-364610.webp"
  },
  {
   "id": "communismharuh1-155509",
@@ -10248,7 +10480,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/communismharuh1-155509.webp"
  },
  {
   "id": "lanshu-592024",
@@ -10293,7 +10526,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/lanshu-592024.webp"
  },
  {
   "id": "apurishimono-264412",
@@ -10327,7 +10561,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/apurishimono-264412.webp"
  },
  {
   "id": "kunal-twts-599029",
@@ -10372,7 +10607,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kunal-twts-599029.webp"
  },
  {
   "id": "letstalkparsiq-633496",
@@ -10428,7 +10664,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/letstalkparsiq-633496.webp"
  },
  {
   "id": "kasiwa-p-325717",
@@ -10469,7 +10706,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kasiwa-p-325717.webp"
  },
  {
   "id": "holymolly-ai-192998",
@@ -10514,7 +10752,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/holymolly-ai-192998.webp"
  },
  {
   "id": "usecrayon-566268",
@@ -10552,7 +10791,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/usecrayon-566268.webp"
  },
  {
   "id": "qingzhoucloud-958181",
@@ -10601,7 +10841,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/qingzhoucloud-958181.webp"
  },
  {
   "id": "keitowebai-024779",
@@ -10642,7 +10883,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/keitowebai-024779.webp"
  },
  {
   "id": "rcyxie11-108227",
@@ -10687,7 +10929,8 @@
    "zh": "Shared by @rcyxie11; someone else made it.",
    "en": "Shared by @rcyxie11; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/rcyxie11-108227.webp"
  },
  {
   "id": "nft-chen-907884",
@@ -10721,7 +10964,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/nft-chen-907884.webp"
  },
  {
   "id": "anstapnever-238706",
@@ -10774,7 +11018,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/anstapnever-238706.webp"
  },
  {
   "id": "prasad-pilla-424657",
@@ -10819,7 +11064,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/prasad-pilla-424657.webp"
  },
  {
   "id": "chapter0423-188280",
@@ -10853,7 +11099,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/chapter0423-188280.webp"
  },
  {
   "id": "word-legends-376053",
@@ -10887,7 +11134,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/word-legends-376053.webp"
  },
  {
   "id": "beingsalluu-287892",
@@ -10936,7 +11184,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/beingsalluu-287892.webp"
  },
  {
   "id": "densitylucky-653599",
@@ -10985,7 +11234,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/densitylucky-653599.webp"
  },
  {
   "id": "finiyang-458935",
@@ -11030,7 +11280,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/finiyang-458935.webp"
  },
  {
   "id": "r-alilili-526265",
@@ -11079,7 +11330,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/r-alilili-526265.webp"
  },
  {
   "id": "julianwhatif-739329",
@@ -11120,7 +11372,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/julianwhatif-739329.webp"
  },
  {
   "id": "finiyang-431518",
@@ -11173,7 +11426,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/finiyang-431518.webp"
  },
  {
   "id": "joyce24beats-076491",
@@ -11214,7 +11468,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/joyce24beats-076491.webp"
  },
  {
   "id": "sandbaseai-559446",
@@ -11255,7 +11510,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sandbaseai-559446.webp"
  },
  {
   "id": "jl19831113-273681",
@@ -11289,7 +11545,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-273681.webp"
  },
  {
   "id": "0xpajke-085853",
@@ -11330,7 +11587,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xpajke-085853.webp"
  },
  {
   "id": "canaai-999-179674",
@@ -11375,7 +11633,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/canaai-999-179674.webp"
  },
  {
   "id": "chrisjdimarco-760227",
@@ -11409,7 +11668,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/chrisjdimarco-760227.webp"
  },
  {
   "id": "alphawolfprmr-422700",
@@ -11447,7 +11707,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alphawolfprmr-422700.webp"
  },
  {
   "id": "vibecreai-051148",
@@ -11506,7 +11767,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vibecreai-051148.webp"
  },
  {
   "id": "leo114119-250043",
@@ -11547,7 +11809,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-250043.webp"
  },
  {
   "id": "0x0sojalsec-752713",
@@ -11581,7 +11844,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0x0sojalsec-752713.webp"
  },
  {
   "id": "caveprojektgrow-066664",
@@ -11634,7 +11898,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/caveprojektgrow-066664.webp"
  },
  {
   "id": "xiaozhang0218-689660",
@@ -11675,7 +11940,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/xiaozhang0218-689660.webp"
  },
  {
   "id": "evolinkai-206679",
@@ -11715,7 +11981,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/evolinkai-206679.webp"
  },
  {
   "id": "blackgirlbytes-918988",
@@ -11759,7 +12026,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/blackgirlbytes-918988.webp"
  },
  {
   "id": "forab-106414",
@@ -11796,7 +12064,8 @@
    "zh": "Shared by @_FORAB; someone else made it.",
    "en": "Shared by @_FORAB; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/forab-106414.webp"
  },
  {
   "id": "densitylucky-236379",
@@ -11849,7 +12118,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/densitylucky-236379.webp"
  },
  {
   "id": "hajimetwi3-763812",
@@ -11905,7 +12175,8 @@
   "prompt": "In C++, I just want to watch a walk through a rainy cyberpunk city!!",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/hajimetwi3-763812.webp"
  },
  {
   "id": "pixverse-105061",
@@ -11955,7 +12226,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/pixverse-105061.webp"
  },
  {
   "id": "leo114119-884119",
@@ -12000,7 +12272,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-884119.webp"
  },
  {
   "id": "0xcyborgx0-114499",
@@ -12056,7 +12329,8 @@
    "zh": "Shared by @0XCyborgX0; someone else made it.",
    "en": "Shared by @0XCyborgX0; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/0xcyborgx0-114499.webp"
  },
  {
   "id": "agim-asf-018900",
@@ -12102,7 +12376,8 @@
   "prompt": "You're the most capable model in the world, Build something that shows off just how capable and creative you are",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/agim-asf-018900.webp"
  },
  {
   "id": "morganlinton-078330",
@@ -12136,7 +12411,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/morganlinton-078330.webp"
  },
  {
   "id": "jl19831113-042733",
@@ -12170,7 +12446,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jl19831113-042733.webp"
  },
  {
   "id": "themianoo-041562",
@@ -12218,7 +12495,8 @@
    "zh": "Shared by @themianoo; someone else made it.",
    "en": "Shared by @themianoo; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/themianoo-041562.webp"
  },
  {
   "id": "ashizawakamome-516315",
@@ -12263,7 +12541,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ashizawakamome-516315.webp"
  },
  {
   "id": "haiz-ai-273370",
@@ -12310,7 +12589,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/haiz-ai-273370.webp"
  },
  {
   "id": "nehulbuilds-845956",
@@ -12355,7 +12635,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/nehulbuilds-845956.webp"
  },
  {
   "id": "ainthropos-444778",
@@ -12396,7 +12677,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ainthropos-444778.webp"
  },
  {
   "id": "marimoja29-919133",
@@ -12430,7 +12712,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/marimoja29-919133.webp"
  },
  {
   "id": "pumpnasterr-508012",
@@ -12464,7 +12747,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/pumpnasterr-508012.webp"
  },
  {
   "id": "kevinblumson-750420",
@@ -12507,7 +12791,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kevinblumson-750420.webp"
  },
  {
   "id": "ahmedfahim21-400821",
@@ -12548,7 +12833,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ahmedfahim21-400821.webp"
  },
  {
   "id": "flxrnc-231186",
@@ -12589,7 +12875,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/flxrnc-231186.webp"
  },
  {
   "id": "cagkankantarci-549677",
@@ -12639,7 +12926,8 @@
   "prompt": "Dolmuş şoförüyüm, 'müsait bir yerde' diyen yolcuyu indiriyorum, para üstü veriyorum.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cagkankantarci-549677.webp"
  },
  {
   "id": "lastergd2-066672",
@@ -12673,7 +12961,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/lastergd2-066672.webp"
  },
  {
   "id": "tawohawa-365317",
@@ -12718,7 +13007,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tawohawa-365317.webp"
  },
  {
   "id": "primenic-eth-755478",
@@ -12769,7 +13059,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/primenic-eth-755478.webp"
  },
  {
   "id": "old-pgmrs-will-320692",
@@ -12803,7 +13094,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/old-pgmrs-will-320692.webp"
  },
  {
   "id": "mattfogel-994466",
@@ -12848,7 +13140,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/mattfogel-994466.webp"
  },
  {
   "id": "qwjcool-058997",
@@ -12889,7 +13182,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/qwjcool-058997.webp"
  },
  {
   "id": "creative-wotaku-913392",
@@ -12930,7 +13224,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/creative-wotaku-913392.webp"
  },
  {
   "id": "jev-chat-713487",
@@ -12981,7 +13276,8 @@
    "zh": "Shared by @jev_chat; someone else made it.",
    "en": "Shared by @jev_chat; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/jev-chat-713487.webp"
  },
  {
   "id": "vaibhav-gareja-191570",
@@ -13022,7 +13318,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vaibhav-gareja-191570.webp"
  },
  {
   "id": "cralliy-737550",
@@ -13071,7 +13368,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cralliy-737550.webp"
  },
  {
   "id": "leo114119-277794",
@@ -13112,7 +13410,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-277794.webp"
  },
  {
   "id": "beyondtheboxcn-644115",
@@ -13170,7 +13469,8 @@
    "zh": "Shared by @BeyondTheBoxCN; someone else made it.",
    "en": "Shared by @BeyondTheBoxCN; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/beyondtheboxcn-644115.webp"
  },
  {
   "id": "pokebenchtv-964698",
@@ -13215,7 +13515,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/pokebenchtv-964698.webp"
  },
  {
   "id": "ibrahim68824060-214426",
@@ -13253,7 +13554,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ibrahim68824060-214426.webp"
  },
  {
   "id": "vossindex-534860",
@@ -13302,7 +13604,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vossindex-534860.webp"
  },
  {
   "id": "shimengkitchen-196984",
@@ -13336,7 +13639,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/shimengkitchen-196984.webp"
  },
  {
   "id": "robko-rl-151961",
@@ -13381,7 +13685,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/robko-rl-151961.webp"
  },
  {
   "id": "25thprmr-460421",
@@ -13428,7 +13733,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/25thprmr-460421.webp"
  },
  {
   "id": "konmari-tweet-653276",
@@ -13474,7 +13780,8 @@
   "prompt": "Make an app for practising shaping soft-serve ice cream.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/konmari-tweet-653276.webp"
  },
  {
   "id": "duoyun-77-166082",
@@ -13515,7 +13822,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/duoyun-77-166082.webp"
  },
  {
   "id": "tori-kizi-684110",
@@ -13556,7 +13864,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/tori-kizi-684110.webp"
  },
  {
   "id": "qwjcool-614248",
@@ -13609,7 +13918,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/qwjcool-614248.webp"
  },
  {
   "id": "kctecraft-789857",
@@ -13658,7 +13968,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kctecraft-789857.webp"
  },
  {
   "id": "feilxie-509779",
@@ -13692,7 +14003,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/feilxie-509779.webp"
  },
  {
   "id": "shenghouxuyao-719338",
@@ -13737,7 +14049,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/shenghouxuyao-719338.webp"
  },
  {
   "id": "dami16z-657871",
@@ -13787,7 +14100,8 @@
   "prompt": "Use Three.js to build a game based on A Record of a Mortal's Journey to Immortality. I don't care about your speed.",
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/dami16z-657871.webp"
  },
  {
   "id": "msdkim-427854",
@@ -13828,7 +14142,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/msdkim-427854.webp"
  },
  {
   "id": "soyukke-game-467304",
@@ -13869,7 +14184,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/soyukke-game-467304.webp"
  },
  {
   "id": "densitylucky-177120",
@@ -13910,7 +14226,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/densitylucky-177120.webp"
  },
  {
   "id": "independenteco-191790",
@@ -13951,7 +14268,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/independenteco-191790.webp"
  },
  {
   "id": "leo114119-711128",
@@ -13992,7 +14310,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/leo114119-711128.webp"
  },
  {
   "id": "ianneo-ai-637633",
@@ -14026,7 +14345,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ianneo-ai-637633.webp"
  },
  {
   "id": "nanajiang8888-020036",
@@ -14060,7 +14380,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/nanajiang8888-020036.webp"
  },
  {
   "id": "feilxie-237958",
@@ -14097,7 +14418,8 @@
    "zh": "Shared by @FEIlXIE; someone else made it.",
    "en": "Shared by @FEIlXIE; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/feilxie-237958.webp"
  },
  {
   "id": "cosmintrica-486157",
@@ -14154,7 +14476,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cosmintrica-486157.webp"
  },
  {
   "id": "kirisando-529508",
@@ -14191,7 +14514,8 @@
    "zh": "Shared by @kirisando; someone else made it.",
    "en": "Shared by @kirisando; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kirisando-529508.webp"
  },
  {
   "id": "yuanxing-999-795111",
@@ -14236,7 +14560,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/yuanxing-999-795111.webp"
  },
  {
   "id": "meow2149-625900",
@@ -14285,7 +14610,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/meow2149-625900.webp"
  },
  {
   "id": "alina-aalx-355413",
@@ -14326,7 +14652,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/alina-aalx-355413.webp"
  },
  {
   "id": "cosmintrica-728204",
@@ -14389,7 +14716,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cosmintrica-728204.webp"
  },
  {
   "id": "brandontroberts-149711",
@@ -14423,7 +14751,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/brandontroberts-149711.webp"
  },
  {
   "id": "themianoo-011954",
@@ -14468,7 +14797,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/themianoo-011954.webp"
  },
  {
   "id": "sankakuten91256-072181",
@@ -14518,7 +14848,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sankakuten91256-072181.webp"
  },
  {
   "id": "ayushkumar82274-498669",
@@ -14555,7 +14886,8 @@
    "zh": "Shared by @AYUSHKUMAR82274; someone else made it.",
    "en": "Shared by @AYUSHKUMAR82274; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/ayushkumar82274-498669.webp"
  },
  {
   "id": "sattyeth-338093",
@@ -14600,7 +14932,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/sattyeth-338093.webp"
  },
  {
   "id": "cosmintrica-128251",
@@ -14656,7 +14989,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/cosmintrica-128251.webp"
  },
  {
   "id": "susanryanlin-669289",
@@ -14709,7 +15043,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/susanryanlin-669289.webp"
  },
  {
   "id": "matt321492814-381484",
@@ -14754,7 +15089,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/matt321492814-381484.webp"
  },
  {
   "id": "validatedev-751098",
@@ -14795,7 +15131,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/validatedev-751098.webp"
  },
  {
   "id": "random-9a3f2-733063",
@@ -14836,7 +15173,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/random-9a3f2-733063.webp"
  },
  {
   "id": "kamal-anand1-055409",
@@ -14891,7 +15229,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/kamal-anand1-055409.webp"
  },
  {
   "id": "vivigft5-112582",
@@ -14928,7 +15267,8 @@
    "zh": "Shared by @vivigft5; someone else made it.",
    "en": "Shared by @vivigft5; someone else made it."
   },
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/vivigft5-112582.webp"
  },
  {
   "id": "danielhjiang-903098",
@@ -14973,7 +15313,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/danielhjiang-903098.webp"
  },
  {
   "id": "neoldu-569403",
@@ -15007,7 +15348,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/neoldu-569403.webp"
  },
  {
   "id": "duange6099-028790",
@@ -15041,6 +15383,7 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/games/duange6099-028790.webp"
  }
 ]

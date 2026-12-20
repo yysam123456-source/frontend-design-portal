@@ -38,7 +38,8 @@
   "prompt": null,
   "recipe": "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/gpt-6-3-astra-launch-film.md",
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/gpt-6-3-astra-launch-film.webp"
  },
  {
   "id": "openaidevs-945381",
@@ -72,7 +73,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/openaidevs-945381.webp"
  },
  {
   "id": "chatgpt-140040",
@@ -113,7 +115,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/official/chatgpt-140040.webp"
  },
  {
   "id": "openai-823298",
@@ -147,7 +150,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/openai-823298.webp"
  },
  {
   "id": "chatgpt-703535",
@@ -183,7 +187,8 @@
   "note": null,
   "vs": [
    "GPT-6.2"
-  ]
+  ],
+  "thumb": "thumbs/astra/official/chatgpt-703535.webp"
  },
  {
   "id": "openaidevs-729453",
@@ -232,7 +237,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/openaidevs-729453.webp"
  },
  {
   "id": "openaidevs-320247",
@@ -277,7 +283,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/openaidevs-320247.webp"
  },
  {
   "id": "chatgpt-882591",
@@ -311,7 +318,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/chatgpt-882591.webp"
  },
  {
   "id": "openaidevs-233146",
@@ -350,7 +358,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/openaidevs-233146.webp"
  },
  {
   "id": "victornunez-886877",
@@ -384,7 +393,8 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/victornunez-886877.webp"
  },
  {
   "id": "dylanabruscato-380497",
@@ -418,6 +428,7 @@
   "prompt": null,
   "recipe": null,
   "note": null,
-  "vs": []
+  "vs": [],
+  "thumb": "thumbs/astra/official/dylanabruscato-380497.webp"
  }
 ]

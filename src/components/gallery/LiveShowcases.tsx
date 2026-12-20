@@ -1,5 +1,5 @@
 import { CATEGORY_META_MAP } from './categoryMeta'
-import { LIVE_ACCENT, normalizeText, type Work } from './data'
+import { assetUrl, LIVE_ACCENT, normalizeText, type Work } from './data'
 import MechaDisassembly from '../showcases/MechaDisassembly'
 import OrbitalViz from '../OrbitalViz'
 import KeyboardConfigShowcase from '../KeyboardConfigShowcase'
@@ -463,6 +463,8 @@ export function buildLiveWork(entry: LiveShowcase, order: number, stackLabels: M
     icon: entry.icon,
     liveId: entry.id,
     keywords: [...entry.keywords, ...entry.tags, entry.group],
+    preview: assetUrl(`thumbs/live/${entry.id}.webp`),
+    poster: assetUrl(`thumbs/live/${entry.id}.jpg`),
     links: [{ label: 'Live', url: `/live/${entry.id}/` }],
     tools: [],
     authorSays: [],

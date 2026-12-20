@@ -58,3 +58,24 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-ink-subtle);
 }
+
+/* Editor's Picks rail: always-visible, draggable scrollbar so horizontal overflow is discoverable */
+.picker-rail {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) rgba(255, 255, 255, 0.04);
+  overscroll-behavior-x: contain;
+}
+.picker-rail::-webkit-scrollbar {
+  height: 8px;
+}
+.picker-rail::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+.picker-rail::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+}
+.picker-rail::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 179, 138, 0.65);
+}
