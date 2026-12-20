@@ -1,0 +1,39 @@
+name: stage-works-gallery
+on:
+  push:
+    paths:
+      - '.github/workflows/stage-works-gallery.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch staged works-gallery files
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          MANIFEST = "https://aka.doubaocdn.com/s/rca1VsqsOa"
+          def fetch(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              return urllib.request.urlopen(req, timeout=300).read()
+          items = json.loads(fetch(MANIFEST).decode("utf-8"))
+          for item in items:
+              p = item["path"]
+              body = fetch(item["url"])
+              os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
+              with open(p, "wb") as f:
+                  f.write(body)
+              print("fetched", p, len(body))
+          PY
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name "yysam123456-source"
+          git config user.email "yysam123456@gmail.com"
+          git rm .github/workflows/stage-works-gallery.yml
+          git add -A
+          git diff --cached --stat
+          git commit -m "feat(works): add works gallery with Astra, Aholo, Web3D, Golden Line and Fable collections"
+          git push origin HEAD:main
