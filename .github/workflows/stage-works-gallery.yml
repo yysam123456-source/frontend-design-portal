@@ -12,24 +12,24 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch staged works-gallery files
         run: |
-          python3 - <<'PY'
-          import json, os, urllib.request
-          MANIFEST = "https://aka.doubaocdn.com/s/rca1VsqsOa"
-          def fetch(url):
-              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-              return urllib.request.urlopen(req, timeout=300).read()
-          items = json.loads(fetch(MANIFEST).decode("utf-8"))
-          for item in items:
-              p = item["path"]
-              body = fetch(item["url"])
-              os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
-              with open(p, "wb") as f:
-                  f.write(body)
-              print("fetched", p, len(body))
+          set -euo pipefail
+          curl -fsSL --retry 3 --retry-delay 2 --max-time 60 -o /tmp/manifest.json "https://filebin.net/works-staging-1797766352/works-manifest.json"
+          head -c 120 /tmp/manifest.json; echo
+          python3 - <<'PY' > /tmp/files.tsv
+          import json
+          for it in json.load(open('/tmp/manifest.json')):
+              print(f"{it['path']}\t{it['url']}\t{it.get('size', 0)}")
           PY
+          while IFS=$'\t' read -r p u sz; do
+            mkdir -p "$(dirname "$p")"
+            curl -fsSL --retry 3 --retry-delay 2 --max-time 120 -o "$p" "$u"
+            got=$(wc -c < "$p")
+            echo "got $p $got / expected $sz"
+            if [ "$sz" != "0" ] && [ "$got" != "$sz" ]; then echo "size mismatch for $p"; exit 1; fi
+          done < /tmp/files.tsv
       - name: Commit and push
         run: |
-          set -e
+          set -euo pipefail
           git config user.name "yysam123456-source"
           git config user.email "yysam123456@gmail.com"
           git rm .github/workflows/stage-works-gallery.yml
