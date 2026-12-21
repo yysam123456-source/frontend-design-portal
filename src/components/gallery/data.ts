@@ -161,6 +161,69 @@ export interface Work {
   icon?: string
   credit?: string
   keywords?: string[]
+  /* ── editorial taxonomy (enriched at load time from gallery/taxonomy.json) ── */
+  cat8?: string
+  cat8Label?: string
+  cat8Color?: string
+  themes?: string[]
+  lenses?: string[]
+  /** T0 animated capture · T1 real static capture · T2 original video/author shot · T3 no preview */
+  tier?: 'T0' | 'T1' | 'T2' | 'T3'
+  qualityScore?: number
+  animated?: boolean
+  editorNote?: string
+  editorWeek?: string
+  pickLens?: string
+  /** Average RGB colour of the cached preview, used as LQIP while the image loads */
+  lqip?: string
+  rising?: boolean
+}
+
+export interface TaxonomyCategory {
+  id: string
+  label: string
+  color: string
+}
+
+export interface TaxonomyWork {
+  kind: 'work' | 'live'
+  source: string
+  cat8: string
+  themes: string[]
+  lenses: string[]
+  oldCat: string
+  rank: number
+  forms: string[]
+  preview: boolean
+  animated: boolean
+  likes?: number
+  posted?: string
+  score: number
+  editorPick?: boolean
+  editorNote?: string
+  pickLens?: string
+  pickWeek?: string
+}
+
+export interface TaxonomyFile {
+  generatedAt: string
+  categories: TaxonomyCategory[]
+  themes: string[]
+  lenses: Array<{ id: string; label: string; sub: string }>
+  works: Record<string, TaxonomyWork>
+}
+
+export interface EditorialPick {
+  key: string
+  note: string
+  lens: string
+  week: string
+}
+
+export interface EditorialFile {
+  generatedAt: string
+  week: string
+  picks: EditorialPick[]
 }
 
 export const CURATED_FILES: Record<string, string> = {
@@ -378,13 +441,21 @@ export interface GalleryData {
   astraMeta: AstraMeta
   astraWorks: Work[]
   curated: Work[]
+  taxonomy: TaxonomyFile
+  editorial: EditorialFile
+  colors: Record<string, string>
+  categoryMap: Map<string, TaxonomyCategory>
+  taxonomyMap: Map<string, TaxonomyWork>
 }
 
-/** Load all sources in one pass: index + astra meta + 12 category files + 4 curated collections (~3MB) */
+/** Load all sources in one pass: index + astra meta + 12 category files + 4 curated collections + gallery taxonomy (~3.2MB) */
 export async function loadGalleryData(): Promise<GalleryData> {
-  const [index, astraMeta] = await Promise.all([
+  const [index, astraMeta, taxonomy, editorial, colors] = await Promise.all([
     getJson<WorksIndex>(dataUrl('works/index.json')),
     getJson<AstraMeta>(dataUrl('astra-works/meta.json')),
+    getJson<TaxonomyFile>(dataUrl('gallery/taxonomy.json')),
+    getJson<EditorialFile>(dataUrl('gallery/editorial.json')),
+    getJson<Record<string, string>>(dataUrl('gallery/colors.json')),
   ])
 
   const catMap = new Map(astraMeta.categories.map((cat) => [cat.id, cat]))
@@ -414,5 +485,141 @@ export async function loadGalleryData(): Promise<GalleryData> {
     curated.push(...rows)
   })
 
-  return { index, astraMeta, astraWorks, curated }
+  const categoryMap = new Map(taxonomy.categories.map((c) => [c.id, c]))
+  const taxonomyMap = new Map(Object.entries(taxonomy.works))
+  return { index, astraMeta, astraWorks, curated, taxonomy, editorial, colors, categoryMap, taxonomyMap }
+}
+
+/* ───────────────────────────────────────────── editorial enrichment */
+
+export function hasPreviewImage(w: Work): boolean {
+  return Boolean(w.preview || w.cover)
+}
+
+export function enrichWorks(works: Work[], data: GalleryData): Work[] {
+  const { taxonomyMap, categoryMap, colors } = data
+
+  for (const w of works) {
+    const tx = taxonomyMap.get(w.key)
+    const cat = tx ? categoryMap.get(tx.cat8) : undefined
+    w.cat8 = tx?.cat8 ?? cat?.id ?? 'visuals'
+    w.cat8Label = categoryMap.get(w.cat8)?.label ?? cat?.label ?? 'Visual Art & Image'
+    w.cat8Color = categoryMap.get(w.cat8)?.color ?? cat?.color ?? ACCENT
+    w.themes = tx?.themes ?? ['Experimental']
+    w.lenses = tx?.lenses ?? ['explore']
+    w.animated = Boolean(w.preview)
+    w.tier = w.preview ? 'T0' : w.cover ? 'T1' : w.video ? 'T2' : 'T3'
+    w.qualityScore = tx?.score ?? 0
+    w.editorNote = tx?.editorNote
+    w.editorWeek = tx?.pickWeek
+    w.pickLens = tx?.pickLens
+    if (tx?.editorPick) w.editorPick = true
+    const rel = w.cover ? w.cover.split('/thumbs/')[1] : undefined
+    if (rel) w.lqip = colors[`thumbs/${rel}`]
+    // append taxonomy words to the search blob so category + theme searches work
+    w.searchBlob = blobOf([
+      w.searchBlob,
+      w.cat8Label,
+      (w.themes ?? []).join(' '),
+      w.animated ? 'animated moving video' : '',
+      w.tier === 'T3' ? 'no preview' : 'preview ready',
+    ])
+  }
+  return works
+}
+
+/* ───────────────────────────────────────────── search + editorial helpers */
+
+const SEARCH_SYNONYMS: Record<string, string[]> = {
+  '3d': ['webgl', 'threejs', 'three.js', 'webgpu', 'spatial', 'glsl'],
+  webgl: ['3d', 'threejs', 'three.js', 'shader'],
+  threejs: ['3d', 'three.js', 'webgl', 'webgpu'],
+  agent: ['agents', 'workflow', 'mcp', 'automation', 'agentic'],
+  agents: ['agent', 'workflow', 'mcp', 'automation'],
+  video: ['motion', 'animation', 'film', 'clip'],
+  motion: ['video', 'animation', 'film', 'kinetic'],
+  game: ['games', 'playable', 'gameplay', 'arcade'],
+  games: ['game', 'playable', 'gameplay', 'arcade'],
+  ui: ['interface', 'web', 'design system', 'component'],
+  web: ['website', 'ui', 'landing', 'interface'],
+  ai: ['prompt', 'agent', 'generated', 'llm'],
+  prompt: ['ai', 'one shot', 'generated', 'llm'],
+  music: ['audio', 'sound', 'song', 'piano'],
+  audio: ['music', 'sound', 'song', 'voice'],
+  data: ['dataviz', 'chart', 'visualization', 'map'],
+  shader: ['glsl', 'webgl', 'webgpu', 'threejs'],
+  animated: ['preview', 'animation', 'moving'],
+}
+
+/** Split raw query into normalised terms, preserving synonym expansion per term. */
+export function queryTermGroups(query: string): string[][] {
+  return query
+    .trim()
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((term) => {
+      const base = normalizeText(term)
+      const extra = SEARCH_SYNONYMS[base] ?? []
+      return Array.from(new Set([base, ...extra.map(normalizeText)].filter(Boolean)))
+    })
+    .filter((group) => group.length > 0)
+}
+
+export function matchesTerms(work: Work, groups: string[][]): boolean {
+  if (groups.length === 0) return true
+  return groups.every((group) => group.some((term) => work.searchBlob.includes(term)))
+}
+
+/**
+ * Pick the weekly Editor's Picks set with diversity constraints:
+ * max 2 per source, max 3 per top-level category, max 1 per author.
+ * A soft second pass fills the remaining slots when a source has only one eligible work.
+ */
+export function selectWeeklyPicks(
+  editorial: EditorialFile,
+  byKey: Map<string, Work>,
+  limit = 12
+): Work[] {
+  const picked: Work[] = []
+  const pickedKeys = new Set<string>()
+  const sourceCount = new Map<string, number>()
+  const catCount = new Map<string, number>()
+  const authorCount = new Map<string, number>()
+  const candidates = editorial.picks
+    .map((p) => byKey.get(p.key))
+    .filter((w): w is Work => Boolean(w))
+
+  const tryAdd = (w: Work, sourceCap: number) => {
+    if (picked.length >= limit || pickedKeys.has(w.key)) return false
+    const src = w.collection
+    const cat = w.cat8 ?? 'visuals'
+    const author = (w.author || w.key).toLowerCase()
+    if ((sourceCount.get(src) ?? 0) >= sourceCap) return false
+    if ((catCount.get(cat) ?? 0) >= 3) return false
+    if ((authorCount.get(author) ?? 0) >= 1) return false
+    picked.push(w)
+    pickedKeys.add(w.key)
+    sourceCount.set(src, (sourceCount.get(src) ?? 0) + 1)
+    catCount.set(cat, (catCount.get(cat) ?? 0) + 1)
+    authorCount.set(author, (authorCount.get(author) ?? 0) + 1)
+    return true
+  }
+
+  for (const w of candidates) tryAdd(w, 2)
+  for (const w of candidates) tryAdd(w, 99)
+  for (const w of candidates) if (picked.length < limit && !pickedKeys.has(w.key)) { picked.push(w); pickedKeys.add(w.key) }
+  return picked
+}
+
+export function pickCatalog(work: Work): Array<{ label: string; value: string }> {
+  const out: Array<{ label: string; value: string }> = []
+  out.push({ label: 'Medium', value: work.collection === 'live' ? 'Runnable Live Demo' : work.collection === 'astra' ? 'Astra Community Index' : work.collection === 'fable' ? 'Claude Fable HTML Study' : work.collection === 'aholo' ? 'Aholo Hackathon Pick' : work.collection === 'web3d' ? 'Web3D Club Daily' : 'The Golden Line' })
+  if (work.preview) out.push({ label: 'Preview', value: 'Animated WebP capture (loops in view)' })
+  else if (work.cover) out.push({ label: 'Preview', value: 'Cached original screenshot' })
+  else out.push({ label: 'Preview', value: 'No local preview — opens at source' })
+  if (work.forms.length > 0) out.push({ label: 'Artifacts', value: work.forms.join(' · ') })
+  if (work.stacks.length > 0) out.push({ label: 'Stack', value: work.stacks.slice(0, 4).join(' · ') })
+  if (work.tools.length > 0) out.push({ label: 'Tools', value: work.tools.slice(0, 4).join(' · ') })
+  return out
 }

@@ -79,3 +79,12 @@ body {
 .picker-rail::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 179, 138, 0.65);
 }
+
+/* Site navigation: keep the four top-level tabs usable on narrow screens */
+.nav-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.nav-scroll::-webkit-scrollbar {
+  display: none;
+}

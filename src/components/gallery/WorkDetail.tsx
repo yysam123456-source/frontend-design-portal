@@ -5,8 +5,13 @@ import {
   ChevronLeft,
   ChevronRight,
   Copy,
+  ExternalLink,
   Eye,
+  Flag,
   Heart,
+  Lightbulb,
+  Play,
+  Sparkles,
   X as XIcon,
 } from 'lucide-react'
 import {
@@ -14,6 +19,7 @@ import {
   formatDate,
   hostHint,
   MONO,
+  pickCatalog,
   withAlpha,
   type CollectionMeta,
   type RawLink,
@@ -30,6 +36,13 @@ function MetaRow({ label, children }: { label: string; children: ReactNode }) {
   )
 }
 
+function tierLabel(work: Work): string {
+  if (work.tier === 'T0' || work.preview) return 'Animated capture'
+  if (work.tier === 'T1' || work.cover) return 'Real screenshot'
+  if (work.tier === 'T2' || work.video) return 'Source video'
+  return 'No local preview'
+}
+
 export default function WorkDetail({
   work,
   collection,
@@ -41,6 +54,11 @@ export default function WorkDetail({
   onClose,
   onPrev,
   onNext,
+  similar = [],
+  favorite = false,
+  onToggleFavorite,
+  onOpenWork,
+  onRunLive,
 }: {
   work: Work
   collection: CollectionMeta | undefined
@@ -52,9 +70,14 @@ export default function WorkDetail({
   onClose: () => void
   onPrev: () => void
   onNext: () => void
+  similar?: Work[]
+  favorite?: boolean
+  onToggleFavorite?: (work: Work) => void
+  onOpenWork?: (work: Work) => void
+  onRunLive?: (work: Work) => void
 }) {
   const [videoFailed, setVideoFailed] = useState(false)
-  const color = work.categoryColor ?? accent
+  const color = work.cat8Color ?? work.categoryColor ?? accent
   const showVideo = Boolean(work.video) && !videoFailed
   const badges = [...work.forms].sort((a, b) => FORM_ORDER.indexOf(a) - FORM_ORDER.indexOf(b))
 
@@ -77,7 +100,18 @@ export default function WorkDetail({
     return counts
   }, [orderedLinks])
 
-  const primaryIdx = orderedLinks.findIndex((l) => l.label === 'Demo')
+  const primaryIdx = orderedLinks.findIndex((l) =>
+    ['DEMO', 'LIVE', 'PLAY', 'CODE'].includes(l.label.toUpperCase())
+  )
+  const primaryLink = primaryIdx >= 0 ? orderedLinks[primaryIdx] : orderedLinks[0]
+  const catalog = useMemo(() => pickCatalog(work), [work])
+  const why = work.editorNote || work.note || ''
+  const reportHref = `https://github.com/yysam123456-source/frontend-design-portal/issues/new?title=${encodeURIComponent(
+    `Broken link: ${work.title}`
+  )}&body=${encodeURIComponent(`Work: ${work.title}\nKey: ${work.key}\nURL: ${typeof window !== 'undefined' ? window.location.href : ''}\n\nWhat is broken?\n`)}`
+  const artifactLinks = orderedLinks.filter((l) =>
+    ['Prompt', 'Recipe', 'Code', 'Demo', 'Live', 'Source'].some((k) => l.label.toLowerCase().includes(k.toLowerCase()))
+  )
 
   return (
     <div
@@ -115,7 +149,17 @@ export default function WorkDetail({
 
             <div className="absolute left-4 top-4 flex flex-wrap items-center gap-1.5">
               <span
-                className="rounded-md border border-white/15 bg-black/60 px-2 py-1 text-[10px] font-semibold tracking-[0.12em] text-white/85 backdrop-blur-md"
+                className="rounded-md border px-2 py-1 text-[10px] font-semibold tracking-[0.06em] backdrop-blur-md"
+                style={{
+                  borderColor: withAlpha(color, 0.45),
+                  background: withAlpha(color, 0.18),
+                  color: withAlpha(color, 1),
+                }}
+              >
+                {work.cat8Label}
+              </span>
+              <span
+                className="rounded-md border border-white/15 bg-black/60 px-2 py-1 text-[10px] font-semibold tracking-[0.1em] text-white/85 backdrop-blur-md"
                 style={{ fontFamily: MONO }}
               >
                 #{work.rank}
@@ -134,7 +178,7 @@ export default function WorkDetail({
               )}
               {work.editorPick && (
                 <span className="rounded-md border border-amber-200/40 bg-amber-300/20 px-2 py-1 text-[10px] font-semibold text-amber-100 backdrop-blur-md">
-                  Editor's Pick
+                  ★ Editor's Pick
                 </span>
               )}
             </div>
@@ -174,6 +218,14 @@ export default function WorkDetail({
                 {position + 1} / {total}
               </div>
             )}
+            {work.preview && (
+              <div
+                className="pointer-events-none absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full border border-[#9af7ff]/35 bg-black/60 px-2.5 py-1 text-[9.5px] font-semibold uppercase tracking-[0.12em] text-[#c9fbff] backdrop-blur-md"
+                style={{ fontFamily: MONO }}
+              >
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#9af7ff]" /> Animated preview
+              </div>
+            )}
           </div>
 
           {/* body */}
@@ -193,12 +245,87 @@ export default function WorkDetail({
                 <p className="mt-1.5 text-[12.5px] text-white/[0.42]">{work.titleAlt}</p>
               )}
 
+              {/* primary action bar */}
+              <div className="mt-4 flex flex-wrap items-center gap-2">
+                {primaryLink && (
+                  <a
+                    href={primaryLink.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex h-10 items-center gap-2 rounded-xl px-4 text-[12.5px] font-bold text-[#05100a] transition-opacity hover:opacity-90"
+                    style={{ background: accent }}
+                  >
+                    {primaryLink.label.toLowerCase().includes('live') ? (
+                      <Play size={13} fill="currentColor" />
+                    ) : (
+                      <ExternalLink size={13} />
+                    )}
+                    {primaryLink.label.toLowerCase().includes('live') ? 'Run live demo' : `Open ${primaryLink.label}`}
+                  </a>
+                )}
+                {work.kind === 'live' && work.liveId && onRunLive && (
+                  <button
+                    type="button"
+                    onClick={() => onRunLive(work)}
+                    className="inline-flex h-10 items-center gap-2 rounded-xl bg-[#ff6a3d] px-4 text-[12.5px] font-bold text-[#190803]"
+                  >
+                    <Play size={13} fill="currentColor" /> Run live demo
+                  </button>
+                )}
+                {onToggleFavorite && (
+                  <button
+                    type="button"
+                    onClick={() => onToggleFavorite(work)}
+                    aria-pressed={favorite}
+                    className={`inline-flex h-10 items-center gap-2 rounded-xl border px-3.5 text-[12px] font-semibold transition-colors ${
+                      favorite
+                        ? 'border-amber-300/45 bg-amber-300/15 text-amber-100'
+                        : 'border-white/12 bg-white/[0.04] text-white/70 hover:border-white/30 hover:text-white'
+                    }`}
+                  >
+                    <Heart size={13} fill={favorite ? 'currentColor' : 'none'} />
+                    {favorite ? 'Saved' : 'Save'}
+                  </button>
+                )}
+              </div>
+
               <div className="mt-4 space-y-2.5">
                 <p className="text-[13.5px] leading-7 text-white/[0.76]">{work.summary}</p>
                 {work.summaryAlt && (
                   <p className="text-[12px] leading-6 text-white/[0.38]">{work.summaryAlt}</p>
                 )}
               </div>
+
+              {why && (
+                <section
+                  className="mt-6 rounded-2xl border p-4"
+                  style={{ borderColor: withAlpha(color, 0.28), background: withAlpha(color, 0.07) }}
+                >
+                  <h3 className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.24em] text-white/55">
+                    <Lightbulb size={12} style={{ color }} /> Why it matters
+                  </h3>
+                  <p className="mt-2 text-[13px] leading-6 text-white/80">{why}</p>
+                </section>
+              )}
+
+              <section className="mt-6">
+                <h3 className="text-[10px] font-semibold uppercase tracking-[0.24em] text-white/35">
+                  What makes it work
+                </h3>
+                <dl className="mt-2.5 grid gap-2 sm:grid-cols-2">
+                  {catalog.map((row) => (
+                    <div
+                      key={row.label}
+                      className="rounded-xl border border-white/[0.07] bg-white/[0.025] px-3.5 py-2.5"
+                    >
+                      <dt className="text-[9.5px] font-semibold uppercase tracking-[0.18em] text-white/35" style={{ fontFamily: MONO }}>
+                        {row.label}
+                      </dt>
+                      <dd className="mt-1 text-[12px] leading-5 text-white/72">{row.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
 
               {work.authorSays.length > 0 && (
                 <section className="mt-6">
@@ -222,12 +349,35 @@ export default function WorkDetail({
                 </section>
               )}
 
-              {work.note && (
+              {work.note && work.editorNote && (
                 <section className="mt-6">
                   <h3 className="text-[10px] font-semibold uppercase tracking-[0.24em] text-white/35">
                     Editor's Note
                   </h3>
                   <p className="mt-2 text-[12.5px] leading-6 text-white/60">{work.note}</p>
+                </section>
+              )}
+
+              {(artifactLinks.length > 0 || work.prompt) && (
+                <section className="mt-6">
+                  <h3 className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.24em] text-white/35">
+                    <Sparkles size={11} /> How it was made
+                  </h3>
+                  <div className="mt-2.5 flex flex-wrap gap-2">
+                    {artifactLinks.map((link) => (
+                      <a
+                        key={`${link.label}-${link.url}`}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-white/12 bg-white/[0.035] px-3 py-1.5 text-[11.5px] font-medium text-white/75 transition-colors hover:border-white/30 hover:bg-white/[0.08] hover:text-white"
+                      >
+                        <LinkIcon label={link.label} size={12} />
+                        {link.label}
+                        <ArrowUpRight size={11} className="opacity-50" />
+                      </a>
+                    ))}
+                  </div>
                 </section>
               )}
 
@@ -262,7 +412,7 @@ export default function WorkDetail({
                 </section>
               )}
 
-              {(work.stacks.length > 0 || work.tools.length > 0 || (work.members && work.members.length > 0)) && (
+              {(work.stacks.length > 0 || work.tools.length > 0 || work.themes?.length || (work.members && work.members.length > 0)) && (
                 <section className="mt-6 flex flex-wrap gap-1.5">
                   {work.team && (
                     <span className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[11px] text-white/65">
@@ -277,15 +427,23 @@ export default function WorkDetail({
                       {member}
                     </span>
                   ))}
-                  {work.stacks.map((stack) => (
+                  {work.themes?.map((theme) => (
                     <span
-                      key={stack}
+                      key={theme}
                       className="rounded-full border px-2.5 py-1 text-[11px]"
                       style={{
                         borderColor: withAlpha(color, 0.28),
                         background: withAlpha(color, 0.08),
                         color: withAlpha(color, 0.95),
                       }}
+                    >
+                      {theme}
+                    </span>
+                  ))}
+                  {work.stacks.map((stack) => (
+                    <span
+                      key={stack}
+                      className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[11px] text-white/60"
                     >
                       {stack}
                     </span>
@@ -315,8 +473,8 @@ export default function WorkDetail({
                       <a
                         key={`${link.label}-${link.url}`}
                         href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        target={link.url.startsWith('/') ? undefined : '_blank'}
+                        rel={link.url.startsWith('/') ? undefined : 'noopener noreferrer'}
                         className={`group flex items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-[12.5px] font-medium transition-colors ${
                           primary
                             ? 'border-transparent'
@@ -409,12 +567,12 @@ export default function WorkDetail({
                 </div>
 
                 <div className="mt-3 divide-y divide-white/[0.06] border-t border-white/[0.06] pt-1">
-                  {collection && (
-                    <MetaRow label="Collection">{collection.name}</MetaRow>
+                  {collection && <MetaRow label="Collection">{collection.name}</MetaRow>}
+                  <MetaRow label="Medium">{work.cat8Label}</MetaRow>
+                  {work.themes && work.themes.length > 0 && (
+                    <MetaRow label="Themes">{work.themes.join(' · ')}</MetaRow>
                   )}
-                  {work.categoryLabel && (
-                    <MetaRow label="Category">{work.categoryLabel}</MetaRow>
-                  )}
+                  <MetaRow label="Preview">{tierLabel(work)}</MetaRow>
                   <MetaRow label="Rank">#{work.rank}</MetaRow>
                   {work.posted && <MetaRow label="Posted">{formatDate(work.posted)}</MetaRow>}
                   {collection?.articleUrl && (
@@ -444,14 +602,69 @@ export default function WorkDetail({
                 </div>
               </section>
 
+              <a
+                href={reportHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.02] px-3 py-2 text-[11px] font-medium text-white/40 transition-colors hover:border-white/20 hover:text-white/70"
+              >
+                <Flag size={11} /> Report a broken link
+              </a>
+
               <p className="text-[10.5px] leading-5 text-white/30">
                 Preview images are cached locally for reliable browsing; works, videos, prompts and other media remain the property of their original authors.
                 {work.collection === 'astra' && ' Data from Awesome GPT-6.3 Astra (CC0 1.0).'}
               </p>
             </aside>
           </div>
+
+          {/* similar works */}
+          {similar.length > 0 && onOpenWork && (
+            <section className="border-t border-white/[0.07] bg-black/25 px-5 py-6 sm:px-7">
+              <div className="flex items-center justify-between gap-3">
+                <h3 className="text-[10px] font-semibold uppercase tracking-[0.24em] text-white/40">
+                  More like this
+                </h3>
+                <span className="text-[10px] text-white/30" style={{ fontFamily: MONO }}>
+                  {work.cat8Label} · related themes
+                </span>
+              </div>
+              <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {similar.map((item) => (
+                  <button
+                    key={item.key}
+                    type="button"
+                    onClick={() => onOpenWork(item)}
+                    className="group overflow-hidden rounded-xl border border-white/[0.08] bg-white/[0.025] text-left transition-all hover:-translate-y-0.5 hover:border-white/25"
+                  >
+                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0b1016]">
+                      <CoverArt work={item} color={item.cat8Color ?? accent} animate={false} />
+                    </div>
+                    <div className="p-3">
+                      <div className="truncate text-[12px] font-semibold text-white/90">{item.title}</div>
+                      <div className="mt-1 truncate text-[10.5px] text-white/40">
+                        {item.cat8Label} · {collectionLabelShort(item)}
+                      </div>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </section>
+          )}
         </div>
       </div>
     </div>
   )
+}
+
+function collectionLabelShort(work: Work): string {
+  if (work.kind === 'live') return 'FXLab LIVE'
+  const labels: Record<string, string> = {
+    astra: 'Astra',
+    aholo: 'Aholo Top 50',
+    web3d: 'Web3D Daily',
+    fable: 'Fable 76',
+    'golden-line': 'Golden Line',
+  }
+  return labels[work.collection] ?? work.collection
 }

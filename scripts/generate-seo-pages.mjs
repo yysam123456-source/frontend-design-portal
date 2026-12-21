@@ -968,6 +968,18 @@ const SPA_VIEWS = [
     description:
       `Search and filter ${TOTAL_COMPONENTS} open-source frontend components — buttons, cards, loaders, text animations, ASCII art and backgrounds. Every entry has a live preview and copy-ready code.`,
   },
+  {
+    dir: 'explore',
+    title: 'Explore 3,000+ Works — Filter by Medium, Theme, Stack & Format',
+    description:
+      'Search and filter 3,000+ AI, Web3D and creative-coding works by medium, theme, format, stack and source. Preview-ready by default, with synonym search and shareable filters.',
+  },
+  {
+    dir: 'collections',
+    title: 'Collections — Browse by Medium, Theme and Source',
+    description:
+      'Eight media, eight editorial collections and six curated sources — pick a thread and jump into a filtered Explore view.',
+  },
 ]
 
 if (fs.existsSync(SPA_SHELL_SOURCE)) {
@@ -1020,7 +1032,7 @@ if (fs.existsSync(SPA_SHELL_SOURCE)) {
 
   // `/showcases/` is retired: the old Showcases browser was replaced by the unified
   // gallery at `/`. Old links (`?showcase=<liveId>`, `?showcase=works&work=<key>`)
-  // are understood by GalleryPage, so this shell only forwards to `/` keeping the
+  // are understood by the gallery home, so this shell only forwards to `/` keeping the
   // query string, and stays out of the index.
   const legacyShowcasesHtml = `<!doctype html>
 <html lang="en">
@@ -1104,6 +1116,8 @@ const pagesShard = []
 const indexMtime = fileMtime('dist/index.html')
 pagesShard.push({ loc: `${SITE}/`, lastmod: indexMtime })
 pagesShard.push({ loc: `${SITE}/components/`, lastmod: indexMtime })
+pagesShard.push({ loc: `${SITE}/explore/`, lastmod: indexMtime })
+pagesShard.push({ loc: `${SITE}/collections/`, lastmod: indexMtime })
 for (const p of [
   '/kage.html',
   '/landscape.html',

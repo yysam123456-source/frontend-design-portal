@@ -11,7 +11,7 @@ import path from 'path'
 const rootDir = path.join(import.meta.dirname, '..')
 const distDir = path.join(rootDir, 'dist')
 const SITE = 'https://fxlab.craftisle.com'
-const PAGE_ROOTS = ['components', 'projects', 'categories', 'live']
+const PAGE_ROOTS = ['components', 'projects', 'categories', 'live', 'explore', 'collections']
 
 if (!fs.existsSync(distDir)) {
   console.error('[verify] dist/ not found - run `npm run build` first')
@@ -35,7 +35,7 @@ const inbound = new Map()
 
 // `components` is an SPA view shell, not a generated content page; it is validated
 // separately below. `/showcases/` is now a legacy redirect shell (checked below too).
-const SPA_SHELLS = new Set(['components'])
+const SPA_SHELLS = new Set(['components', 'explore', 'collections'])
 
 for (const file of allHtml) {
   const rel = path.relative(distDir, file).split(path.sep).join('/')

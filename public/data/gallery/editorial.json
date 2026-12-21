@@ -1,0 +1,168 @@
+{
+ "generatedAt": "2026-12-21T02:06:55.387337Z",
+ "week": "2026-W51",
+ "picks": [
+  {
+   "key": "live:starfall",
+   "note": "A living diorama that switches between day, night and four seasons in real time.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:phoenix",
+   "note": "Seven Chinese phoenix crowns drawn entirely in ASCII — an instant signature piece.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "golden-line",
+   "note": "A Three.js + WebGPU steam train ride with an art-directed, sepia film look.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "fable-001",
+   "note": "Suminagashi marbling recreated as a tactile, paper-coloured web toy.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "aholo-16",
+   "note": "Hinge Hunt turns an object-matching prompt into a polished, readable game loop.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:dimillian-361417",
+   "note": "Afterlight brings real-time global illumination to a browser tab without a plugin.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:ascii-3d",
+   "note": "A rotating ASCII torus knot that shows how far typography can go as a 3D medium.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "fable-048",
+   "note": "A complete cross-stitch studio in a single HTML file. Useful, charming, and genuinely playable.",
+   "lens": "builder",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:slopwater-underwater-game",
+   "note": "Slopwater is a complete underwater exploration game built from a single prompt.",
+   "lens": "builder",
+   "week": "2026-W51"
+  },
+  {
+   "key": "web3d-10",
+   "note": "OpenGlobus shows what a lightweight planetary browser can feel like at 60fps.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "aholo-38",
+   "note": "Retro Flip: a pixel-art shop simulator with a strong identity and real gameplay.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "web3d-01",
+   "note": "Instanced octahedral trees — a clean, reproducible Web3D reference with real source.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:adrianabelarde-414464",
+   "note": "Garden House unfolds a floor plan into a walkable 3D home — a clear idea, beautifully executed.",
+   "lens": "builder",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:nebula",
+   "note": "A GPU particle galaxy with a restrained, cinematic interface. A masterclass in atmosphere.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "fable-012",
+   "note": "Murmuration at dusk — a minimal HTML study with remarkable compositional restraint.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:sutro-baths-blender-6-3",
+   "note": "The Sutro Baths rebuilt in Blender: strong art direction and surprising historical detail.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:mecha",
+   "note": "An exploded-view mecha breakdown with clean controls and zero visual noise.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:jaytel-738907",
+   "note": "The Airbnb iOS app rebuilt in one shot — a credible product-design benchmark.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:grand-atelier",
+   "note": "A playable grand piano with real acoustics and a hand-built 3D room. Rare craft.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:arm-assembly-64k-demo",
+   "note": "A 64 KiB ARM assembly demo. A reminder that constraints can produce the best craft.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:kage",
+   "note": "Kyoto at night through a quiet interactive shrine scene — mood first, tech second.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:josegarciaor-322548",
+   "note": "Detecting motion from Wi-Fi signals with ESP32 — a genuine “wait, that works?” moment.",
+   "lens": "builder",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:abyss",
+   "note": "A descent from sunlight to the deep sea in one continuous WebGL scene.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "astra:muratcan-815676",
+   "note": "The Apollo 11 archive as a 3D information space: data made spatial and explorable.",
+   "lens": "builder",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:building",
+   "note": "A procedural Hong Kong building generator with live architectural controls.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:ocean",
+   "note": "A browser ocean tuned with FFT waves and cinematic camera presets.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "live:keyboard",
+   "note": "A product configurator that feels like a shipped DTC store, not a demo.",
+   "lens": "designer",
+   "week": "2026-W51"
+  }
+ ]
+}
