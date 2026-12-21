@@ -1,0 +1,176 @@
+[
+  {
+    "id": "pl-surface",
+    "project": "plasma-ui",
+    "name": "Plasma Surface",
+    "category": "cards",
+    "style": [
+      "plasma-ui",
+      "webgl",
+      "liquid-glass",
+      "glassmorphism"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "WebGL2",
+      "Canvas"
+    ],
+    "description": "The core liquid surface: panels drawn in WebGL that refract the background, lean toward the pointer and fuse when dragged together.",
+    "language": "tsx",
+    "demoUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Plasma Surface — Plasma UI (MIT · CruxGarden/plasma-ui v0.8.0)\n// Live WebGL preview is bundled from the original component source.\nimport { Plasma, PlasmaProvider } from '../../vendor/plasma-ui/kernel'\n",
+      "dependencies": [
+        "react",
+        "react-dom"
+      ]
+    }
+  },
+  {
+    "id": "pl-button",
+    "project": "plasma-ui",
+    "name": "Plasma Button",
+    "category": "buttons",
+    "style": [
+      "plasma-ui",
+      "webgl",
+      "liquid-glass",
+      "glassmorphism"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "WebGL2",
+      "Canvas"
+    ],
+    "description": "A button that is its own plasma surface — glass or solid fill, three sizes, and a ripple pulse through the material on press.",
+    "language": "tsx",
+    "demoUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Plasma Button — Plasma UI (MIT · CruxGarden/plasma-ui v0.8.0)\n// Live WebGL preview is bundled from the original component source.\nimport { PlasmaButton, PlasmaProvider } from '../../vendor/plasma-ui/kernel'\n",
+      "dependencies": [
+        "react",
+        "react-dom"
+      ]
+    }
+  },
+  {
+    "id": "pl-switch",
+    "project": "plasma-ui",
+    "name": "Plasma Switch",
+    "category": "toggle-switches",
+    "style": [
+      "plasma-ui",
+      "webgl",
+      "liquid-glass",
+      "glassmorphism"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "WebGL2",
+      "Canvas"
+    ],
+    "description": "A liquid toggle whose track fuses with the surrounding plasma and tints softly when switched on.",
+    "language": "tsx",
+    "demoUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Plasma Switch — Plasma UI (MIT · CruxGarden/plasma-ui v0.8.0)\n// Live WebGL preview is bundled from the original component source.\nimport { PlasmaSwitch, PlasmaProvider } from '../../vendor/plasma-ui/kernel'\n",
+      "dependencies": [
+        "react",
+        "react-dom"
+      ]
+    }
+  },
+  {
+    "id": "pl-slider",
+    "project": "plasma-ui",
+    "name": "Plasma Slider",
+    "category": "inputs",
+    "style": [
+      "plasma-ui",
+      "webgl",
+      "liquid-glass",
+      "glassmorphism"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "WebGL2",
+      "Canvas"
+    ],
+    "description": "A native range input over a plasma track, with a frosted thumb that glides along the liquid fill.",
+    "language": "tsx",
+    "demoUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Plasma Slider — Plasma UI (MIT · CruxGarden/plasma-ui v0.8.0)\n// Live WebGL preview is bundled from the original component source.\nimport { PlasmaSlider, PlasmaProvider } from '../../vendor/plasma-ui/kernel'\n",
+      "dependencies": [
+        "react",
+        "react-dom"
+      ]
+    }
+  },
+  {
+    "id": "pl-tabs",
+    "project": "plasma-ui",
+    "name": "Plasma Tabs",
+    "category": "tabs",
+    "style": [
+      "plasma-ui",
+      "webgl",
+      "liquid-glass",
+      "glassmorphism"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "WebGL2",
+      "Canvas"
+    ],
+    "description": "Flush tab triggers fuse into one segmented liquid pill, with animated panels underneath.",
+    "language": "tsx",
+    "demoUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Plasma Tabs — Plasma UI (MIT · CruxGarden/plasma-ui v0.8.0)\n// Live WebGL preview is bundled from the original component source.\nimport { PlasmaTabs, PlasmaTabList, PlasmaTab, PlasmaTabPanel, PlasmaProvider } from '../../vendor/plasma-ui/kernel'\n",
+      "dependencies": [
+        "react",
+        "react-dom"
+      ]
+    }
+  },
+  {
+    "id": "pl-accordion",
+    "project": "plasma-ui",
+    "name": "Plasma Accordion",
+    "category": "accordion",
+    "style": [
+      "plasma-ui",
+      "webgl",
+      "liquid-glass",
+      "glassmorphism"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "WebGL2",
+      "Canvas"
+    ],
+    "description": "Disclosure panels stacked flush so they fuse into one flowing column that grows as items open.",
+    "language": "tsx",
+    "demoUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Plasma Accordion — Plasma UI (MIT · CruxGarden/plasma-ui v0.8.0)\n// Live WebGL preview is bundled from the original component source.\nimport { PlasmaAccordion, PlasmaAccordionItem, PlasmaProvider } from '../../vendor/plasma-ui/kernel'\n",
+      "dependencies": [
+        "react",
+        "react-dom"
+      ]
+    }
+  }
+]

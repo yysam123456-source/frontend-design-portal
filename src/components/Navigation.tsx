@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Code2, Layers, Search } from 'lucide-react'
 
 export type NavPage = 'gallery' | 'explore' | 'collections' | 'components'
@@ -8,11 +9,15 @@ interface NavigationProps {
   onSearch?: () => void
 }
 
+/** In-site FXLab LIVE demos are merged into Works in addition to the curated collections. */
+const LIVE_WORK_COUNT = 28
+const FALLBACK_COUNTS = { works: 3128, media: 8, components: 6719 }
+
 const navItems: Array<{ id: NavPage; href: string; label: string; sub: string }> = [
   { id: 'gallery', href: '/', label: 'GALLERY', sub: 'Home' },
-  { id: 'explore', href: '/explore/', label: 'EXPLORE', sub: '3,071 works' },
-  { id: 'collections', href: '/collections/', label: 'COLLECTIONS', sub: '8 media' },
-  { id: 'components', href: '/components/', label: 'COMPONENTS', sub: '6,425 UI' },
+  { id: 'explore', href: '/explore/', label: 'EXPLORE', sub: 'works' },
+  { id: 'collections', href: '/collections/', label: 'COLLECTIONS', sub: 'media' },
+  { id: 'components', href: '/components/', label: 'COMPONENTS', sub: 'UI' },
 ]
 
 /**
@@ -20,6 +25,38 @@ const navItems: Array<{ id: NavPage; href: string; label: string; sub: string }>
  * Fixed at the top (h-14 / 56px); page content offsets it with pt-14.
  */
 export default function Navigation({ active, onSearch }: NavigationProps) {
+  const [counts, setCounts] = useState(FALLBACK_COUNTS)
+  useEffect(() => {
+    let alive = true
+    const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
+    Promise.all([
+      fetch(`${base}/data/works/index.json`).then((r) => (r.ok ? r.json() : null)),
+      fetch(`${base}/data/index.json`).then((r) => (r.ok ? r.json() : null)),
+    ])
+      .then(([worksIndex, compIndex]) => {
+        if (!alive) return
+        const curated = Array.isArray(worksIndex?.collections)
+          ? worksIndex.collections.reduce((sum: number, c: { count?: number }) => sum + (Number(c.count) || 0), 0)
+          : 0
+        setCounts({
+          works: curated ? curated + LIVE_WORK_COUNT : FALLBACK_COUNTS.works,
+          media: FALLBACK_COUNTS.media,
+          components: Number(compIndex?.total) || FALLBACK_COUNTS.components,
+        })
+      })
+      .catch(() => {})
+    return () => { alive = false }
+  }, [])
+  const navLabel = (item: (typeof navItems)[number]) => {
+    const sub = item.id === 'explore'
+      ? `${counts.works.toLocaleString('en-US')} works`
+      : item.id === 'collections'
+        ? `${counts.media} media`
+        : item.id === 'components'
+          ? `${counts.components.toLocaleString('en-US')} UI`
+          : item.sub
+    return sub
+  }
   return (
     <nav className="fixed inset-x-0 top-0 z-[80] h-14 border-b border-white/[0.07] bg-[#05070a]/88 backdrop-blur-xl">
       <div className="mx-auto flex h-full w-full max-w-[1640px] items-center justify-between gap-1.5 px-2 min-[420px]:gap-2 sm:gap-3 sm:px-6">
@@ -69,7 +106,7 @@ export default function Navigation({ active, onSearch }: NavigationProps) {
                       isActive ? 'text-[#05070a]/60' : 'text-white/35'
                     }`}
                   >
-                    {item.sub}
+                    {navLabel(item)}
                   </span>
                 </a>
               )

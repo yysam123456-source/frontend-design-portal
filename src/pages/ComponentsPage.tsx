@@ -133,10 +133,11 @@ export default function ComponentsPage() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [])
 
+  const componentCountLabel = allComponents.length ? allComponents.length.toLocaleString('en-US') : '6,700+'
   useDocumentMeta({
-    title: 'Component Gallery — 6,425 Open-Source UI Components & Animations',
+    title: `Component Gallery — ${componentCountLabel} Open-Source UI Components & Animations`,
     description:
-      'Search and filter 6,425 open-source frontend components — buttons, cards, loaders, text animations, ASCII art and backgrounds. Every entry has a live preview and copy-ready code.',
+      `Search and filter ${componentCountLabel} open-source frontend components — buttons, cards, loaders, text animations, ASCII art and backgrounds. Every entry has a live preview and copy-ready code.`,
     canonical: `${SITE_ORIGIN}/components/`,
   })
 

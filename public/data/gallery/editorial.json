@@ -1,7 +1,61 @@
 {
- "generatedAt": "2026-12-21T02:06:55.387337Z",
+ "generatedAt": "2026-12-21T06:13:09.415756Z",
  "week": "2026-W51",
  "picks": [
+  {
+   "key": "facade-crafter",
+   "note": "A WebGPU procedural storefront studio: sketch massing boxes and watch PBR facades regenerate live.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-aurora",
+   "note": "A ribbon of polar light over a snowbound cabin — draw in the sky to steer the aurora.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-black-hole",
+   "note": "An accretion disk, gravitational lensing and drifting starlight in a 240×135 canvas.",
+   "lens": "explore",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-kintsugi",
+   "note": "Golden repair as a tactile ritual: break a bowl, then trace the seams in lacquer.",
+   "lens": "code",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-thousand-li",
+   "note": "A pixel scroll of rivers and mountains after Wang Ximeng — drag to unroll the view.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-crown-knight",
+   "note": "A tiny sword duel with real timing and a crown left on the line — pixel play done right.",
+   "lens": "builder",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-rain-instrument",
+   "note": "Move bottles and bowls under the eaves and the rainfall becomes an instrument.",
+   "lens": "explore",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-jellyfish",
+   "note": "A drifting jellyfish study with soft translucency and effortless motion.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
+  {
+   "key": "op-rainbow-bridge",
+   "note": "The Qingming bridge folded into a living pixel scroll — colour, crowd and current.",
+   "lens": "designer",
+   "week": "2026-W51"
+  },
   {
    "key": "live:starfall",
    "note": "A living diorama that switches between day, night and four seasons in real time.",

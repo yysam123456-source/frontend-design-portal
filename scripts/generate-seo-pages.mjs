@@ -978,7 +978,7 @@ const SPA_VIEWS = [
     dir: 'collections',
     title: 'Collections — Browse by Medium, Theme and Source',
     description:
-      'Eight media, eight editorial collections and six curated sources — pick a thread and jump into a filtered Explore view.',
+      'Eight media, eight editorial collections and eight curated sources — pick a thread and jump into a filtered Explore view.',
   },
 ]
 

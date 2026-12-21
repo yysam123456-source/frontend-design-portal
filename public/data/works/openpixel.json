@@ -1,0 +1,1682 @@
+[
+ {
+  "uid": "op-night-pond",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 1,
+  "title": "Night Pond",
+  "summary": "Ripple the reflections and feed the koi. Hover over the water to attract koi. Click to feed them and create ripples; hold and drag to stir the water.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/night-pond.webp",
+  "poster": "/thumbs/works/openpixel/night-pond.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/night-pond/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-sardine-storm",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 2,
+  "title": "Sardine Storm",
+  "summary": "Guide a dolphin through a swirling school of fish. Hold and drag to guide the dolphin. Circle the school to gather the fish; click to dash through them.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/sardine-storm.webp",
+  "poster": "/thumbs/works/openpixel/sardine-storm.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/sardine-storm/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-endless-window",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 3,
+  "title": "Endless Window",
+  "summary": "Six nested worlds lead back to the beginning. Watch the continuous zoom, or drag horizontally on the image to move the camera yourself.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/endless-window.webp",
+  "poster": "/thumbs/works/openpixel/endless-window.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/endless-window/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-crown-knight",
+  "collection": "openpixel",
+  "cat8": "games",
+  "rank": 4,
+  "title": "The Crownless Knight",
+  "summary": "A boss encounter with dodges, stagger and changing camera angles. Arrow keys: move. J: light attack; L: heavy attack; K or Space: dodge; U: heal; V: change camera. N and M rotate the camera in free-orbit mode.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Playable Scenes"
+  ],
+  "thumb": "/thumbs/works/openpixel/crown-knight.webp",
+  "poster": "/thumbs/works/openpixel/crown-knight.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/crown-knight/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-sunset-loop",
+  "collection": "openpixel",
+  "cat8": "games",
+  "rank": 5,
+  "title": "Sunset Loop",
+  "summary": "Drive toward the sunset with a rear-view camera. Up: accelerate; Down: brake; Left and Right: steer. K or Space: handbrake drift. V: change camera.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Playable Scenes"
+  ],
+  "thumb": "/thumbs/works/openpixel/sunset-loop.webp",
+  "poster": "/thumbs/works/openpixel/sunset-loop.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/sunset-loop/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-jellyfish",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 6,
+  "title": "Jellyfish",
+  "summary": "Translucent bodies, soft tentacles and a chain of light. Hold and drag to stir the water. Click a jellyfish to make it flash and retreat; hold still to draw jellyfish toward your glowing fingertip.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/jellyfish.webp",
+  "poster": "/thumbs/works/openpixel/jellyfish.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/jellyfish/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-saturn-rings",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 7,
+  "title": "Saturn's Rings",
+  "summary": "Launch moons and watch them break into rings. Hold, drag and release to launch a moon; the drag sets its velocity. Click to add a small moon in a circular orbit. The dashed line marks the Roche limit.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/saturn-rings.webp",
+  "poster": "/thumbs/works/openpixel/saturn-rings.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/saturn-rings/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-galaxy-collision",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 8,
+  "title": "Galaxy Collision",
+  "summary": "Two galaxies draw long tidal tails as they meet. Watch the animated encounter. Use the playback controls on the page to pause or restart it.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/galaxy-collision.webp",
+  "poster": "/thumbs/works/openpixel/galaxy-collision.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/galaxy-collision/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-black-hole",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 9,
+  "title": "Black Hole",
+  "summary": "An accretion disk, lensing and moving starlight. Watch the animated scene and use its playback controls to inspect the changing disk and background.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/black-hole.webp",
+  "poster": "/thumbs/works/openpixel/black-hole.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/black-hole/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-solar-limb",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 10,
+  "title": "Solar Limb",
+  "summary": "Prominences, solar granules and Earth shown for scale. Watch the surface and magnetic loops evolve. Use the page playback controls to pause or restart.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/solar-limb.webp",
+  "poster": "/thumbs/works/openpixel/solar-limb.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/solar-limb/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-plasma-globe",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 11,
+  "title": "Plasma Globe",
+  "summary": "Gather electric arcs at your fingertip. Hold on the glass to gather the arcs. Drag while holding to move them, or click for a flash. The color button changes the palette.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/plasma-globe.webp",
+  "poster": "/thumbs/works/openpixel/plasma-globe.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/plasma-globe/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-chladni-plate",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 12,
+  "title": "Chladni Plate",
+  "summary": "Vibrations gather sand into changing patterns. Hold on the plate to excite it; position controls pitch. Slide while holding to change the pattern, or click to add sand.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/chladni-plate.webp",
+  "poster": "/thumbs/works/openpixel/chladni-plate.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/chladni-plate/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-ferrofluid",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 13,
+  "title": "Ferrofluid",
+  "summary": "Move a magnetic field to shape spikes and reflections. Move the pointer to move the magnet. Hold to strengthen the field and raise spikes; release to let the liquid settle.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/ferrofluid.webp",
+  "poster": "/thumbs/works/openpixel/ferrofluid.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/ferrofluid/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-cracking-ice",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 14,
+  "title": "Cracking Ice",
+  "summary": "Pressure sends cracks across a frozen surface. Drag to sweep away snow. Click to tap the ice, or hold to extend the cracks and let water rise through them.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/cracking-ice.webp",
+  "poster": "/thumbs/works/openpixel/cracking-ice.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/cracking-ice/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-frost-window",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 15,
+  "title": "Frosted Window",
+  "summary": "Wipe frost away and watch it grow back. Hold and drag to wipe or write on the glass. The page buttons add a breath of mist and change frost growth speed.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/frost-window.webp",
+  "poster": "/thumbs/works/openpixel/frost-window.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/frost-window/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-zen-garden",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 16,
+  "title": "Zen Garden",
+  "summary": "Rake sand and change the light and weather. Hold and drag to rake the sand. Tap a stone to draw circles around it; use the lower buttons to change time of day or rain.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/zen-garden.webp",
+  "poster": "/thumbs/works/openpixel/zen-garden.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/zen-garden/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-aurora",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 17,
+  "title": "Aurora",
+  "summary": "Curtains of light over snow, a cabin and reflected water. Draw a line in the sky to guide the aurora curtain. Click to trigger a brighter burst.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/aurora.webp",
+  "poster": "/thumbs/works/openpixel/aurora.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/aurora/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-penrose-tower",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 18,
+  "title": "Endless Ascent",
+  "summary": "Rotate the view to reveal an impossible staircase. Drag the camera-angle control below the image. Off-axis views reveal the spiral; return to the aligned view to close the loop.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/penrose-tower.webp",
+  "poster": "/thumbs/works/openpixel/penrose-tower.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/penrose-tower/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-living-jigsaw",
+  "collection": "openpixel",
+  "cat8": "games",
+  "rank": 19,
+  "title": "Living Jigsaw",
+  "summary": "Assembled pieces come alive; the bus waits for the final piece. Watch the automatic assembly and the town coming to life. The pieces are placed by the demonstration; use playback controls to inspect the sequence.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/living-jigsaw.webp",
+  "poster": "/thumbs/works/openpixel/living-jigsaw.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/living-jigsaw/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-ocean-in-a-tank",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 20,
+  "title": "Ocean in a Tank",
+  "summary": "A desk-sized aquarium hides a much larger sea. Watch the automatic scene as a whale approaches the glass and retreats. Use the playback controls to inspect the sequence.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/ocean-in-a-tank.webp",
+  "poster": "/thumbs/works/openpixel/ocean-in-a-tank.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/ocean-in-a-tank/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-pottery",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 21,
+  "title": "Pottery Wheel",
+  "summary": "Shape clay on a spinning wheel. Move the pointer to position your hands; hold to touch the clay. Pull upward to lift and thin it, and sideways to shape it. Arrow keys move the hands; hold J to touch the clay. K cuts below the rim or sends the finished piece to the kiln when the hands are above it.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/pottery.webp",
+  "poster": "/thumbs/works/openpixel/pottery.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/pottery/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-kintsugi",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 22,
+  "title": "Kintsugi",
+  "summary": "Reassemble broken pottery, then lacquer, gild and polish it. Use the pointer or arrow keys to move. J picks up or sets down fragments; hold K to rotate them. In later stages, hold J to apply lacquer, gold or polish; K advances to the next step.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/kintsugi.webp",
+  "poster": "/thumbs/works/openpixel/kintsugi.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/kintsugi/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-thousand-li",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 23,
+  "title": "A Thousand Li of Rivers and Mountains",
+  "summary": "A moving blue-green landscape scroll. Hold and drag horizontally to unroll the landscape yourself, or watch the automatic scroll.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/thousand-li.webp",
+  "poster": "/thumbs/works/openpixel/thousand-li.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/thousand-li/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-rainbow-bridge",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 24,
+  "title": "Qingming Scroll: Rainbow Bridge",
+  "summary": "Boats, vendors and pedestrians bring a scroll to life. Watch the automatic scene as the boat approaches the bridge. Use the playback controls to inspect the animation.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/rainbow-bridge.webp",
+  "poster": "/thumbs/works/openpixel/rainbow-bridge.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/rainbow-bridge/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": true
+ },
+ {
+  "uid": "op-rose-window",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 25,
+  "title": "Gothic Rose Window",
+  "summary": "Colored glass casts shifting patterns across a cathedral floor. Watch the light, clouds and visitor change through the automatic scene. Use playback controls to pause or restart.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/rose-window.webp",
+  "poster": "/thumbs/works/openpixel/rose-window.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/rose-window/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-light-painting",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 26,
+  "title": "Light Painting",
+  "summary": "Build trails, spirals and glowing layers of light. Hold and drag to draw with light. Hold still for a spinning steel-wool effect. The new-frame button resets the exposure.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/light-painting.webp",
+  "poster": "/thumbs/works/openpixel/light-painting.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/light-painting/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-iron-flower",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 27,
+  "title": "Molten Iron Flowers",
+  "summary": "Strike molten iron into a shower of sparks that lights the village. Choose the manual-play button. Hold J to raise the ladle, then release J to strike. Left and Right aim the throw. The metal cools as you wait.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/iron-flower.webp",
+  "poster": "/thumbs/works/openpixel/iron-flower.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/iron-flower/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-watercolor",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 28,
+  "title": "Watercolor Bloom",
+  "summary": "Paint on wet paper and watch pigments spread and mix. Drag on the paper to paint. Click a color pan to change pigment. Tap a wet area to add concentrated color; hold still to add water. The reset-paper button clears the canvas.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/watercolor.webp",
+  "poster": "/thumbs/works/openpixel/watercolor.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/watercolor/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-coral-reef",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 29,
+  "title": "Coral Reef",
+  "summary": "Touch coral, push a current and watch a small underwater ecosystem respond. Tap coral to send a contraction wave, or hold to keep a nearby patch closed. Drag to push water past the sea fan and fish. Move close to the anemone while holding to make clownfish hide.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/coral-reef.webp",
+  "poster": "/thumbs/works/openpixel/coral-reef.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/coral-reef/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-dandelion",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 30,
+  "title": "Dandelion",
+  "summary": "Scatter seeds in the wind and watch new plants grow. Drag across a seed head, or hold beside it to blow. Seeds that land may grow leaves, yellow flowers and new seed heads. The fast-growth button accelerates plant growth.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/dandelion.webp",
+  "poster": "/thumbs/works/openpixel/dandelion.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/dandelion/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-kaleidoscope",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 31,
+  "title": "Kaleidoscope",
+  "summary": "Turn colored fragments into changing mirrored patterns. Hold and drag in a circle to turn the tube; click the center to shake it. The buttons cycle between 8, 12, 16 and 24 petals, and glass, beads or pressed flowers.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/kaleidoscope.webp",
+  "poster": "/thumbs/works/openpixel/kaleidoscope.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/kaleidoscope/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-palette-waterfall",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 32,
+  "title": "Palette-Cycling Waterfall",
+  "summary": "Make the waterfall flow by cycling colors. Choose a time of day and toggle “Show Palette” to see the palette. Space toggles playback and Right Arrow steps one frame.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/palette-waterfall.webp",
+  "poster": "/thumbs/works/openpixel/palette-waterfall.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/palette-waterfall/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-living-knit",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 33,
+  "title": "Living Knit",
+  "summary": "A knitted landscape comes alive, until a cat pulls the yarn. Use “Cast On” to start knitting, “Halfway” for the midpoint, “Come Alive” for the moving pattern, and “Cat” to see it unravel. “Sound” enables sound.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/living-knit.webp",
+  "poster": "/thumbs/works/openpixel/living-knit.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/living-knit/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-pinhole-eclipse",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 34,
+  "title": "Pinhole Eclipse",
+  "summary": "Move the Moon to turn the bright spots into crescents. Drag left across the sky to cover the Sun. Use “Full Eclipse” to watch a full eclipse, or drag on the wall to move the branches.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/pinhole-eclipse.webp",
+  "poster": "/thumbs/works/openpixel/pinhole-eclipse.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/pinhole-eclipse/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-rain-instrument",
+  "collection": "openpixel",
+  "cat8": "audio",
+  "rank": 35,
+  "title": "Rain Instruments",
+  "summary": "Move bottles and bowls under the eaves to change the rhythm. Drag the vessels under different drips. Tap a bottle or bowl to empty it, drag horizontally in the upper scene to adjust rainfall, and use “Change Scale” to change scales.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/rain-instrument.webp",
+  "poster": "/thumbs/works/openpixel/rain-instrument.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/rain-instrument/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-ink-slash",
+  "collection": "openpixel",
+  "cat8": "games",
+  "rank": 36,
+  "title": "Ink-Brush Slash",
+  "summary": "A dry ink stroke sweeps across the bamboo. Use Space to pause, Left and Right Arrow to step frames, R to replay and O to toggle onion skin. The background buttons select stage, black or checkerboard.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Playable Scenes"
+  ],
+  "thumb": "/thumbs/works/openpixel/ink-slash.webp",
+  "poster": "/thumbs/works/openpixel/ink-slash.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/ink-slash/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-drone-light-show",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 37,
+  "title": "Sky of a Thousand Lights",
+  "summary": "The same 1,200 lights become a globe, a whale, and a moon. Use “Globe”, “Whale”, “Dive” and “Moon” to jump to the globe, whale, dive or moon. “Sound” turns on sound.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/drone-light-show.webp",
+  "poster": "/thumbs/works/openpixel/drone-light-show.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/drone-light-show/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-storm-lightning",
+  "collection": "openpixel",
+  "cat8": "games",
+  "rank": 38,
+  "title": "Thunderstorm",
+  "summary": "Drag a path through the clouds to draw a branching bolt. Start in the cloud layer and drag down, then release. Tap a cloud to flash, or hold it to charge a bolt.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Playable Scenes"
+  ],
+  "thumb": "/thumbs/works/openpixel/storm-lightning.webp",
+  "poster": "/thumbs/works/openpixel/storm-lightning.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/storm-lightning/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-soap-film",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 39,
+  "title": "Soap Film",
+  "summary": "Blow and pop bubbles whose colors change as the film thins. Hold and move slowly to grow one large bubble. Flick for smaller bubbles, and tap a bubble to pop it.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/soap-film.webp",
+  "poster": "/thumbs/works/openpixel/soap-film.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/soap-film/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-dewdrop-refraction",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 40,
+  "title": "One Drop of Dew",
+  "summary": "See a flower upside down through a droplet. Watch the 22-second loop. Use Space to pause and the Right Arrow to step through the refraction and the moment of contact.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/dewdrop-refraction.webp",
+  "poster": "/thumbs/works/openpixel/dewdrop-refraction.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/dewdrop-refraction/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-rice-field-perspective",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 41,
+  "title": "Rice Field Art",
+  "summary": "Find the crane that only lines up from the viewing tower. Use “Field Path” for the field path, “Climb Tower” to climb the tower, and “Overhead” for an overhead view.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/rice-field-perspective.webp",
+  "poster": "/thumbs/works/openpixel/rice-field-perspective.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/rice-field-perspective/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-puddle-worlds",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 42,
+  "title": "Through the Puddle",
+  "summary": "A puddle reflects a street you can cross into. Start with “Rainy Night” and jump near the transition with “Into the Puddle”. “Lantern Street” goes straight to the lantern street.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/puddle-worlds.webp",
+  "poster": "/thumbs/works/openpixel/puddle-worlds.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/puddle-worlds/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-walking-colossus",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 43,
+  "title": "Walking Colossus",
+  "summary": "A stone creature carries a city past the sunset. Watch the one-minute loop. Use 2× to find the backlit passage, then pause or step one frame at a time.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/walking-colossus.webp",
+  "poster": "/thumbs/works/openpixel/walking-colossus.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/walking-colossus/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-uv-graffiti",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 44,
+  "title": "UV Graffiti",
+  "summary": "Paint on brick and switch to UV to reveal the glow. Tap a can to change colors, drag to spray, and hold in one place for drips. “Lamp: Streetlight” switches to UV light.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/uv-graffiti.webp",
+  "poster": "/thumbs/works/openpixel/uv-graffiti.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/uv-graffiti/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-bell-at-dawn",
+  "collection": "openpixel",
+  "cat8": "audio",
+  "rank": 45,
+  "title": "Bell at Dawn",
+  "summary": "Ring a bell to push away clouds and shake snow loose. Grab the striker, pull it right, then release. Tap the bell for a softer hit. Turn on sound for the long decay and mountain echo.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/bell-at-dawn.webp",
+  "poster": "/thumbs/works/openpixel/bell-at-dawn.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/bell-at-dawn/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-flipdot-night",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 46,
+  "title": "A Night on the Flip-Dot Display",
+  "summary": "Station lettering falls away and becomes a field of sand. Use “Falling Letters” for the falling letters and “Train” for the train. “Sound” enables the mechanical clicks and music.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/flipdot-night.webp",
+  "poster": "/thumbs/works/openpixel/flipdot-night.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/flipdot-night/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-shadow-sculpture",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 47,
+  "title": "Shadows from a Pile of Objects",
+  "summary": "Turn the pile 90° to reveal a second silhouette. Choose “Back to Back” for the back-to-back silhouette, “Face to Face” for the hand-holding silhouette, or “Turn Again” to watch another turn.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Space & Illusion"
+  ],
+  "thumb": "/thumbs/works/openpixel/shadow-sculpture.webp",
+  "poster": "/thumbs/works/openpixel/shadow-sculpture.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/shadow-sculpture/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-domino-reveal",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 48,
+  "title": "The Picture That Falls into Place",
+  "summary": "A field of dominoes reveals a child’s drawing as it falls. “Push First” starts the chain, “Split” skips to the split, “Stairs” to the stairs, and “Grid” to the main field. Select “Full Picture” to see the finished picture.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/domino-reveal.webp",
+  "poster": "/thumbs/works/openpixel/domino-reveal.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/domino-reveal/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-snowy-apartment",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 49,
+  "title": "Apartment on a Snowy Night",
+  "summary": "Explore nine rooms or follow a courier up the stairs. Click a room to zoom and click again to return to the wide view. “Follow Courier” follows the courier and “Wide View” restores the wide view.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Pixel Scrolls"
+  ],
+  "thumb": "/thumbs/works/openpixel/snowy-apartment.webp",
+  "poster": "/thumbs/works/openpixel/snowy-apartment.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/snowy-apartment/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-wobbly-pudding",
+  "collection": "openpixel",
+  "cat8": "games",
+  "rank": 50,
+  "title": "Wobbly Pudding",
+  "summary": "Stretch a pudding, let it wobble, and scoop out a bite. Drag the pudding and release. Tap it to take a spoonful, or select “One More” to start with a fresh pudding.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/wobbly-pudding.webp",
+  "poster": "/thumbs/works/openpixel/wobbly-pudding.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/wobbly-pudding/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-slow-motion-splash",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 51,
+  "title": "Splash in Slow Motion",
+  "summary": "Watch a drop of milk splash into a crown. Tap the surface to drop a bead of liquid. Hold down to slow time to one tenth, and use “Change Liquid” to cycle through four liquids.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/slow-motion-splash.webp",
+  "poster": "/thumbs/works/openpixel/slow-motion-splash.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/slow-motion-splash/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-octopus-camouflage",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 52,
+  "title": "Octopus Camouflage",
+  "summary": "An octopus takes on the colors and textures of its surroundings. Tap the reef, coral, seaweed, or sand to change its camouflage. Stroke the octopus to send color ripples across it, or tap it to see it squirt ink.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/octopus-camouflage.webp",
+  "poster": "/thumbs/works/openpixel/octopus-camouflage.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/octopus-camouflage/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-vinyl-scratcher",
+  "collection": "openpixel",
+  "cat8": "audio",
+  "rank": 53,
+  "title": "Vinyl Scratcher",
+  "summary": "Drag the record backwards to hear the sound reverse. Enable sound and drag the record in either direction. Hold it still to stop playback and release it to let the motor resume. The right-hand slider adjusts pitch.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Interactive & Materials"
+  ],
+  "thumb": "/thumbs/works/openpixel/vinyl-scratcher.webp",
+  "poster": "/thumbs/works/openpixel/vinyl-scratcher.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/vinyl-scratcher/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-cosmic-zoom",
+  "collection": "openpixel",
+  "cat8": "visuals",
+  "rank": 54,
+  "title": "Ten to the Twenty-Sixth Power",
+  "summary": "Zoom out from a lakeside scene through the galaxy. Enable “Manual Scale”, then move the “Scale” slider to pick a scale. Turn off manual mode to resume the animated zoom.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/cosmic-zoom.webp",
+  "poster": "/thumbs/works/openpixel/cosmic-zoom.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/cosmic-zoom/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-stop-time-vfx",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 55,
+  "title": "Time Stop",
+  "summary": "Rain, leaves, and a coin freeze while a clock hand keeps moving. Use “Replay” or “Pause” to replay or pause. Use “◀ Frame” and “Frame ▶” to step through frames, or select a cell in the sprite sheet.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Playable Scenes"
+  ],
+  "thumb": "/thumbs/works/openpixel/stop-time-vfx.webp",
+  "poster": "/thumbs/works/openpixel/stop-time-vfx.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/stop-time-vfx/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ },
+ {
+  "uid": "op-firefly-synchrony",
+  "collection": "openpixel",
+  "cat8": "motion",
+  "rank": 56,
+  "title": "Firefly Synchrony",
+  "summary": "A pulse of light travels through a swarm of fireflies. Tap to set the rhythm, hold to attract nearby fireflies, and drag to scatter them. “Scramble Rhythm” resets their phases.",
+  "author": "OpenPixel",
+  "handle": "@ma1902056219-coder",
+  "tags": [
+   "Pixel Art",
+   "Canvas",
+   "Interactive",
+   "Nature & Cosmos"
+  ],
+  "thumb": "/thumbs/works/openpixel/firefly-synchrony.webp",
+  "poster": "/thumbs/works/openpixel/firefly-synchrony.jpg",
+  "links": [
+   {
+    "label": "Live",
+    "url": "/showcases/openpixel/firefly-synchrony/index.html"
+   },
+   {
+    "label": "Code",
+    "url": "https://github.com/ma1902056219-coder/openpixel"
+   }
+  ],
+  "hasPublic": true,
+  "editorPick": false
+ }
+]

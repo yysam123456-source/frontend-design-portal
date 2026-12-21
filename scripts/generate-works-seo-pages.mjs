@@ -6,7 +6,7 @@
  * closeBundle). It materialises the outbound works catalogue into crawlable
  * HTML so search engines can discover works without executing the SPA:
  *
- *   dist/works/index.html                     hub (5 collections + 12 Astra categories)
+ *   dist/works/index.html                     hub (all collections + 12 Astra categories)
  *   dist/works/<collection>/index.html        collection landing pages
  *   dist/works/astra/<category>/index.html    12 Astra category landing pages
  *   dist/works/<collection>/<work>/index.html detail pages for works that have
@@ -193,6 +193,8 @@ const CURATED = {
   web3d: { file: 'web3d-top20.json', titlePrefix: 'Web3D Daily Top 20' },
   'golden-line': { file: 'golden-line.json', titlePrefix: 'Golden Line' },
   fable: { file: 'fable-76.json', titlePrefix: 'Fable 76' },
+  'facade-crafter': { file: 'facade-crafter.json', titlePrefix: 'Facade Crafter' },
+  openpixel: { file: 'openpixel.json', titlePrefix: 'OpenPixel' },
 }
 const curatedRaw = {}
 for (const [id, cfg] of Object.entries(CURATED)) {
@@ -241,7 +243,7 @@ function normAstra(row) {
 
 function normCurated(row, colId) {
   const col = colMeta[colId]
-  const forms = [...new Set(row.links.map((l) => l.label).filter((l) => ['Demo', 'Code', 'Prompt', 'Social', 'Video'].includes(l)))]
+  const forms = [...new Set(row.links.map((l) => l.label).filter((l) => ['Live', 'Demo', 'Code', 'Prompt', 'Social', 'Video'].includes(l)))]
   return {
     key: row.uid,
     collection: colId,
@@ -281,6 +283,8 @@ const curatedWorks = {
   web3d: curatedRaw.web3d.map((r) => normCurated(r, 'web3d')).sort((a, b) => a.rank - b.rank),
   'golden-line': curatedRaw['golden-line'].map((r) => normCurated(r, 'golden-line')),
   fable: curatedRaw.fable.map((r) => normCurated(r, 'fable')).sort((a, b) => a.rank - b.rank),
+  'facade-crafter': curatedRaw['facade-crafter'].map((r) => normCurated(r, 'facade-crafter')),
+  openpixel: curatedRaw.openpixel.map((r) => normCurated(r, 'openpixel')).sort((a, b) => a.rank - b.rank),
 }
 
 const workBySlug = new Map()
@@ -423,6 +427,9 @@ const astraDate = mtimeDate(path.join(DATA, 'works', 'index.json'))
 const curatedDate = Object.fromEntries(Object.keys(CURATED).map((id) => [id, mtimeDate(path.join(DATA, 'works', CURATED[id].file))]))
 
 const sitemapEntries = []
+const totalCurated = worksIndex.collections.reduce((n, c) => n + c.count, 0)
+const collectionCount = worksIndex.collections.length
+const collectionNames = worksIndex.collections.map((c) => c.short || c.name).join(', ')
 
 // hub
 {
@@ -449,9 +456,9 @@ const sitemapEntries = []
 
   const body = `${crumbs(crumbItems)}
 <section class="hero">
-  <div class="eyebrow">WORKS INDEX · 5 COLLECTIONS · ${worksIndex.collections.reduce((n, c) => n + c.count, 0).toLocaleString('en-US')} WORKS</div>
+  <div class="eyebrow">WORKS INDEX · ${collectionCount} COLLECTIONS · ${totalCurated.toLocaleString('en-US')} WORKS</div>
   <h1>Works Gallery — AI, Web3D &amp; Creative Coding</h1>
-  <p class="lede">An outbound gallery of 3,043 works gathered from five curated sources: the CC0 Awesome GPT-6.3 Astra index, the Aholo 3D AI Hackathon Top 50, Web3D Daily Top 20, The Golden Line, and the 76 single-file HTML studies of Claude Fable 5.2. Every card links to the original author's post, demo or repository; media is never mirrored.</p>
+  <p class="lede">A curated gallery of ${totalCurated.toLocaleString('en-US')} works across ${collectionCount} collections: ${esc(collectionNames)}. Every card links to a live demo, original author post, demo or repository, with locally cached previews so the index stays fast to browse.</p>
   <div class="wk-links">
     <a class="btn btn-primary" href="/">Open the interactive gallery (filter, search, preview) →</a>
   </div>
@@ -469,10 +476,10 @@ const sitemapEntries = []
       '@type': 'CollectionPage',
       name: 'Works Gallery',
       url: canonical,
-      description: 'Outbound gallery of AI, Web3D and creative coding works across five curated collections.',
+      description: `Gallery of AI, Web3D, pixel-art and creative coding works across ${collectionCount} curated collections.`,
       mainEntity: {
         '@type': 'ItemList',
-        numberOfItems: worksIndex.collections.reduce((n, c) => n + c.count, 0),
+        numberOfItems: totalCurated,
         itemListElement: worksIndex.collections.map((c, i) => ({
           '@type': 'ListItem',
           position: i + 1,
@@ -483,7 +490,7 @@ const sitemapEntries = []
     },
     crumbLd(crumbItems),
   ]
-  writePage('works/index.html', shell({ title: 'Works Gallery — AI, Web3D & Creative Coding Index', description: clip('Browse 3,043 AI, Web3D and creative coding works across five curated collections — GPT-6.3 Astra, Aholo Top 50, Web3D Daily, Golden Line and Fable 76.', 155), canonical, jsonLd: ld, body }))
+  writePage('works/index.html', shell({ title: 'Works Gallery — AI, Web3D & Creative Coding Index', description: clip(`Browse ${totalCurated.toLocaleString('en-US')} AI, Web3D, pixel-art and creative coding works across ${collectionCount} collections — ${collectionNames}.`, 155), canonical, jsonLd: ld, body }))
   sitemapEntries.push({ loc: canonical, lastmod: astraDate })
 }
 
@@ -609,6 +616,10 @@ for (const [colId, cfg] of Object.entries(CURATED)) {
       'Web3D Club Daily Top 20 (issue 28, ranking date 2026-11-28): twenty viral Web3D, WebGL/WebGPU and AI-generated 3D posts from X. Seven entries include public links; the rest list title, author, stack and likes only.',
     'golden-line':
       'The Golden Line by Prasenjit (StarKnightt): an endless cinematic steam-train ride through European countryside, written from scratch with Claude Sonnet Next in Claude Code. Zero image, model or audio assets — about 23,000 lines of JavaScript across 107 files, on three.js + WebGPU. MIT licensed.',
+    'facade-crafter':
+      'Facade Crafter by Achref El Ouafi: a WebGPU procedural storefront studio. Sketch massing boxes on the left and watch a fully detailed PBR café or boutique facade regenerate live on the right, with Paris, SoHo and Tokyo palettes and changing time-of-day light. MIT licensed.',
+    openpixel:
+      'OpenPixel — Pixel Worlds, Series One: 56 real-time pixel-art scenes and toys drawn live on a single HTML canvas, from an interactive koi pond and a General-Relativistic black hole to a sword duel and a cyanotype-like scroll of rivers and mountains. MIT licensed, each work is one self-contained page with official English notes and controls.',
     fable:
       '76 self-contained HTML visual studies generated with Claude Fable 5.2 by MiaAI-Lab. Each is a single .html file with inline CSS/JS, zero dependencies, plus its original prompt. Demo pages and screenshots stay on the author’s GitHub Pages; the upstream repo ships no license file, so nothing is copied here.',
   }[colId]

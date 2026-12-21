@@ -74,6 +74,8 @@ function collectionLabelFor(work: Work): string {
     web3d: 'Web3D Daily',
     fable: 'Fable 76',
     'golden-line': 'Golden Line',
+    'facade-crafter': 'Facade Crafter',
+    openpixel: 'OpenPixel',
   }
   return labels[work.collection] ?? work.collection
 }

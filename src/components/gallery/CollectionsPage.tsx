@@ -16,6 +16,8 @@ const SOURCE_COPY: Record<string, { title: string; blurb: string }> = {
   web3d: { title: 'Web3D Club Daily', blurb: 'Daily Top 20 issue 28 — Web3D experiments and tools.' },
   fable: { title: 'Claude Fable 5.2 · 76', blurb: '76 self-contained HTML studies from MiaAI-Lab.' },
   'golden-line': { title: 'The Golden Line', blurb: 'A Three.js + WebGPU steam train ride with a cinematic look.' },
+  'facade-crafter': { title: 'Facade Crafter', blurb: 'A procedural WebGPU storefront studio by Achref El Ouafi.' },
+  openpixel: { title: 'OpenPixel — Pixel Worlds', blurb: '56 real-time pixel-art worlds and toys drawn live on canvas (MIT).' },
 }
 
 export default function CollectionsPage() {
@@ -25,7 +27,7 @@ export default function CollectionsPage() {
   useDocumentMeta({
     title: 'Collections — Browse by Medium, Theme and Source · FXLab',
     description:
-      'Eight media, eight editorial collections and six curated sources — pick a thread and jump into a filtered Explore view.',
+      'Eight media, eight editorial collections and eight curated sources — pick a thread and jump into a filtered Explore view.',
     canonical: `${SITE_ORIGIN}/collections/`,
   })
 
@@ -203,7 +205,7 @@ export default function CollectionsPage() {
           {/* sources */}
           <section className="pt-12" aria-label="Sources">
             <div className="mb-4">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#ffb38a]" style={{ fontFamily: MONO }}>Six sources</div>
+              <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#ffb38a]" style={{ fontFamily: MONO }}>{sourceStats.length} sources</div>
               <h2 className="mt-1 font-display text-[24px] font-semibold tracking-tight sm:text-[30px]">Browse by source</h2>
             </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">

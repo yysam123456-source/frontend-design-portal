@@ -1,0 +1,32 @@
+[
+  {
+    "uid": "facade-crafter",
+    "collection": "facade-crafter",
+    "rank": 1,
+    "title": "Facade Crafter",
+    "summary": "An in-browser boutique storefront and café facade studio: sketch a building from simple boxes on the left, and watch a fully detailed procedural PBR storefront regenerate live on the right — awnings, vitrines, balconies, terrace tables, signage and street furniture, with Paris, SoHo and Tokyo palettes plus Morning, Apéro and Evening lighting.",
+    "author": "Achref El Ouafi",
+    "handle": "@achrefelouafi",
+    "tags": [
+      "Three.js",
+      "WebGPU",
+      "React",
+      "Procedural",
+      "Architecture"
+    ],
+    "thumb": "/thumbs/works/facade-crafter.webp",
+    "poster": "/thumbs/works/facade-crafter.webp",
+    "links": [
+      {
+        "label": "Live",
+        "url": "/showcases/facade-crafter/index.html"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/achrefelouafi/Facade-crafter-threejs"
+      }
+    ],
+    "hasPublic": true,
+    "editorPick": true
+  }
+]

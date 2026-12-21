@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════════════
    GALLERY DATA — work metadata model and loaders
-   An outbound-link gallery indexing 3,043 works from 5 sources without
+   An outbound-link gallery indexing works from 8 sources without
    re-hosting any media:
    - Awesome GPT-6.3 Astra (CC0; 2,896 X work metadata rows split into 12 categories)
    - Aholo Global 3D AI Hackathon Top 50
@@ -231,6 +231,8 @@ export const CURATED_FILES: Record<string, string> = {
   web3d: 'web3d-top20.json',
   'golden-line': 'golden-line.json',
   fable: 'fable-76.json',
+  'facade-crafter': 'facade-crafter.json',
+  'openpixel': 'openpixel.json',
 }
 
 /** Static fallback metadata for the shared theme categories (mirrors astra meta.json) */
@@ -374,7 +376,7 @@ export function fromAstra(
 }
 
 export function fromCurated(row: RawCurated, col: CollectionMeta): Work {
-  const formKeys = ['Demo', 'Code', 'Prompt', 'Recipe', 'Social', 'Video']
+  const formKeys = ['Live', 'Demo', 'Code', 'Prompt', 'Recipe', 'Social', 'Video']
   const forms = Array.from(
     new Set(
       row.links
@@ -614,7 +616,7 @@ export function selectWeeklyPicks(
 
 export function pickCatalog(work: Work): Array<{ label: string; value: string }> {
   const out: Array<{ label: string; value: string }> = []
-  out.push({ label: 'Medium', value: work.collection === 'live' ? 'Runnable Live Demo' : work.collection === 'astra' ? 'Astra Community Index' : work.collection === 'fable' ? 'Claude Fable HTML Study' : work.collection === 'aholo' ? 'Aholo Hackathon Pick' : work.collection === 'web3d' ? 'Web3D Club Daily' : 'The Golden Line' })
+  out.push({ label: 'Medium', value: work.collection === 'live' ? 'Runnable Live Demo' : work.collection === 'astra' ? 'Astra Community Index' : work.collection === 'fable' ? 'Claude Fable HTML Study' : work.collection === 'aholo' ? 'Aholo Hackathon Pick' : work.collection === 'web3d' ? 'Web3D Club Daily' : work.collection === 'openpixel' ? 'OpenPixel Pixel Art' : work.collection === 'facade-crafter' ? 'Facade Crafter Studio' : 'The Golden Line' })
   if (work.preview) out.push({ label: 'Preview', value: 'Animated WebP capture (loops in view)' })
   else if (work.cover) out.push({ label: 'Preview', value: 'Cached original screenshot' })
   else out.push({ label: 'Preview', value: 'No local preview — opens at source' })

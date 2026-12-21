@@ -1,0 +1,662 @@
+[
+  {
+    "id": "sk-accordion",
+    "project": "sketchbook-ui",
+    "name": "Accordion",
+    "category": "accordion",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Collapsible FAQ panels with hand-numbered titles, wobbly borders and paper textures.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Accordion — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Accordion, AccordionItem } from '../../vendor/sketchbook/components/accordion'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-avatar",
+    "project": "sketchbook-ui",
+    "name": "Avatar",
+    "category": "cards",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Hand-drawn portrait frames in three sizes and two shapes, with initials fallback and sketchy borders.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Avatar — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Avatar } from '../../vendor/sketchbook/components/avatar'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-badge",
+    "project": "sketchbook-ui",
+    "name": "Badge",
+    "category": "badges",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Status pills with five semantic variants, wobbling borders and optional soft shadows.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Badge — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Badge } from '../../vendor/sketchbook/components/badge'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-button",
+    "project": "sketchbook-ui",
+    "name": "Button",
+    "category": "buttons",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Notebook-style buttons drawn as SVG outlines that tilt and lift on hover, in three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Button — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Button } from '../../vendor/sketchbook/components/button'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-card",
+    "project": "sketchbook-ui",
+    "name": "Card",
+    "category": "cards",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Paper, notebook and sticky-note surfaces with hand-drawn frames and optional tape corners.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Card — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Card } from '../../vendor/sketchbook/components/card'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-checkbox",
+    "project": "sketchbook-ui",
+    "name": "Checkbox",
+    "category": "checkboxes",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Sketchy check boxes with animated hand-drawn ticks, labels and three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Checkbox — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Checkbox } from '../../vendor/sketchbook/components/checkbox'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-datepicker",
+    "project": "sketchbook-ui",
+    "name": "DatePicker",
+    "category": "inputs",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A hand-drawn calendar popover with month navigation, today shortcut and sketched weekday labels.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// DatePicker — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { DatePicker } from '../../vendor/sketchbook/components/datepicker'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-divider",
+    "project": "sketchbook-ui",
+    "name": "Divider",
+    "category": "divider",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Hand-drawn separators in scribble, dashed, dots and zigzag styles for both orientations.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Divider — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Divider } from '../../vendor/sketchbook/components/divider'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-dropdown",
+    "project": "sketchbook-ui",
+    "name": "Dropdown",
+    "category": "dropdowns",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A sketched popover menu with pencil icons, hover states and danger actions.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Dropdown — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Dropdown } from '../../vendor/sketchbook/components/dropdown'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-input",
+    "project": "sketchbook-ui",
+    "name": "Input",
+    "category": "inputs",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A hand-drawn text field with floating sketch label, focus underline and three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Input — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Input } from '../../vendor/sketchbook/components/input'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-modal",
+    "project": "sketchbook-ui",
+    "name": "Modal",
+    "category": "overlays",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A paper or notebook dialog with hand-drawn frame, backdrop and keyboard escape handling.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Modal — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Modal } from '../../vendor/sketchbook/components/modal'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-progress",
+    "project": "sketchbook-ui",
+    "name": "Progress",
+    "category": "loaders",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Sketchy progress bars with hatching, crosshatch, dots and scribble fills plus percentage labels.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Progress — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Progress } from '../../vendor/sketchbook/components/progress'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-radio",
+    "project": "sketchbook-ui",
+    "name": "Radio",
+    "category": "radio-buttons",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Hand-drawn radio groups with pencilled circles, hover wobble and three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Radio — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { RadioGroup } from '../../vendor/sketchbook/components/radio'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-select",
+    "project": "sketchbook-ui",
+    "name": "Select",
+    "category": "inputs",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A hand-drawn select menu with custom popover, check marks and three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Select — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Select } from '../../vendor/sketchbook/components/select'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-skeleton",
+    "project": "sketchbook-ui",
+    "name": "Skeleton",
+    "category": "loaders",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Animated pencil-hatched placeholders for text lines, avatars and full cards.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Skeleton — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Skeleton, SkeletonText, SkeletonCard } from '../../vendor/sketchbook/components/skeleton'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-slider",
+    "project": "sketchbook-ui",
+    "name": "Slider",
+    "category": "inputs",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A hand-drawn range slider with sketch hatched track, tilted thumb and live value.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Slider — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Slider } from '../../vendor/sketchbook/components/slider'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-spinner",
+    "project": "sketchbook-ui",
+    "name": "Spinner",
+    "category": "loaders",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Four looping hand-drawn loading spinners: circle, spiral, hourglass and dots.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Spinner — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Spinner } from '../../vendor/sketchbook/components/spinner'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-switch",
+    "project": "sketchbook-ui",
+    "name": "Switch",
+    "category": "toggle-switches",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Hand-drawn toggle switches with animated pencil thumb, labels and three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Switch — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Switch } from '../../vendor/sketchbook/components/switch'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-tabs",
+    "project": "sketchbook-ui",
+    "name": "Tabs",
+    "category": "tabs",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Folder, underline and pill tabs with paper, notebook or sticky content panels.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Tabs — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Tabs } from '../../vendor/sketchbook/components/tabs'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-textarea",
+    "project": "sketchbook-ui",
+    "name": "Textarea",
+    "category": "inputs",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "A notebook-ruled textarea with red margin line, sketch frame and three sizes.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Textarea — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Textarea } from '../../vendor/sketchbook/components/textarea'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-toast",
+    "project": "sketchbook-ui",
+    "name": "Toast",
+    "category": "notifications",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Paper-slip notifications with tape strips, four semantic variants and dismiss controls.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Toast — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { ToastContainer } from '../../vendor/sketchbook/components/toast'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  },
+  {
+    "id": "sk-tooltip",
+    "project": "sketchbook-ui",
+    "name": "Tooltip",
+    "category": "tooltips",
+    "style": [
+      "sketchbook",
+      "pencil-sketch",
+      "paper",
+      "hand-drawn"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "SVG",
+      "CSS"
+    ],
+    "description": "Speech-bubble tooltips in four placements with sketchy tails and open-state control.",
+    "language": "tsx",
+    "demoUrl": "https://sarthakrawat-1.github.io/sketchbook-ui/",
+    "codeSnippet": {
+      "language": "tsx",
+      "source": "// Tooltip — Sketchbook UI (MIT · SarthakRawat-1/sketchbook-ui)\n// Live preview is bundled from the original component source.\nimport { Tooltip } from '../../vendor/sketchbook/components/tooltip'\n",
+      "dependencies": [
+        "react",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  }
+]

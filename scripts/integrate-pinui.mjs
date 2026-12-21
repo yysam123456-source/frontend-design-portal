@@ -55,6 +55,11 @@ const COMPONENT_CATEGORY = {
   'liquid-tabs': 'lists',
   'add-member': 'lists',
   'session-list': 'lists',
+  'boarding-pass': 'cards',
+  'unfold': 'cards',
+  'cloth-select': 'inputs',
+  'cover-drop': 'inputs',
+  'sling-slider': 'inputs',
 }
 
 // 需要 next/font 之外的两个第三方依赖，按约定跳过移植，只保留外链卡片
@@ -211,8 +216,8 @@ function componentEntry(j, kind) {
     id: `pin-${j.name}`,
     project: 'pinui',
     name: j.title || j.name,
-    category: kind === 'blocx' ? 'official-demo' : COMPONENT_CATEGORY[j.name] || 'cards',
-    style: ['pinui', kind === 'blocx' ? 'page-block' : 'component', 'animated'],
+    category: kind === 'blocx' ? 'page-blocks' : COMPONENT_CATEGORY[j.name] || 'cards',
+    style: ['pinui', kind === 'blocx' ? 'page-block' : 'component'],
     techStack,
     description: j.description || `${j.title} — Pin UI ${kind === 'blocx' ? 'page block' : 'component'}.`,
     language: 'tsx',
@@ -246,7 +251,7 @@ async function main() {
   console.log(`[integrate-pinui] upstream: ${components.length} components, ${blocx.length} blocx`)
 
   // ── 1. vendor 源码 + public 资源 ────────────────────────────────
-  fs.rmSync(VENDOR_DIR, { recursive: true, force: true })
+  // 保留已有 vendor 文件：个别上游已下架的条目继续从本地缓存提供。
   fs.mkdirSync(path.join(VENDOR_DIR, 'components'), { recursive: true })
   fs.mkdirSync(path.join(VENDOR_DIR, 'blocx'), { recursive: true })
   writeIfChanged(path.join(VENDOR_DIR, 'pinui-fonts.css'), FONT_VARS_CSS)
@@ -293,7 +298,6 @@ async function main() {
   )
 
   // ── 2. 预览组件 ───────────────────────────────────────────────
-  fs.rmSync(PREVIEW_DIR, { recursive: true, force: true })
   fs.mkdirSync(PREVIEW_DIR, { recursive: true })
 
   const entries = []
@@ -340,6 +344,29 @@ async function main() {
     manifestRecords.push({ id, project: 'pinui', kind: 'react-generated', status: 'ready', entry: `./previews/pinui/${id}` })
   }
 
+  // 上游已下架、但本地已有的条目：保留旧条目并同步新的分类/风格语义。
+  const oldPath = path.join(DATA_DIR, 'pinui.json')
+  const oldEntries = fs.existsSync(oldPath) ? JSON.parse(fs.readFileSync(oldPath, 'utf8')) : []
+  const seen = new Set(entries.map((e) => e.id))
+  const carried = oldEntries.filter((e) => !seen.has(e.id))
+  for (const old of carried) {
+    const isBlock = old.category === 'official-demo' || old.category === 'page-blocks' || old.style?.includes('page-block')
+    const fixed = {
+      ...old,
+      category: isBlock ? 'page-blocks' : old.category,
+      style: ['pinui', isBlock ? 'page-block' : 'component'],
+    }
+    entries.push(fixed)
+    manifestRecords.push({
+      id: fixed.id,
+      project: 'pinui',
+      kind: 'react-generated',
+      status: 'ready',
+      entry: `./previews/pinui/${fixed.id}`,
+    })
+  }
+  if (carried.length) console.log(`[integrate-pinui] carried over ${carried.length} local-only entries`)
+
   console.log(`[integrate-pinui] previews generated: ${entries.length}`)
 
   // ── 3. public/data/pinui.json（完整源码，详情抽屉用） ─────────────
@@ -354,6 +381,7 @@ async function main() {
       },
     })
   }
+  for (const old of carried) fullEntries.push({ ...old, category: entries.find((e) => e.id === old.id).category, style: entries.find((e) => e.id === old.id).style })
   for (const j of blocx) {
     fullEntries.push({
       ...componentEntry(j, 'blocx'),

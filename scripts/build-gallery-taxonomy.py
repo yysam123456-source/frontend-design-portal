@@ -80,6 +80,7 @@ def classify_astra(cat, text, tools, stack, shares):
 def classify_curated(uid, col, text, forms, stacks):
     if col == 'web3d': return '3d'
     if col == 'golden-line': return '3d'
+    if col == 'facade-crafter': return '3d'
     if col == 'fable': return 'web'
     if col == 'aholo':
         if has(text, ['game', 'playable', 'puzzle', 'play ', 'racing', 'boss', 'sumo', 'flip', 'meshmatch', 'guess']): return 'games'
@@ -131,15 +132,17 @@ def build():
         themes = themes_for(c8, (uid + ' ' + label + ' ' + {'starfall':'village island day night seasons', 'nebula':'space galaxy','phoenix':'phoenix crown','mecha':'robot mecha','grand-atelier':'piano music room','kage':'shrine kyoto night','abyss':'underwater ocean','ocean':'ocean water','water':'ocean water','snow':'snow winter','building':'building hong kong architecture','ascii-3d':'ascii typography sculpture','keyboard':'keyboard product config'}.get(uid, '')).lower(), '')
         works[f'live:{uid}'] = {'kind':'live','source':'live','cat8':c8,'themes':themes,'lenses':['explore','designer','code'],'oldCat':cat,'rank':order+1,'forms':['Live'],'preview':True,'animated':True}
     # curated
-    for fname, col in [('aholo-top50.json','aholo'),('web3d-top20.json','web3d'),('golden-line.json','golden-line'),('fable-76.json','fable')]:
+    for fname, col in [('aholo-top50.json','aholo'),('web3d-top20.json','web3d'),('golden-line.json','golden-line'),('fable-76.json','fable'),('facade-crafter.json','facade-crafter'),('openpixel.json','openpixel')]:
         rows = json.load(open(os.path.join(PUB,'data','works',fname)))
         for r in rows:
             key = r['uid']; forms = [l.get('label','') for l in (r.get('links') or [])]
             text = (r.get('title','') + ' ' + r.get('summary','')).lower()
             stacks_text = ' '.join(r.get('tags') or []).lower()
-            c8 = classify_curated(key, col, text, forms, stacks_text)
+            c8 = (r.get('cat8') or 'visuals') if col == 'openpixel' else classify_curated(key, col, text, forms, stacks_text)
             thumb = r.get('thumb','')
-            works[key] = {'kind':'work','source':col,'cat8':c8,'themes':themes_for(c8, text, stacks_text),'lenses':lenses_for('work','',c8,forms,stacks_text,text),'oldCat':col,'rank':r.get('rank',99),'forms':forms,'preview':bool(thumb),'animated':bool(r.get('preview')),'likes':r.get('likes') or 0,'posted':''}
+            themes = ['Architecture', 'Experimental'] if col == 'facade-crafter' else themes_for(c8, text, stacks_text)
+            lenses = ['explore', 'designer', 'builder', 'code'] if col == 'facade-crafter' else lenses_for('work','',c8,forms,stacks_text,text)
+            works[key] = {'kind':'work','source':col,'cat8':c8,'themes':themes,'lenses':lenses,'oldCat':col,'rank':r.get('rank',99),'forms':forms,'preview':bool(thumb),'animated':bool(r.get('preview')),'likes':r.get('likes') or 0,'posted':''}
     # astra
     max_likes = 1; max_rank = 1
     astra_rows = []
@@ -169,6 +172,15 @@ def build():
     # Editorial seed picks: 24, balanced across sources / categories / lenses
     PICKS = [
         # Ordered for a balanced weekly 12: sources rotate, categories stay diverse.
+        ('facade-crafter', 'A WebGPU procedural storefront studio: sketch massing boxes and watch PBR facades regenerate live.', 'code'),
+        ('op-aurora', 'A ribbon of polar light over a snowbound cabin — draw in the sky to steer the aurora.', 'designer'),
+        ('op-black-hole', 'An accretion disk, gravitational lensing and drifting starlight in a 240×135 canvas.', 'explore'),
+        ('op-kintsugi', 'Golden repair as a tactile ritual: break a bowl, then trace the seams in lacquer.', 'code'),
+        ('op-thousand-li', 'A pixel scroll of rivers and mountains after Wang Ximeng — drag to unroll the view.', 'designer'),
+        ('op-crown-knight', 'A tiny sword duel with real timing and a crown left on the line — pixel play done right.', 'builder'),
+        ('op-rain-instrument', 'Move bottles and bowls under the eaves and the rainfall becomes an instrument.', 'explore'),
+        ('op-jellyfish', 'A drifting jellyfish study with soft translucency and effortless motion.', 'designer'),
+        ('op-rainbow-bridge', 'The Qingming bridge folded into a living pixel scroll — colour, crowd and current.', 'designer'),
         ('live:starfall', 'A living diorama that switches between day, night and four seasons in real time.', 'designer'),
         ('live:phoenix', 'Seven Chinese phoenix crowns drawn entirely in ASCII — an instant signature piece.', 'designer'),
         ('golden-line', 'A Three.js + WebGPU steam train ride with an art-directed, sepia film look.', 'designer'),
@@ -220,7 +232,7 @@ def build():
         # editorial boost
         if key in pick_map: q = max(q, 88) + (24 - pick_map[key]['order']) * 0.2
         # annotated curation bonus for collections with editor picks
-        if w['source'] in ('fable', 'aholo', 'web3d', 'golden-line'): q += 4
+        if w['source'] in ('fable', 'aholo', 'web3d', 'golden-line', 'openpixel'): q += 4
         w['score'] = round(clamp(q, 0, 100), 1)
         if key in pick_map:
             w['editorPick'] = True; w['editorNote'] = pick_map[key]['note']; w['pickLens'] = pick_map[key]['lens']; w['pickWeek'] = '2026-W51'

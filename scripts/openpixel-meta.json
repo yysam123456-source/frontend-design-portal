@@ -1,0 +1,338 @@
+[
+ {
+  "slug": "night-pond",
+  "title": "Night Pond",
+  "summary": "Ripple the reflections and feed the koi.",
+  "controls": "Hover over the water to attract koi. Click to feed them and create ripples; hold and drag to stir the water."
+ },
+ {
+  "slug": "sardine-storm",
+  "title": "Sardine Storm",
+  "summary": "Guide a dolphin through a swirling school of fish.",
+  "controls": "Hold and drag to guide the dolphin. Circle the school to gather the fish; click to dash through them."
+ },
+ {
+  "slug": "endless-window",
+  "title": "Endless Window",
+  "summary": "Six nested worlds lead back to the beginning.",
+  "controls": "Watch the continuous zoom, or drag horizontally on the image to move the camera yourself."
+ },
+ {
+  "slug": "crown-knight",
+  "title": "The Crownless Knight",
+  "summary": "A boss encounter with dodges, stagger and changing camera angles.",
+  "controls": "Arrow keys: move. J: light attack; L: heavy attack; K or Space: dodge; U: heal; V: change camera. N and M rotate the camera in free-orbit mode."
+ },
+ {
+  "slug": "sunset-loop",
+  "title": "Sunset Loop",
+  "summary": "Drive toward the sunset with a rear-view camera.",
+  "controls": "Up: accelerate; Down: brake; Left and Right: steer. K or Space: handbrake drift. V: change camera."
+ },
+ {
+  "slug": "jellyfish",
+  "title": "Jellyfish",
+  "summary": "Translucent bodies, soft tentacles and a chain of light.",
+  "controls": "Hold and drag to stir the water. Click a jellyfish to make it flash and retreat; hold still to draw jellyfish toward your glowing fingertip."
+ },
+ {
+  "slug": "saturn-rings",
+  "title": "Saturn's Rings",
+  "summary": "Launch moons and watch them break into rings.",
+  "controls": "Hold, drag and release to launch a moon; the drag sets its velocity. Click to add a small moon in a circular orbit. The dashed line marks the Roche limit."
+ },
+ {
+  "slug": "galaxy-collision",
+  "title": "Galaxy Collision",
+  "summary": "Two galaxies draw long tidal tails as they meet.",
+  "controls": "Watch the animated encounter. Use the playback controls on the page to pause or restart it."
+ },
+ {
+  "slug": "black-hole",
+  "title": "Black Hole",
+  "summary": "An accretion disk, lensing and moving starlight.",
+  "controls": "Watch the animated scene and use its playback controls to inspect the changing disk and background."
+ },
+ {
+  "slug": "solar-limb",
+  "title": "Solar Limb",
+  "summary": "Prominences, solar granules and Earth shown for scale.",
+  "controls": "Watch the surface and magnetic loops evolve. Use the page playback controls to pause or restart."
+ },
+ {
+  "slug": "plasma-globe",
+  "title": "Plasma Globe",
+  "summary": "Gather electric arcs at your fingertip.",
+  "controls": "Hold on the glass to gather the arcs. Drag while holding to move them, or click for a flash. The color button changes the palette."
+ },
+ {
+  "slug": "chladni-plate",
+  "title": "Chladni Plate",
+  "summary": "Vibrations gather sand into changing patterns.",
+  "controls": "Hold on the plate to excite it; position controls pitch. Slide while holding to change the pattern, or click to add sand."
+ },
+ {
+  "slug": "ferrofluid",
+  "title": "Ferrofluid",
+  "summary": "Move a magnetic field to shape spikes and reflections.",
+  "controls": "Move the pointer to move the magnet. Hold to strengthen the field and raise spikes; release to let the liquid settle."
+ },
+ {
+  "slug": "cracking-ice",
+  "title": "Cracking Ice",
+  "summary": "Pressure sends cracks across a frozen surface.",
+  "controls": "Drag to sweep away snow. Click to tap the ice, or hold to extend the cracks and let water rise through them."
+ },
+ {
+  "slug": "frost-window",
+  "title": "Frosted Window",
+  "summary": "Wipe frost away and watch it grow back.",
+  "controls": "Hold and drag to wipe or write on the glass. The page buttons add a breath of mist and change frost growth speed."
+ },
+ {
+  "slug": "zen-garden",
+  "title": "Zen Garden",
+  "summary": "Rake sand and change the light and weather.",
+  "controls": "Hold and drag to rake the sand. Tap a stone to draw circles around it; use the lower buttons to change time of day or rain."
+ },
+ {
+  "slug": "aurora",
+  "title": "Aurora",
+  "summary": "Curtains of light over snow, a cabin and reflected water.",
+  "controls": "Draw a line in the sky to guide the aurora curtain. Click to trigger a brighter burst."
+ },
+ {
+  "slug": "penrose-tower",
+  "title": "Endless Ascent",
+  "summary": "Rotate the view to reveal an impossible staircase.",
+  "controls": "Drag the camera-angle control below the image. Off-axis views reveal the spiral; return to the aligned view to close the loop."
+ },
+ {
+  "slug": "living-jigsaw",
+  "title": "Living Jigsaw",
+  "summary": "Assembled pieces come alive; the bus waits for the final piece.",
+  "controls": "Watch the automatic assembly and the town coming to life. The pieces are placed by the demonstration; use playback controls to inspect the sequence."
+ },
+ {
+  "slug": "ocean-in-a-tank",
+  "title": "Ocean in a Tank",
+  "summary": "A desk-sized aquarium hides a much larger sea.",
+  "controls": "Watch the automatic scene as a whale approaches the glass and retreats. Use the playback controls to inspect the sequence."
+ },
+ {
+  "slug": "pottery",
+  "title": "Pottery Wheel",
+  "summary": "Shape clay on a spinning wheel.",
+  "controls": "Move the pointer to position your hands; hold to touch the clay. Pull upward to lift and thin it, and sideways to shape it. Arrow keys move the hands; hold J to touch the clay. K cuts below the rim or sends the finished piece to the kiln when the hands are above it."
+ },
+ {
+  "slug": "kintsugi",
+  "title": "Kintsugi",
+  "summary": "Reassemble broken pottery, then lacquer, gild and polish it.",
+  "controls": "Use the pointer or arrow keys to move. J picks up or sets down fragments; hold K to rotate them. In later stages, hold J to apply lacquer, gold or polish; K advances to the next step."
+ },
+ {
+  "slug": "thousand-li",
+  "title": "A Thousand Li of Rivers and Mountains",
+  "summary": "A moving blue-green landscape scroll.",
+  "controls": "Hold and drag horizontally to unroll the landscape yourself, or watch the automatic scroll."
+ },
+ {
+  "slug": "rainbow-bridge",
+  "title": "Qingming Scroll: Rainbow Bridge",
+  "summary": "Boats, vendors and pedestrians bring a scroll to life.",
+  "controls": "Watch the automatic scene as the boat approaches the bridge. Use the playback controls to inspect the animation."
+ },
+ {
+  "slug": "rose-window",
+  "title": "Gothic Rose Window",
+  "summary": "Colored glass casts shifting patterns across a cathedral floor.",
+  "controls": "Watch the light, clouds and visitor change through the automatic scene. Use playback controls to pause or restart."
+ },
+ {
+  "slug": "light-painting",
+  "title": "Light Painting",
+  "summary": "Build trails, spirals and glowing layers of light.",
+  "controls": "Hold and drag to draw with light. Hold still for a spinning steel-wool effect. The new-frame button resets the exposure."
+ },
+ {
+  "slug": "iron-flower",
+  "title": "Molten Iron Flowers",
+  "summary": "Strike molten iron into a shower of sparks that lights the village.",
+  "controls": "Choose the manual-play button. Hold J to raise the ladle, then release J to strike. Left and Right aim the throw. The metal cools as you wait."
+ },
+ {
+  "slug": "watercolor",
+  "title": "Watercolor Bloom",
+  "summary": "Paint on wet paper and watch pigments spread and mix.",
+  "controls": "Drag on the paper to paint. Click a color pan to change pigment. Tap a wet area to add concentrated color; hold still to add water. The reset-paper button clears the canvas."
+ },
+ {
+  "slug": "coral-reef",
+  "title": "Coral Reef",
+  "summary": "Touch coral, push a current and watch a small underwater ecosystem respond.",
+  "controls": "Tap coral to send a contraction wave, or hold to keep a nearby patch closed. Drag to push water past the sea fan and fish. Move close to the anemone while holding to make clownfish hide."
+ },
+ {
+  "slug": "dandelion",
+  "title": "Dandelion",
+  "summary": "Scatter seeds in the wind and watch new plants grow.",
+  "controls": "Drag across a seed head, or hold beside it to blow. Seeds that land may grow leaves, yellow flowers and new seed heads. The fast-growth button accelerates plant growth."
+ },
+ {
+  "slug": "kaleidoscope",
+  "title": "Kaleidoscope",
+  "summary": "Turn colored fragments into changing mirrored patterns.",
+  "controls": "Hold and drag in a circle to turn the tube; click the center to shake it. The buttons cycle between 8, 12, 16 and 24 petals, and glass, beads or pressed flowers."
+ },
+ {
+  "slug": "palette-waterfall",
+  "title": "Palette-Cycling Waterfall",
+  "summary": "Make the waterfall flow by cycling colors.",
+  "controls": "Choose a time of day and toggle “Show Palette” to see the palette. Space toggles playback and Right Arrow steps one frame."
+ },
+ {
+  "slug": "living-knit",
+  "title": "Living Knit",
+  "summary": "A knitted landscape comes alive, until a cat pulls the yarn.",
+  "controls": "Use “Cast On” to start knitting, “Halfway” for the midpoint, “Come Alive” for the moving pattern, and “Cat” to see it unravel. “Sound” enables sound."
+ },
+ {
+  "slug": "pinhole-eclipse",
+  "title": "Pinhole Eclipse",
+  "summary": "Move the Moon to turn the bright spots into crescents.",
+  "controls": "Drag left across the sky to cover the Sun. Use “Full Eclipse” to watch a full eclipse, or drag on the wall to move the branches."
+ },
+ {
+  "slug": "rain-instrument",
+  "title": "Rain Instruments",
+  "summary": "Move bottles and bowls under the eaves to change the rhythm.",
+  "controls": "Drag the vessels under different drips. Tap a bottle or bowl to empty it, drag horizontally in the upper scene to adjust rainfall, and use “Change Scale” to change scales."
+ },
+ {
+  "slug": "ink-slash",
+  "title": "Ink-Brush Slash",
+  "summary": "A dry ink stroke sweeps across the bamboo.",
+  "controls": "Use Space to pause, Left and Right Arrow to step frames, R to replay and O to toggle onion skin. The background buttons select stage, black or checkerboard."
+ },
+ {
+  "slug": "drone-light-show",
+  "title": "Sky of a Thousand Lights",
+  "summary": "The same 1,200 lights become a globe, a whale, and a moon.",
+  "controls": "Use “Globe”, “Whale”, “Dive” and “Moon” to jump to the globe, whale, dive or moon. “Sound” turns on sound."
+ },
+ {
+  "slug": "storm-lightning",
+  "title": "Thunderstorm",
+  "summary": "Drag a path through the clouds to draw a branching bolt.",
+  "controls": "Start in the cloud layer and drag down, then release. Tap a cloud to flash, or hold it to charge a bolt."
+ },
+ {
+  "slug": "soap-film",
+  "title": "Soap Film",
+  "summary": "Blow and pop bubbles whose colors change as the film thins.",
+  "controls": "Hold and move slowly to grow one large bubble. Flick for smaller bubbles, and tap a bubble to pop it."
+ },
+ {
+  "slug": "dewdrop-refraction",
+  "title": "One Drop of Dew",
+  "summary": "See a flower upside down through a droplet.",
+  "controls": "Watch the 22-second loop. Use Space to pause and the Right Arrow to step through the refraction and the moment of contact."
+ },
+ {
+  "slug": "rice-field-perspective",
+  "title": "Rice Field Art",
+  "summary": "Find the crane that only lines up from the viewing tower.",
+  "controls": "Use “Field Path” for the field path, “Climb Tower” to climb the tower, and “Overhead” for an overhead view."
+ },
+ {
+  "slug": "puddle-worlds",
+  "title": "Through the Puddle",
+  "summary": "A puddle reflects a street you can cross into.",
+  "controls": "Start with “Rainy Night” and jump near the transition with “Into the Puddle”. “Lantern Street” goes straight to the lantern street."
+ },
+ {
+  "slug": "walking-colossus",
+  "title": "Walking Colossus",
+  "summary": "A stone creature carries a city past the sunset.",
+  "controls": "Watch the one-minute loop. Use 2× to find the backlit passage, then pause or step one frame at a time."
+ },
+ {
+  "slug": "uv-graffiti",
+  "title": "UV Graffiti",
+  "summary": "Paint on brick and switch to UV to reveal the glow.",
+  "controls": "Tap a can to change colors, drag to spray, and hold in one place for drips. “Lamp: Streetlight” switches to UV light."
+ },
+ {
+  "slug": "bell-at-dawn",
+  "title": "Bell at Dawn",
+  "summary": "Ring a bell to push away clouds and shake snow loose.",
+  "controls": "Grab the striker, pull it right, then release. Tap the bell for a softer hit. Turn on sound for the long decay and mountain echo."
+ },
+ {
+  "slug": "flipdot-night",
+  "title": "A Night on the Flip-Dot Display",
+  "summary": "Station lettering falls away and becomes a field of sand.",
+  "controls": "Use “Falling Letters” for the falling letters and “Train” for the train. “Sound” enables the mechanical clicks and music."
+ },
+ {
+  "slug": "shadow-sculpture",
+  "title": "Shadows from a Pile of Objects",
+  "summary": "Turn the pile 90° to reveal a second silhouette.",
+  "controls": "Choose “Back to Back” for the back-to-back silhouette, “Face to Face” for the hand-holding silhouette, or “Turn Again” to watch another turn."
+ },
+ {
+  "slug": "domino-reveal",
+  "title": "The Picture That Falls into Place",
+  "summary": "A field of dominoes reveals a child’s drawing as it falls.",
+  "controls": "“Push First” starts the chain, “Split” skips to the split, “Stairs” to the stairs, and “Grid” to the main field. Select “Full Picture” to see the finished picture."
+ },
+ {
+  "slug": "snowy-apartment",
+  "title": "Apartment on a Snowy Night",
+  "summary": "Explore nine rooms or follow a courier up the stairs.",
+  "controls": "Click a room to zoom and click again to return to the wide view. “Follow Courier” follows the courier and “Wide View” restores the wide view."
+ },
+ {
+  "slug": "wobbly-pudding",
+  "title": "Wobbly Pudding",
+  "summary": "Stretch a pudding, let it wobble, and scoop out a bite.",
+  "controls": "Drag the pudding and release. Tap it to take a spoonful, or select “One More” to start with a fresh pudding."
+ },
+ {
+  "slug": "slow-motion-splash",
+  "title": "Splash in Slow Motion",
+  "summary": "Watch a drop of milk splash into a crown.",
+  "controls": "Tap the surface to drop a bead of liquid. Hold down to slow time to one tenth, and use “Change Liquid” to cycle through four liquids."
+ },
+ {
+  "slug": "octopus-camouflage",
+  "title": "Octopus Camouflage",
+  "summary": "An octopus takes on the colors and textures of its surroundings.",
+  "controls": "Tap the reef, coral, seaweed, or sand to change its camouflage. Stroke the octopus to send color ripples across it, or tap it to see it squirt ink."
+ },
+ {
+  "slug": "vinyl-scratcher",
+  "title": "Vinyl Scratcher",
+  "summary": "Drag the record backwards to hear the sound reverse.",
+  "controls": "Enable sound and drag the record in either direction. Hold it still to stop playback and release it to let the motor resume. The right-hand slider adjusts pitch."
+ },
+ {
+  "slug": "cosmic-zoom",
+  "title": "Ten to the Twenty-Sixth Power",
+  "summary": "Zoom out from a lakeside scene through the galaxy.",
+  "controls": "Enable “Manual Scale”, then move the “Scale” slider to pick a scale. Turn off manual mode to resume the animated zoom."
+ },
+ {
+  "slug": "stop-time-vfx",
+  "title": "Time Stop",
+  "summary": "Rain, leaves, and a coin freeze while a clock hand keeps moving.",
+  "controls": "Use “Replay” or “Pause” to replay or pause. Use “◀ Frame” and “Frame ▶” to step through frames, or select a cell in the sprite sheet."
+ },
+ {
+  "slug": "firefly-synchrony",
+  "title": "Firefly Synchrony",
+  "summary": "A pulse of light travels through a swarm of fireflies.",
+  "controls": "Tap to set the rhythm, hold to attract nearby fireflies, and drag to scatter them. “Scramble Rhythm” resets their phases."
+ }
+]

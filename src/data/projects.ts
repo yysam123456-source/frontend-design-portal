@@ -179,7 +179,7 @@ export const projects: ProjectMeta[] = [
     github: 'https://github.com/shadcn-labs/Pin-UI',
     demoBaseUrl: 'https://pinui.xyz',
     description:
-      'A MIT-licensed library of 30 React components and 11 full-page Blocx, each rebuilt from a design pinned on Pinterest — plain React and CSS with Motion, distributed as shadcn registry files you own.',
+      'A MIT-licensed library of 35 React components and 11 full-page Blocx, each rebuilt from a design pinned on Pinterest — plain React and CSS with Motion, distributed as shadcn registry files you own.',
     accentColor: '#111111',
     tags: ['react', 'css', 'motion', 'shadcn', 'components', 'page-blocks', 'pinterest'],
     techStack: ['React', 'TypeScript', 'CSS', 'Motion'],
@@ -195,6 +195,30 @@ export const projects: ProjectMeta[] = [
     accentColor: '#DF6B3C',
     tags: ['hand-drawn', 'sketch', 'ui-components', 'shadcn', 'tailwind', 'design-system'],
     techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Radix UI'],
+    category: 'ui-library',
+  },
+  {
+    id: 'sketchbook-ui',
+    name: 'Sketchbook UI',
+    github: 'https://github.com/SarthakRawat-1/sketchbook-ui',
+    demoBaseUrl: 'https://sarthakrawat-1.github.io/sketchbook-ui/',
+    description:
+      'A MIT-licensed hand-drawn React component library: 22 pencil-on-paper components with wobbling SVG borders, paper grain and the Caveat handwriting font — buttons, cards, calendars, toasts, tooltips and more.',
+    accentColor: '#C2410C',
+    tags: ['react', 'hand-drawn', 'sketch', 'pencil', 'paper', 'design-system'],
+    techStack: ['React', 'TypeScript', 'SVG', 'CSS'],
+    category: 'ui-library',
+  },
+  {
+    id: 'plasma-ui',
+    name: 'Plasma UI',
+    github: 'https://github.com/CruxGarden/plasma-ui',
+    demoBaseUrl: 'https://cruxgarden.github.io/plasma-ui/',
+    description:
+      'A MIT-licensed React component library rendered in WebGL2 on a single shared canvas: panels refract, fuse on contact and snap to a grid — with buttons, switches, sliders, tabs and accordions made of the same liquid material.',
+    accentColor: '#38BDF8',
+    tags: ['react', 'webgl', 'liquid-glass', 'glassmorphism', 'canvas', 'components'],
+    techStack: ['React', 'TypeScript', 'WebGL2', 'Canvas'],
     category: 'ui-library',
   },
 ]
